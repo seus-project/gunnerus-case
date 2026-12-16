@@ -1,0 +1,57 @@
+kind,pos,location,deck,quantity,dimension,height_above_deck_mm,sill_height_mm,glass_thickness_mm,material,type,remarks,source
+air pipe,1,ST. GEAR ROOM,1-DECK,,"88,9x7,1",760,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,2,CARGO HOLD,1-DECK,,"88,9x7,1",760,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,3,TANK NO. 13 p,1-DECK,,76.1x6.3,760,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,4,TANK NO. 13 sb,1-DECK,,76.1x6.3,760,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,5,TANK NO. 12 p,1-DECK,,76.1x6.3,760,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,6,TANK NO. 12 sb,1-DECK,,76.1x6.3,760,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,7,SEACHEST PORT,1-DECK,,"88,9x7,1",760,,,ST.,SWAN NECK,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,8,SEACHEST SB,1-DECK,,"88,9x7,1",760,,,ST.,SWAN NECK,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,9,TANK NO. 10,1-DECK,,"88,9x7,1",760,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,10,TANK NO. 9,1-DECK,,"60,3x6,3",760,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,11,TANK NO. 8,1-DECK,,"60,3x6,3",760,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,12,TANK NO. 11 p,1-DECK,,"60,3x6,3",760,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,13,TANK NO. 11 sb,1-DECK,,"60,3x6,3",760,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,14,TANK NO. 6 p,1-DECK,,"76,1x6,3",760,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,15,TANK NO. 6 sb,1-DECK,,"76,1x6,3",760,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,16,TANK NO. 7 p,TOP FUNNEL,,"88,9x7,1",5200,,,ST.,SWAN NECK,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,17,TANK NO. 7 sb,TOP FUNNEL,,"88,9x7,1",5200,,,ST.,SWAN NECK,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,18,TANK NO. 5,A-DECK,,"76,1x6,3",450,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,19,TANK NO. 4,A-DECK,,"76,1x6,3",450,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,20,TANK NO. 3 p,A-DECK,,"76,1x6,3",450,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,21,TANK NO. 3 sb,A-DECK,,"76,1x6,3",450,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+air pipe,22,CEN. B. TRUNK,A-DECK,,"88,9x7,1",450,,,ST.,TANK VENT CHECK VALVE,,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,1,1-DECK.,,14,Ø300,1500,,10,BR.,FIXED,,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,2,A-DECK.,,2,900x630,1400,,12,AL.,,toggles/hinges per window: 1 / 2,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,3,A-DECK.,,6,900x630,1400,,12,AL.,FIXED,,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,4,BRIDGE,,1,,3500,,15,AL.,FIXED,,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,5,BRIDGE,,1,,3500,,15,AL.,FIXED,,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,6,BRIDGE,,1,,2700,,15,AL.,FIXED,,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,7,BRIDGE,,1,,3500,,15,AL.,,toggles/hinges per window: 1 / 2,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,8,BRIDGE,,1,,3500,,15,AL.,FIXED,,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,9,BRIDGE,,1,,3500,,15,AL.,FIXED,,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,10,BRIDGE,,1,,3500,,15,AL.,FIXED,,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,11,BRIDGE,,2,,3500,,15,AL.,SLIDE,,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,12,BRIDGE,,2,,3500,,15,AL.,FIXED,,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,13,BRIDGE,,1,,3500,,15,AL.,FIXED,,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,14,BRIDGE,,2,,3500,,15,AL.,FIXED,,extended/CJOB/Freeboard Plan Rev0.dwg
+window or scuttle,15,BRIDGE,,1,,3500,,15,AL.,FIXED,,extended/CJOB/Freeboard Plan Rev0.dwg
+door,1,,1. DECK,,980X1680,,380,,,WEATHERTIGHT,WITH WINDOW,extended/CJOB/Freeboard Plan Rev0.dwg
+door,2,,1. DECK,,680X1480,,600,,,WEATHERTIGHT,,extended/CJOB/Freeboard Plan Rev0.dwg
+door,3,,1. DECK,,680X1680,,380,,,WEATHERTIGHT,WITH WINDOW,extended/CJOB/Freeboard Plan Rev0.dwg
+door,4,,1. DECK,,680X1680,,380,,,WEATHERTIGHT,WITH WINDOW,extended/CJOB/Freeboard Plan Rev0.dwg
+door,5,,A-DECK,,680X1680,,380,,,WEATHERTIGHT,,extended/CJOB/Freeboard Plan Rev0.dwg
+door,6,,A-DECK,,680X1680,,380,,,WEATHERTIGHT,,extended/CJOB/Freeboard Plan Rev0.dwg
+door,7,,A-DECK,,800x800,,75,,,SPRAYTIGHT.,,extended/CJOB/Freeboard Plan Rev0.dwg
+door,8,,BRIDGE-DECK,,680X1880,,150,,,SPRAYTIGHT.,WITH WINDOW,extended/CJOB/Freeboard Plan Rev0.dwg
+ventilator,1,VENT. ROOM,A-DECK,1,1000x1000,1000,,,,WITH HATCH.,,extended/CJOB/Freeboard Plan Rev0.dwg
+ventilator,2,ENG. FANROOM,A-DECK,1,1400x1000,1000,,,,WITH HATCH,,extended/CJOB/Freeboard Plan Rev0.dwg
+ventilator,3,ENG. ROOM,TOP FUNNEL,1,700x1000,4500,,,,WITH HATCH.,,extended/CJOB/Freeboard Plan Rev0.dwg
+hatch,1,,,1,600x800,600,,,,,packing 40x25; coaming thickness 8; bolts 3,extended/CJOB/Freeboard Plan Rev0.dwg
+hatch,2,,,1,800x600,600,,,,,packing 40x25; coaming thickness 8; bolts 3,extended/CJOB/Freeboard Plan Rev0.dwg
+hatch,3,,,1,1950x2300,FLUSH,,,,,packing 40x25; coaming thickness 8; bolts 18,extended/CJOB/Freeboard Plan Rev0.dwg
+hatch,4,,,1,1470x1200,200,,,,,packing 40x25; coaming thickness 8; bolts 12,extended/CJOB/Freeboard Plan Rev0.dwg
+hatch,5,,,1,600x800,600,,,,,packing 40x25; coaming thickness 8; bolts 3,extended/CJOB/Freeboard Plan Rev0.dwg
+hatch,6,,,1,600x800,600,,,,,packing 40x25; coaming thickness 8; bolts 3,extended/CJOB/Freeboard Plan Rev0.dwg
+freeing port,,PORT SIDE ON RAIL,1-DECK,5,950 mm x 230 mm,,,,,,"area each 0,22 m2, total per side 1,08 m2",extended/CJOB/Freeboard Plan Rev0.dwg
+freeing port,,STARB. SIDE ON RAIL,1-DECK,5,950 mm x 230 mm,,,,,,"area each 0,22 m2, total per side 1,08 m2",extended/CJOB/Freeboard Plan Rev0.dwg

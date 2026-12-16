@@ -1,0 +1,44 @@
+er_no,name,quantity,details,source,main_list_no,main_list_name,name_match
+1,MAIN ENGINE,3,475 kw; 1800 r/min,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),72,Main Engine (450 kW),exact
+2,GENERATOR,3,556 kVA; 1800 r/min,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),73,Generator,exact
+3,SB SIDE STEERING GEAR TANK,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),46,Port Side Steering Gear Tank,approximate
+4,SB SIDE PM AZIMUTH DRIVE,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),51,SB Side PM Azimuth Drive,exact
+5,FIRE PUMP,1,Q=30.2,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),26,Fire pump,exact
+6,BALLAST PUMP,1,Q=20,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),27,Ballast pump,exact
+7,HYDRAULICS PUMP,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),28,Hydraulic Pump,approximate
+8,HYDRAULICS PUMP,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),28,Hydraulic Pump,approximate
+9,HYDRAULICS OIL TANK.,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),30,Hydraulic Oil Tank,approximate
+10,BOX COOLER,2,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),,,
+11,BOX COOLER,3,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),,,
+12,SEA WATER PUMP FOR HYDR. OIL COOLER,1,Q=8; 2 bar.,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),65,Sea Water Pump for Hydr. Oil Cooler,exact
+13,SEWAGE TREATMENT PLANT,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),34,Sewage Treatment Plant,exact
+14,BILGE PUMP,1,Q=20; 2 bar.,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),35,Bilge Pump,exact
+15,BILGE PUMP,1,Q=20; 2 bar.,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),35,Bilge Pump,exact
+16,SEPTIC/GREY WATER DISCHARGE PUMP,1,Q=20; 3 bar.,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),38,Septic/Grey Water Discharge Pump,exact
+17,DIRTY OIL/SLUDGE DISCHARGE PUMP.,1,Q=5; 3 bar.,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),39,Dirty Oil/Sludge Discharge Pump,exact
+18,HYDROPHORE TANK,1,200 l.,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),22,Hydrophore Tank,exact
+19,HYDROPHORE PUMP,2,"Q=1,5; p=2,7 bar",extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),21,Hydrophore Pump,exact
+20,VALVE CHEST - FUEL OIL,1,2 + 2 cells.; ND 50,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),42,Valve Chest -Fuel Oil,approximate
+21,FUEL OIL TRANSFER PUMP,1,Q=5; p=2 bar,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),43,Fuel oil transfer pump,exact
+22,VALVE CHEST - BALLAST,1,3 + 3 + 2 cells.; ND 50,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),44,Valve Chest -Ballast,approximate
+23,BATTERY BOX,3,XXX,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),91,Battery Box,exact
+24,TRANSFORMER,2,3x440/230 volt; 99 kVA,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),92,Transformer,exact
+25,MAIN SWITCHBOARD,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),93,Main Switchboard,exact
+26,FREQUENCY CONVERTER,2,500 kw.; 3x440V.,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),94,Frequency Converter,exact
+27,FREQUENCY CONVERTER BOWTHRUSTER,1,200 kw.; 3x440V.,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),95,Frequency Converter Bowthruster,exact
+28,EL. STARTER BOXES.,,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),96,El. Starter Boxes,exact
+29,TUNED FILTER,2,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),45,Tuned Filter,exact
+30,PORT SIDE STEERING GEAR TANK,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),46,Port Side Steering Gear Tank,exact
+31,PORT SIDE PM AZIMUTH DRIVE,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),47,Port Side PM Azimuth Drive,exact
+32,PORT SIDE CENTRAL SHAFT TANK,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),48,Port Side Central Shaft Tank,exact
+33,PORT SIDE PM AZIMUTH DRIVE,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),47,Port Side PM Azimuth Drive,exact
+34,SB SIDE CENTRAL SHAFT TANK,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),50,SB Side Central Shaft Tank,exact
+35,SB SIDE PM AZIMUTH DRIVE,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),51,SB Side PM Azimuth Drive,exact
+36,WATER UNIT,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),52,Water Unit,exact
+37,HOTWATER TANK,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),53,Hot Water Tank,approximate
+38,AIR COMPRESSOR,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),54,Air Compressor,exact
+39,AIR TANK,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),55,Air Tank,exact
+40,CHILLER,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),56,Chiller,exact
+41,HYDRAULIC GENERATOR,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),57,Hydraulic Generator,exact
+42,OW SEPARATOR,1,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),,,
+43,EL. CABINET,4,,extended/CJOB/Engine Room Arrangement Rev0.dwg (equipment table),97,El. Cabinets,approximate

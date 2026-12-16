@@ -1,0 +1,14 @@
+topic,what,sources,note
+Tank volume,No 5 Dbb fresh water: SARC 18.659 m3 vs C-JOB net 11.14 m3 (ratio 1.675),Tank Arrangement DXF; SARC booklet 3.3,"SARC gives volume, C-JOB gives net volume; most tanks agree within 3 %. Larger gaps need checking."
+Tank volume,15_P New fuel oil tank: SARC 8.408 m3 vs C-JOB net 8.0 m3 (ratio 1.051),Tank Arrangement DXF; SARC booklet 3.3,"SARC gives volume, C-JOB gives net volume; most tanks agree within 3 %. Larger gaps need checking."
+Tank volume,15_SB New fuel oil tank: SARC 8.408 m3 vs C-JOB net 8.0 m3 (ratio 1.051),Tank Arrangement DXF; SARC booklet 3.3,"SARC gives volume, C-JOB gives net volume; most tanks agree within 3 %. Larger gaps need checking."
+Moulded depth,SARC booklet 4.137 m vs 4.287 m on the drawings and the freeboard calculation,SARC booklet; Freeboard Calculation; metadata,Possibly a different baseline after the lengthening. Not clarified.
+Tank table total,"""Total water ballast"" on the tank arrangement gives 62.3 m3 and 64.73 t; the rows above it add up to 62.73 m3 and 64.3 t",Tank Arrangement DXF (table),"The difference is in the drawing itself, not in this compilation."
+Duplicate cranes in the equipment list,"Items 77 and 85 are both a main deck crane, and items 78 and 86 both a CTD crane.",README known issues / equipment list,
+Azimuth drives listed more than once,Items 47 and 49 are both named “Port Side PM Azimuth Drive”; item 76 lists the same drives again as “Azipod 500 kW”.,README known issues / equipment list,
+Main engine rating,450 kW in the list of main equipment (item 72) and the specification; 475 kW on the engine room arrangement.,README known issues / equipment list,
+Propulsion in the GA metadata,"The metadata infers cycloidal propulsors from the GA geometry. That is wrong: the engine room arrangement identifies PM azimuth drives, port and starboard.",README known issues / equipment list,
+Deadweight,164 t on the GA drawing; 169 t on the lines plan and engine room arrangement.,README known issues / equipment list,
+Depth to A-deck,6.60 m on the GA drawing; 6.687 m on the lines plan and engine room arrangement.,README known issues / equipment list,
+Tank list in the metadata,"Does not reconcile with the capacity totals. Use Tank Plan Rev1 (tanks 1–15, 202.42 m³ net) instead.",README known issues / equipment list,
+Broken references in the weight calculation,Row 8 (ship common systems) of the weight calculation spreadsheet shows #REF! in three cells; its weight and centre of gravity still compute.,README known issues / equipment list,

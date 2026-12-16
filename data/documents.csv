@@ -1,0 +1,26 @@
+id,title,kind,origin,project_doc_no,path,formats,group,in_repo,licence
+ga-gunnerus,General arrangement,drawing,polarkonsult,,polarkonsult/GA Gunnerus Rev1,dwg pdf,"Deckhouse and superstructure, Deck handling and research equipment, Accommodation and outfitting, Lifesaving equipment",yes,CC BY-NC 4.0
+tank-plan,Tank plan,drawing,polarkonsult,,polarkonsult/Tank Plan Rev1,dwg pdf,Hull and structure,yes,CC BY-NC 4.0
+lines-plan,Lines plan,drawing,polarkonsult,,polarkonsult/Lines Plan Rev0,dwg pdf,Hull and structure,yes,CC BY-NC 4.0
+profile-and-plan,Profile and plan,drawing,polarkonsult,,polarkonsult/Profile and Plan Rev0,dwg pdf,Hull and structure,yes,CC BY-NC 4.0
+midship-section,Midship section,drawing,polarkonsult,,polarkonsult/Midship Section Rev0,dwg pdf,Hull and structure,yes,CC BY-NC 4.0
+shell-expansion,Shell expansion,drawing,polarkonsult,,polarkonsult/Shell Expansion Rev0,dwg pdf,Hull and structure,yes,CC BY-NC 4.0
+engine-room-arrangement,Engine room arrangement,drawing,C-JOB / NTNU,25.1142-052-100,extended/CJOB/Engine Room Arrangement Rev0,dwg pdf,Propulsion and machinery,yes,CC BY-NC 4.0
+construction-plan-deck-and-double-bottom,"Construction plan, deck and double bottom",drawing,C-JOB / NTNU,25.1142-100-120,extended/CJOB/Construction Plan Deck and Double Bottom Rev0,dwg pdf,"Hull and structure, Deckhouse and superstructure",yes,CC BY-NC 4.0
+construction-plan-longitudinal-section,"Construction plan, longitudinal section",drawing,C-JOB / NTNU,25.1142-100-121,extended/CJOB/Construction Plan Longitudinal Section Rev0,dwg pdf,"Hull and structure, Deckhouse and superstructure",yes,CC BY-NC 4.0
+construction-plan-transverse-section,"Construction plan, transverse section",drawing,C-JOB / NTNU,25.1142-100-122,extended/CJOB/Construction Plan Transverse Section Rev0,dwg pdf,Hull and structure,yes,CC BY-NC 4.0
+draught-and-hullmarks,Draught and hullmarks,drawing,C-JOB / NTNU,25.1142-650-102,extended/CJOB/Draught and Hullmarks Rev0,dwg pdf,Hull and structure,yes,CC BY-NC 4.0
+freeboard-plan,Freeboard plan,drawing,C-JOB / NTNU,25.1142-000-019,extended/CJOB/Freeboard Plan Rev0,dwg pdf,"Hull and structure, Deckhouse and superstructure, Accommodation and outfitting",yes,CC BY-NC 4.0
+retractable-telescopic-divers-platform-arrangement,Diver's platform arrangement,drawing,C-JOB / NTNU,25.1142-560-000,extended/CJOB/Retractable Telescopic Diver's Platform Arrangement Rev0,dwg pdf,Deck handling and research equipment,yes,CC BY-NC 4.0
+safety-fire-zone-plan,Safety fire zone plan,drawing,C-JOB / NTNU,25.1142-570-100,extended/CJOB/Safety Fire Zone Plan Rev0,dwg pdf,"Deckhouse and superstructure, Accommodation and outfitting, Lifesaving equipment",yes,CC BY-NC 4.0
+tank-arrangement,Tank arrangement,drawing,C-JOB / NTNU,25.1142-000-009,extended/CJOB/Tank Arrangement Rev0,dwg pdf,Hull and structure,yes,CC BY-NC 4.0
+weight-calculation,Weight calculation,document,C-JOB / NTNU,25.1142-000-002,extended/CJOB/docs/Weight Calculation Rev0,pdf xlsx,,yes,CC BY-NC 4.0
+gt-nt,Gross and net tonnage calculation,document,C-JOB / NTNU,25.1142-000-024,extended/CJOB/docs/Gross and Net Tonnage Calculation Rev0,pdf xlsm,,yes,CC BY-NC 4.0
+freeboard-calculation,Freeboard calculation,document,C-JOB / NTNU,25.1142-000-020,extended/CJOB/docs/Freeboard Calculation Rev0,pdf,,yes,CC BY-NC 4.0
+specification,Specification,document,C-JOB / NTNU,25.1142-030-005,extended/CJOB/docs/Specification Rev0,pdf,,yes,CC BY-NC 4.0
+list-main-equipment,List of main equipment,document,C-JOB / NTNU,25.1142-080-309,extended/CJOB/docs/List of Main Equipment Rev0,pdf,,yes,CC BY-NC 4.0
+list-project-documents,List of project documents,document,C-JOB / NTNU,25.1142-080-001,extended/CJOB/docs/List of Project Documents Rev0,pdf,,yes,CC BY-NC 4.0
+model-3d,3D model (glTF),model,C-JOB / NTNU,25.1142-000-113,derived/3d/gunnerus,glb,,yes,CC BY-NC 4.0
+sarc-booklet,Ship data and stability calculations (preliminary),document,SARC,SARC 4353.5,sarc/docs/Gunnerus_ship_data_booklet_SARC_4353.5,pdf,,yes,CC BY-NC 4.0
+sarc-hull,Outer hull from PIAS for CADMATIC,model,SARC,,sarc/hull/gunnerus.2CADMATIC,igs,,yes,CC BY-NC 4.0
+metadata,Structured ship metadata (SFI / VIS),data,NTNU,,metadata/gunnerus_metadata,json,,yes,CC BY-NC 4.0

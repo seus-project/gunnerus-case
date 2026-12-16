@@ -1,0 +1,25 @@
+group,tank_no,name,frames,net_volume_m3,mass_t,source,sarc_tank,sarc_name,sarc_volume_m3,sarc_mass_t,sarc_vcg_m,sarc_lcg_m,sarc_tcg_m,match,sarc_over_cjob
+Water Ballast,No 1,Dbb water ballast,48...51,5.64,5.78,extended/CJOB/Tank Arrangement Rev0.dwg (table),01,Technical water,5.773,5.917,1.295,29.702,-0.0,tank number,1.024
+Water Ballast,No 3sb,Dbb water ballast,32...40,12.81,13.13,extended/CJOB/Tank Arrangement Rev0.dwg (table),03_SB,Technical water,12.848,13.17,1.251,22.839,2.611,tank number,1.003
+Water Ballast,No 3p,Dbb water ballast,32...40,12.81,13.13,extended/CJOB/Tank Arrangement Rev0.dwg (table),03_P,Technical water,12.848,13.17,1.251,22.839,-2.611,tank number,1.003
+Water Ballast,No 12,Roll dumping tank,8...11,21.17,21.7,extended/CJOB/Tank Arrangement Rev0.dwg (table),12,Roll damp tk,21.485,22.022,3.375,4.75,0.0,tank number,1.015
+Water Ballast,No 13sb,Wing tank water ballast,2...8,5.15,5.28,extended/CJOB/Tank Arrangement Rev0.dwg (table),13_SB,Technical water,5.043,5.169,3.23,2.615,4.291,tank number,0.979
+Water Ballast,No 13p,Wing tank water ballast,2...8,5.15,5.28,extended/CJOB/Tank Arrangement Rev0.dwg (table),13_P,Technical water,5.043,5.169,3.23,2.615,-4.291,tank number,0.979
+Fresh Water tanks,No 5,Dbb fresh water,32...37,11.14,11.14,extended/CJOB/Tank Arrangement Rev0.dwg (table),05,Fresh water,18.659,18.659,0.944,21.326,-0.0,tank number,1.675
+Fuel Oil tanks,No 2sb,Dbb fuel oil,40...48,11.87,9.85,extended/CJOB/Tank Arrangement Rev0.dwg (table),02_SB,Fuel oil,11.856,9.84,1.256,26.651,1.402,tank number,0.999
+Fuel Oil tanks,No 2p,Dbb fuel oil,40...48,11.87,9.85,extended/CJOB/Tank Arrangement Rev0.dwg (table),02_P,Fuel oil,11.856,9.84,1.256,26.651,-1.402,tank number,0.999
+Fuel Oil tanks,No 6sb,Dbb fuel oil settling,20...28,7.79,6.47,extended/CJOB/Tank Arrangement Rev0.dwg (table),06_SB,Fuel oil,7.976,6.62,0.615,12.097,0.907,tank number,1.024
+Fuel Oil tanks,No 6p,Dbb fuel oil,20...28,7.79,6.47,extended/CJOB/Tank Arrangement Rev0.dwg (table),06_P,Fuel oil,7.976,6.62,0.615,12.097,-0.907,tank number,1.024
+Fuel Oil tanks,No 11sb,FO Service tank,17...20,2.21,1.84,extended/CJOB/Tank Arrangement Rev0.dwg (table),11_SB,Fuel oil service,2.212,1.836,2.739,9.233,4.15,tank number,1.001
+Fuel Oil tanks,No 11p,FO Service tank,16...19,2.21,1.84,extended/CJOB/Tank Arrangement Rev0.dwg (table),11_P,Fuel oil service,2.212,1.836,2.739,8.85,-4.15,tank number,1.001
+Fuel Oil tanks,,New fuel oil tank,A...I,8.0,6.64,extended/CJOB/Tank Arrangement Rev0.dwg (table),15_P,Fuel oil tank,8.408,6.979,0.635,16.016,-0.908,inferred: new fuel oil tanks = No 15,1.051
+Fuel Oil tanks,,New fuel oil tank,A...I,8.0,6.64,extended/CJOB/Tank Arrangement Rev0.dwg (table),15_SB,Fuel oil tank,8.408,6.979,0.635,16.016,0.908,inferred: new fuel oil tanks = No 15,1.051
+Misc,No 7sb,Black sewage,22...26,3.23,3.23,extended/CJOB/Tank Arrangement Rev0.dwg (table),07_SB,Black water,3.302,3.302,0.648,11.993,2.672,tank number,1.022
+Misc,No 7p,Gray sewage,22...26,3.23,3.23,extended/CJOB/Tank Arrangement Rev0.dwg (table),07_P,Grey water,3.302,3.302,0.648,11.993,-2.672,tank number,1.022
+Misc,,Black water new,A...E,,,extended/CJOB/Tank Arrangement Rev0.dwg (table),14_SB,Black water,2.992,2.992,0.699,14.988,2.668,inferred: new grey/black water tanks = No 14,
+Misc,,Gray water new,A...E,,,extended/CJOB/Tank Arrangement Rev0.dwg (table),14_P,Grey water,2.992,2.992,0.699,14.988,-2.668,inferred: new grey/black water tanks = No 14,
+Misc,No 8,Sludge,20...22,1.7,1.53,extended/CJOB/Tank Arrangement Rev0.dwg (table),08,Sludge,1.691,1.691,0.624,10.498,2.675,tank number,0.995
+Misc,No 9,Waste,18...20,1.78,1.6,extended/CJOB/Tank Arrangement Rev0.dwg (table),09,Waste oil,1.746,1.746,0.594,9.496,2.681,tank number,0.981
+Misc,No 10,Bilge,18...22,3.48,3.48,extended/CJOB/Tank Arrangement Rev0.dwg (table),10,Bilge,3.437,3.437,0.609,9.989,-2.678,tank number,0.988
+Dry/cargo compartments,No 4,Dbb dry tank,37...40,,,extended/CJOB/Tank Arrangement Rev0.dwg (table),,,,,,,,,
+Dry/cargo compartments,,Cargo hold aft,2...8,42.45,,extended/CJOB/Tank Arrangement Rev0.dwg (table),,,,,,,,,
