@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "id": "door-case",
+      "title": "Door case: one change, step by step",
+      "summary": "Door 304 on the A-deck moves 30 cm aft. In a synthetic mock-up project the change is recorded as an open issue, the affected drawings are revised and released, a new part is added and the stability check is re-run.",
+      "authors": [
+        "Jisang Ha",
+        "Henrique M. Gaspar"
+      ],
+      "organisation": "NTNU",
+      "date": "2024-12-04",
+      "tags": [
+        "Change management",
+        "PLM",
+        "SFI",
+        "Stability"
+      ],
+      "thumb": "door-case.webp",
+      "folder": "cases/door-case",
+      "files": [
+        {
+          "label": "Companion document (PDF)",
+          "path": "cases/door-case/SEUS_Gunnerus_door_case_report.pdf"
+        }
+      ],
+      "page": "door-case.html"
+    }
+  ]
+}
