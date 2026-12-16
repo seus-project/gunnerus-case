@@ -1,0 +1,69 @@
+{
+  "upload_type": "dataset",
+  "title": "Gunnerus Case: drawings, 3D model, metadata and SEUS cases",
+  "description": "<p>R/V Gunnerus as an open case for SEUS (Smart European Shipbuilding). Production drawings (DWG and A0 PDF), a 3D CAD model, engineering documents and structured metadata for the NTNU research vessel R/V Gunnerus, plus SEUS cases built on them (user cases, student work, training material).</p><p>Based on the Gunnerus Open Data Set (doi:10.5281/zenodo.22983657) organised by Jisang Ha and Henrique M. Gaspar (NTNU). Drawings and design data courtesy of polarkonsult. Derivative drawings, 3D model and engineering documents by C-JOB and NTNU. Published by NTNU.</p><p>Licence: CC BY-NC 4.0. The C-JOB engineering documents in <code>extended/CJOB/docs/</code> are also CC BY-NC 4.0. Commercial use requires approval from polarkonsult.</p><p>Attribution: Gunnerus open data, courtesy of polarkonsult, published by NTNU. Licensed under CC BY-NC 4.0.</p>",
+  "creators": [
+    {
+      "name": "Ha, Jisang",
+      "affiliation": "Norwegian University of Science and Technology (NTNU)"
+    },
+    {
+      "name": "Gaspar, Henrique M.",
+      "affiliation": "Norwegian University of Science and Technology (NTNU)"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Norwegian University of Science and Technology (NTNU)",
+      "type": "HostingInstitution"
+    },
+    {
+      "name": "polarkonsult AS",
+      "type": "RightsHolder"
+    },
+    {
+      "name": "C-JOB Naval Architects",
+      "type": "Producer"
+    }
+  ],
+  "license": "cc-by-nc-4.0",
+  "access_right": "open",
+  "grants": [
+    {
+      "id": "10.3030/101096224"
+    }
+  ],
+  "keywords": [
+    "SEUS",
+    "smart european shipbuilding",
+    "naval architecture",
+    "ship design",
+    "research vessel",
+    "open data",
+    "CAD",
+    "PLM",
+    "general arrangement",
+    "SFI group system",
+    "DNV VIS",
+    "NTNU",
+    "Gunnerus"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/seus-project/gunnerus-case",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://seus-project.github.io/gunnerus-case/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.22983657",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ],
+  "language": "eng"
+}
