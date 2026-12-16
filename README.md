@@ -9,7 +9,7 @@
 
 | At a glance | |
 | --- | --- |
-| Drawings | 15 production drawings, each as DWG, DXF and A0 PDF |
+| Drawings | 15 production drawings, each as DWG and A0 PDF |
 | 3D model | Hull and superstructure as a light glTF (3.5 MB) in [`derived/`](derived/README.md); the full CAD model (Rhino, STEP, 1.1 GB) stays in the [Gunnerus Open Data Set](https://github.com/shiplab/gunnerus) |
 | Documents | Weight, tonnage and freeboard calculations, specification, equipment and document lists |
 | Stability | Outer hull model and a preliminary ship data and stability booklet in [`sarc/`](sarc/README.md) |
@@ -43,7 +43,7 @@ Everything published here traces back to drawings by the vessel's designer, **po
 
 **Browse or download single files** on GitHub, or from the drawing gallery on the [website](https://seus-project.github.io/gunnerus-case/#drawings).
 
-**Clone the repository** (about 200 MB):
+**Clone the repository** (about 100 MB):
 
 ```sh
 git clone https://github.com/seus-project/gunnerus-case.git
@@ -57,7 +57,7 @@ git clone https://github.com/seus-project/gunnerus-case.git
 
 ### Drawings
 
-Each drawing is supplied as `.dwg`, `.dxf` and a plotted A0 `.pdf`. The folders are named after the design office each drawing comes from.
+Each drawing is supplied as `.dwg` and a plotted A0 `.pdf`. DXF exports of the same drawings are in the [Gunnerus Open Data Set](https://github.com/shiplab/gunnerus). The folders are named after the design office each drawing comes from.
 
 | Drawing | Folder | Scale | Sheet date |
 | --- | --- | --- | --- |
@@ -98,8 +98,6 @@ The folder READMEs describe what each sheet shows. [`polarkonsult/README.md`](po
 | Format | Notes |
 | --- | --- |
 | `.dwg` | Native AutoCAD drawing (AC1032, AutoCAD 2018 format). The authoritative source. |
-| `.dxf` | ASCII exchange format, for tools that cannot read DWG. |
-| `.dxf.zip` | The DXF files of the general arrangement and the lines plan (56 and 45 MB) are zipped (6 and 7 MB), to stay under GitHub's upload limit. |
 | `.pdf` | Plotted A0 sheet, for quick viewing. |
 
 - **Units.** Drawing units are millimetres. Waterlines are labelled `WL <mm>` above the baseline.
