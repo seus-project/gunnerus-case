@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Data explorer · SEUS Gunnerus Case</title>
+<meta name="description" content="A proto-PDM view of the Gunnerus documents: browse by lifecycle folder, type, SFI group or origin, with thumbnails, metadata and links to the files.">
+<link rel="stylesheet" href="assets/page.css">
+<style>
+.wide{max-width:1440px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.stat{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:10px 16px;min-width:130px}
+.stat b{display:block;font:800 1.45rem/1.1 var(--body);color:#38414a}.stat span{font-size:.76rem;color:var(--ink-3)}
+.tool{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:10px 14px;margin-bottom:14px}
+.tool label{font:700 .72rem var(--body);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3)}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.seg button{font:600 .85rem var(--body);border:0;background:#fff;padding:8px 14px;cursor:pointer;color:#38414a;border-right:1px solid var(--rule)}
+.seg button:last-child{border-right:0}.seg button[aria-pressed=true]{background:#38414a;color:#fff}
+.tool input[type=search]{font:inherit;font-size:.9rem;padding:8px 12px;border:1px solid var(--rule);border-radius:8px;min-width:230px;flex:1;max-width:380px}
+.tool .count{margin-left:auto;font:.8rem var(--mono);color:var(--ink-3)}
+.pdm{display:grid;grid-template-columns:220px minmax(0,1fr) 350px;gap:16px;align-items:start}
+@media(max-width:1180px){.pdm{grid-template-columns:230px minmax(0,1fr)}.detail{grid-column:1/-1;position:static!important;max-height:none!important}}
+@media(max-width:760px){.pdm{grid-template-columns:1fr}}
+.nav2,.vault,.detail{background:var(--sheet);border:1px solid var(--rule);border-radius:10px}
+.nav2{padding:8px;position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto}
+.nav2 h3{font:700 .7rem var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin:8px 10px 6px}
+.nav2 button{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;font:600 .88rem var(--body);border:0;background:none;padding:9px 10px;border-radius:7px;cursor:pointer;color:#38414a}
+.nav2 button:hover{background:#f5f6f8}.nav2 button[aria-current=true]{background:#fdf1e6;color:#a85c17}
+.nav2 button i{font:normal .75rem var(--mono);color:var(--ink-3);background:#eef0f3;border-radius:999px;padding:1px 8px;align-self:center}
+.nav2 button[aria-current=true] i{background:#fff;color:#a85c17}
+.nav2 .nt{font-size:.74rem;color:var(--ink-3);margin:8px 10px}
+.vault{overflow:auto}
+table.v{width:100%;border-collapse:collapse;font-size:.86rem}
+table.v th{position:sticky;top:0;background:#fafbfc;font:600 .68rem var(--mono);text-transform:uppercase;letter-spacing:.06em;text-align:left;color:var(--ink-3);padding:10px 7px;border-bottom:1px solid var(--rule);cursor:pointer;white-space:nowrap}
+table.v th[aria-sort]::after{content:" ▲";color:#a85c17}table.v th[aria-sort=descending]::after{content:" ▼"}
+table.v td{padding:8px 7px;border-bottom:1px solid var(--rule-2);vertical-align:middle}
+table.v td{white-space:nowrap}table.v td.t,table.v td.ty{white-space:normal}table.v td.t{min-width:170px}table.v tr.r{cursor:pointer}table.v tr.r:hover td{background:#fafbfc}table.v tr.sel td{background:#fdf1e6}
+.tn{width:76px;height:54px;border:1px solid var(--rule);border-radius:5px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.tn img{width:100%;height:100%;object-fit:contain}.tn span{font:700 .6rem var(--body);color:var(--ink-3);text-transform:uppercase;text-align:center;line-height:1.2}
+td.t b{display:block;font-size:.92rem;color:#22282e}td.t small{font:.72rem var(--mono);color:var(--ink-3)}
+.bdg{font:700 .66rem var(--body);text-transform:uppercase;letter-spacing:.05em;padding:2px 8px;border-radius:999px;background:#eef0f3;color:#38414a;white-space:nowrap}
+.bdg.o-cjob{background:#fdf1e6;color:#a85c17}.bdg.o-sarc{background:#eaedf5;color:#3d4b73}.bdg.o-pk{background:#e6ecee;color:#3b4d52}
+.fm{display:inline-block;font:600 .7rem var(--mono);border:1px solid var(--rule);border-radius:5px;padding:1px 6px;margin:1px 2px 1px 0;background:#fff;color:#5b6670;text-decoration:none}
+a.fm{color:#a85c17;border-color:#e6c9a8}a.fm:hover{background:#fdf1e6}
+.detail{position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto;padding:14px}
+.detail .empty{color:var(--ink-3);font-size:.9rem;padding:20px 6px}
+.pv{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:4px;display:flex;align-items:center;justify-content:center;min-height:150px}.pv img{max-width:100%;max-height:300px}
+.detail h2{font-size:1.1rem;margin:12px 0 4px}.detail p.d{font-size:.86rem;color:var(--ink-3);margin:0 0 8px}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.acts a,.acts span.b{font:700 .78rem var(--body);padding:7px 11px;border-radius:7px;border:1px solid var(--rule);text-decoration:none;background:#fff;color:#38414a}
+.acts a.p{background:#c8711f;border-color:#c8711f;color:#fff}.acts a:hover{border-color:#c8711f}.acts span.b{color:var(--ink-3)}
+.sec{font:700 .68rem var(--body);text-transform:uppercase;letter-spacing:.08em;color:#a85c17;margin:14px 0 4px;border-bottom:1px solid var(--rule);padding-bottom:3px}
+dl.md{display:grid;grid-template-columns:104px 1fr;margin:0;font-size:.82rem}
+dl.md dt{font:600 .66rem var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);padding:5px 0;border-bottom:1px solid var(--rule-2)}
+dl.md dd{margin:0;padding:5px 0;border-bottom:1px solid var(--rule-2);overflow-wrap:anywhere}
+.files{list-style:none;margin:0;padding:0;font-size:.8rem}.files li{display:flex;justify-content:space-between;gap:8px;padding:4px 0;border-bottom:1px solid var(--rule-2)}.files .mono{overflow-wrap:anywhere}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.note{font-size:.84rem;color:var(--ink-3);max-width:80ch;margin:8px 0}
+h2.sh2{font-size:1.5rem;margin:40px 0 4px}
+.tabs2{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.tbl{width:100%;border-collapse:collapse;font-size:.86rem;background:var(--sheet);border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.tbl th{font:600 .7rem var(--mono);text-transform:uppercase;letter-spacing:.06em;text-align:left;color:var(--ink-3);padding:9px 10px;border-bottom:1px solid var(--rule);background:#fafbfc}
+.tbl td{padding:8px 10px;border-bottom:1px solid var(--rule-2);vertical-align:top}
+.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tbl tr.warn td{background:#fff8ee}
+.panel{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:18px 20px;margin-top:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:820px){.two{grid-template-columns:1fr}}
+.hb{display:grid;grid-template-columns:34px 1fr 64px;gap:8px;align-items:center;font:.76rem var(--mono);margin:5px 0}
+.hb i{display:block;height:12px;border-radius:3px}
+.note{font-size:.86rem;color:var(--ink-3);max-width:80ch;margin:8px 0}
+h2.sh2{font-size:1.5rem;margin:40px 0 4px}
+.toc{columns:2;column-gap:28px;font-size:.88rem;margin:0;padding:0;list-style:none}.toc li{break-inside:avoid;padding:3px 0;display:flex;justify-content:space-between;gap:10px;border-bottom:1px dotted var(--rule)}.toc .l1{font-weight:700}.toc .l2{padding-left:16px;color:var(--ink-2)}
+@media(max-width:700px){.toc{columns:1}}
+#tables .ttabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 14px}
+#tables .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+#tables input[type=search],#tables select{font:400 .95rem var(--body);padding:9px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--sheet);color:var(--ink)}
+#tables input[type=search]{min-width:min(320px,100%)}
+#tables .count{font:400 .85rem var(--mono);color:var(--ink-3)}
+#tables .dl{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+#tables .split{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+#tables .split.has-detail{grid-template-columns:minmax(0,1fr) 380px;align-items:start}
+@media (max-width:980px){#tables .split.has-detail{grid-template-columns:1fr}}
+#tables .tw{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;overflow:auto;max-height:70vh}
+#tables table{border-collapse:collapse;width:100%;font-size:.9rem}
+#tables th,#tables td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule-2);vertical-align:top}
+#tables th{position:sticky;top:0;background:var(--sheet);font:600 .74rem/1.2 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);border-bottom:1px solid var(--rule);z-index:1}
+#tables td.num,#tables th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+#tables tr.pick{cursor:pointer}
+#tables tr.pick:hover td{background:var(--rule-2)}
+#tables tr.sel td{background:var(--ntnu-wash)}
+#tables .tag{display:inline-block;font:500 .74rem/1 var(--mono);padding:3px 6px;border-radius:4px;background:var(--rule-2);color:var(--ink-2);margin:1px 2px 1px 0;border:0;cursor:pointer}
+#tables .tag:hover{background:var(--ntnu-wash);color:var(--ntnu-ink)}
+#tables .tag.warn{background:var(--ntnu-wash);color:var(--ntnu-ink)}
+#tables .tdetail{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:16px;position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto}
+#tables .tdetail h2{font-size:1.6rem;margin-bottom:6px}
+#tables .tdetail dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:12px 0;font-size:.9rem}
+#tables .tdetail dt{color:var(--ink-3);font:500 .74rem/1.6 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+#tables .tdetail dd{margin:0}
+#tables .tdetail h3{font:600 .78rem/1.2 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--ink-3);margin:16px 0 6px}
+#tables .tdetail ul{margin:0;padding-left:18px;font-size:.9rem}
+#tables .sums{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+#tables .sum{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:10px 14px}
+#tables .sum b{display:block;font:600 1.5rem var(--display)}
+#tables .sum span{font:400 .76rem var(--mono);color:var(--ink-3)}
+#tables .issue{background:var(--sheet);border:1px solid var(--rule);border-left:4px solid var(--ntnu);border-radius:6px;padding:12px 14px;margin-bottom:10px}
+#tables .issue b{font:600 1.1rem var(--display)}
+#tables .issue p{font-size:.92rem;color:var(--ink-2)}
+#tables .lead{max-width:70ch;color:var(--ink-3);font-size:.95rem;margin-bottom:12px}
+#tables .muted{color:var(--ink-3)}
+.ttabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.ttabs button{font:600 .92rem var(--body);padding:8px 14px;border-radius:999px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);cursor:pointer}
+.ttabs button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.ttabs button span{font:400 .78rem var(--mono);opacity:.7;margin-left:4px}
+
+</style>
+<link rel="stylesheet" href="assets/seus.css">
+</head>
+<body>
+<a class="skip" href="#main" style="position:absolute;left:-999px">Skip to content</a>
+<header class="gt"><div class="gt-in">
+<a class="gt-brand" href="https://seus-project.eu/" aria-label="SEUS project website"><img src="assets/img/logo-ntnu.png" alt="SEUS: Smart European Shipbuilding"></a>
+<span class="gt-name">Gunnerus<br>Case</span>
+<a class="gt-site ext" href="https://seus-project.eu/" target="_blank" rel="noopener">seus-project.eu</a>
+</div></header>
+<div class="cb"><div class="cb-in">
+<nav aria-label="Gunnerus case"><a href="index.html">Overview</a><a href="documents.html" aria-current="page">Data explorer</a><a href="door-case.html">Cases</a><a href="sarc.html">Stability</a><a href="explorer.html">3D explorer</a><a href="views.html">2D CAD</a></nav></div></div><section class="ph"><div class="ph-in"><p class="k">Data explorer · documents and shipbuilding data</p><h1>Data explorer</h1><p class="l">Documents with thumbnails and metadata, by lifecycle folder, document type, SFI group or origin, and the tables read from the drawings: tanks, equipment, engine room, openings and the differences between sources.</p></div></section><main id="main">
+  <div class="wrap wide" style="padding-top:28px">
+    <div class="ttabs" role="tablist" id="ttabs" aria-label="Data explorer"></div>
+    <div id="pdm">
+    <div class="stats" id="stats"></div>
+    <div class="tool" role="search">
+      <label>Browse by</label>
+      <div class="seg" id="seg" role="group" aria-label="Browse by"></div>
+      <input type="search" id="q" placeholder="Search number, title, layer, label" aria-label="Search documents">
+      <span class="count" id="cnt"></span>
+    </div>
+    <div class="pdm">
+      <nav class="nav2" id="nav" aria-label="Folders"></nav>
+      <div class="vault"><table class="v"><thead><tr id="thead"></tr></thead><tbody id="rows"></tbody></table></div>
+      <aside class="detail" id="detail" aria-live="polite"></aside>
+    </div>
+    </div>
+    <div id="tables" hidden><div id="tview"></div></div>
+
+    <p class="note" style="margin-top:24px">Values are copied from the drawings and documents. They are preliminary, not checked against the real vessel, and not for construction, operation or any safety-critical use. Lifecycle folders and SFI groups are proposed by SEUS for browsing and are set in <code>data/tools/build_metadata.py</code>. The metadata is in <code>metadata/catalogue.json</code> and, for each document, <code>metadata/documents/&lt;id&gt;.json</code>.</p>
+  </div>
+</main><footer class="sf"><div class="sf-in">
+<div class="eu-ack"><img src="assets/img/eu-cofunded.svg" alt="Co-funded by the European Union"><p>This Gunnerus repository is co-funded by the European Union through the SEUS project, Horizon Europe Framework Programme (HORIZON), grant agreement No 101096224. Views and opinions expressed are those of the author(s) only and do not necessarily reflect those of the European Union or the granting authority. Neither the European Union nor the granting authority can be held responsible for them. Data shared for education and research under CC BY-NC 4.0; preliminary, not for construction, operation or any safety-critical use.</p></div>
+<div class="sf-bot"><span>Based on the <a class="ext" href="https://github.com/shiplab/gunnerus" target="_blank" rel="noopener">NTNU Gunnerus Open Data Set</a> · Data: polarkonsult, C-JOB, NTNU, SARC · CC BY-NC 4.0</span><span><a class="ext" href="https://seus-project.eu/" target="_blank" rel="noopener">seus-project.eu</a> · Source: <a class="ext" href="https://github.com/seus-project/gunnerus-case" target="_blank" rel="noopener">GitHub repository</a></span></div>
+</div></footer>
+
+<script>
+const REPO="https://github.com/seus-project/gunnerus-case";
+const LIVE=REPO.startsWith("http");
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const enc=p=>p.split("/").map(encodeURIComponent).join("/");
+const fb=n=>n==null?"Git LFS":n<1024?n+" B":n<1048576?(n/1024).toFixed(0)+" kB":(n/1048576).toFixed(1)+" MB";
+const nf=(v,d=0)=>v==null||v===""?"–":Number(v).toLocaleString("en-GB",{minimumFractionDigits:d,maximumFractionDigits:d});
+let C=null,view="lifecycle",node="",q="",sk="no",sd=1,sel=null,st="part";
+const VIEWS=[["lifecycle","Lifecycle folder"],["type","Document type"],["sfi","SFI group"],["origin","Origin"]];
+const oc=o=>/SARC/.test(o)?"o-sarc":/C-JOB/.test(o)?"o-cjob":/polark/i.test(o)?"o-pk":"";
+const keys=d=>view==="lifecycle"?[d.lifecycle]:view==="type"?[d.doc_type]:view==="sfi"?d.sfi.map(x=>x.code+" "+x.name):[d.origin];
+const date=d=>d.cad?.drawing_date||(d.pdf?.created&&!isNaN(Date.parse(d.pdf.created))?new Date(d.pdf.created).toISOString().slice(0,10):"");
+const size=d=>d.files.reduce((s,f)=>s+(f.bytes||0),0);
+const flink=(f,cls="fm")=>LIVE?`<a class="${cls}" href="${REPO}/blob/main/${enc(f.path)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${f.format}</a>`:`<span class="${cls==="fm"?"fm":"b"}">${f.format}</span>`;
+function match(d){if(!q)return true;const h=[d.title,d.id,d.document_no,d.description,d.origin,d.lifecycle,d.doc_type,d.cad?.based_on,...d.sfi.map(x=>x.name),...(d.cad?.top_layers||[]).map(l=>l.layer)].join(" ").toLowerCase();return q.toLowerCase().split(/\s+/).filter(Boolean).every(w=>h.includes(w))}
+function stats(){const docs=C.documents,fm=new Set(docs.flatMap(d=>d.files.map(f=>f.format)));
+ $("stats").innerHTML=[[docs.length,"documents"],[docs.filter(d=>d.doc_type==="Drawing").length,"drawings"],[docs.reduce((n,d)=>n+d.files.length,0),"files in "+fm.size+" formats"],[fb(docs.reduce((n,d)=>n+size(d),0)),"without Git LFS files"],[new Set(docs.map(d=>d.lifecycle)).size,"lifecycle folders"],[docs.filter(d=>d.revision).length,"with a revision"]].map(([n,l])=>`<div class="stat"><b>${typeof n==="number"?nf(n):n}</b><span>${l}</span></div>`).join("")}
+function seg(){$("seg").innerHTML=VIEWS.map(([k,l])=>`<button type="button" data-k="${k}" aria-pressed="${k===view}">${l}</button>`).join("")}
+function navi(){const m=new Map();C.documents.filter(match).forEach(d=>keys(d).forEach(k=>m.set(k,(m.get(k)||0)+1)));
+ const all=[...m.keys()].sort();const tot=C.documents.filter(match).length;
+ $("nav").innerHTML=`<h3>${VIEWS.find(v=>v[0]===view)[1]}</h3><button type="button" data-n="" aria-current="${node===""}">All documents <i>${tot}</i></button>`+all.map(k=>`<button type="button" data-n="${esc(k)}" aria-current="${node===k}">${esc(k)} <i>${m.get(k)}</i></button>`).join("")+(view==="sfi"?'<p class="nt">A document can belong to several SFI groups, so the counts add up to more than the total.</p>':"")+(view==="lifecycle"||view==="sfi"?'<p class="nt">Classification: see metadata/README.md.</p>':"")}
+const SORT={no:d=>d.document_no||"~"+d.title,title:d=>d.title,type:d=>d.doc_type,rev:d=>d.revision||"~",date:d=>date(d)||"~",origin:d=>d.origin,size:d=>size(d)};
+const COLS=[["","",0],["no","Document / title"],["type","Type"],["rev","Rev."],["date","Date"],["origin","Origin"],["","Files",0]];
+function head(){$("thead").innerHTML=COLS.map(([k,l,s])=>s===0?`<th style="cursor:default">${l}</th>`:`<th data-s="${k}" ${sk===k?`aria-sort="${sd>0?"ascending":"descending"}"`:""}>${l}</th>`).join("")}
+function rows(){let r=C.documents.filter(d=>match(d)&&(!node||keys(d).includes(node)));
+ const f=SORT[sk];r.sort((a,b)=>{const x=f(a),y=f(b);return (x<y?-1:x>y?1:0)*sd});
+ $("cnt").textContent=r.length+" of "+C.documents.length;
+ $("rows").innerHTML=r.map(d=>`<tr class="r ${d.id===sel?"sel":""}" data-id="${d.id}" tabindex="0"><td><div class="tn">${d.preview.thumb?`<img src="${d.preview.thumb}" alt="" loading="lazy">`:`<span>no<br>preview</span>`}</div></td><td class="t"><b>${esc(d.title)}</b><small>${esc([d.document_no,d.id].filter(Boolean)[0])}</small></td><td class="ty">${esc(d.doc_type)}</td><td>${esc(d.revision||"–")}</td><td class="mono">${esc(date(d)||"–")}</td><td><span class="bdg ${oc(d.origin)}">${esc(d.origin.replace(" / NTNU",""))}</span></td><td>${[...new Set(d.files.map(x=>x.format))].map(fm=>flink(d.files.find(x=>x.format===fm))).join("")}</td></tr>`).join("")||'<tr><td colspan="7" class="note">Nothing matches.</td></tr>'}
+function detail(){const d=C.documents.find(x=>x.id===sel);const el=$("detail");
+ if(!d){el.innerHTML='<div class="empty"><b>Select a document</b><br>to see its preview, metadata and files.</div>';return}
+ const L=d.links||{},lk=[];
+ if(L.tanks)lk.push(`<a href="#tanks">${L.tanks} tanks</a>`);if(L.openings)lk.push(`<a href="#openings">${L.openings} openings</a>`);if(L.engine_room_items)lk.push(`<a href="#engine">${L.engine_room_items} engine room items</a>`);
+ if(L.equipment_items)lk.push(`<a href="#documents:${d.id}">${L.equipment_items} equipment items shown</a>`);if(L.differences)lk.push(`<a href="#differences">${L.differences} noted differences</a>`);
+ const m=(k,v)=>v===""||v==null?"":`<dt>${k}</dt><dd>${esc(v)}</dd>`;
+ const id=[m("Document no.",d.document_no),m("Revision",d.revision),m("Origin",d.origin),m("Licence",d.licence)].join("");
+ const cl=[m("Lifecycle folder",d.lifecycle),m("Type",d.doc_type),m("SFI groups",d.sfi.map(x=>x.code+" "+x.name).join("; ")),m("Group in source",d.group)].join("");
+ const dt=[m("Drawing date",d.cad?.drawing_date),m("Based on",d.cad?.based_on),m("PDF exported",d.pdf?.created)].join("");
+ let tc=[];if(d.pdf){tc.push(m("PDF",[d.pdf.pages+" page"+(d.pdf.pages>1?"s":""),d.pdf.page_size].filter(Boolean).join(", ")),m("Author",d.pdf.author),m("Made with",(d.pdf.creator||"").replace(/\s*-\s*한국어.*$/,"")))}
+ if(d.cad){tc.push(m("CAD file","DXF "+d.cad.dxf_version+", "+d.cad.units),m("Extent",d.cad.extent_m?d.cad.extent_m.join(" × ")+" m":""),m("Content",nf(d.cad.entities)+" entities, "+d.cad.layers+" layers, "+nf(d.cad.text_labels)+" labels"),m("Layers (top)",d.cad.top_layers.map(l=>l.layer+" "+l.entities).join(", ")))}
+ if(d.iges)tc.push(m("IGES",d.iges.entity_types.map(x=>x.count+" "+x.name).join(", ")));if(d.frames_listed)tc.push(m("Frames listed",d.frames_listed));
+ el.innerHTML=`<div class="pv">${d.preview.thumb?`<img src="${d.preview.thumb}" alt="Preview of ${esc(d.title)}">`:'<span class="note">No preview for this item.</span>'}</div>
+ <h2>${esc(d.title)}</h2><p class="d">${esc(d.description)}</p>
+ <div class="acts">${d.files.map(f=>flink(f,"p")).join("")}${d.preview.view?`<a href="views.html#${d.preview.view}">2D CAD view</a>`:""}</div>
+ ${LIVE?"":'<p class="note" style="margin:0">File links go live when the repository exists.</p>'}
+ <div class="sec">Identification</div><dl class="md">${id}</dl>
+ <div class="sec">Classification</div><dl class="md">${cl}</dl>
+ ${dt?`<div class="sec">Dates</div><dl class="md">${dt}</dl>`:""}
+ ${tc.length?`<div class="sec">Technical metadata</div><dl class="md">${tc.join("")}</dl>`:""}
+ <div class="sec">Files</div><ul class="files">${d.files.map(f=>`<li><span class="mono">${LIVE?`<a href="${REPO}/blob/main/${enc(f.path)}" target="_blank" rel="noopener">${esc(f.path)}</a>`:esc(f.path)}</span><span class="mono">${fb(f.bytes)}</span></li>`).join("")}</ul>
+ ${lk.length?`<div class="sec">Connected data</div><div class="chips">${lk.map(x=>x.replace("<a ",'<a class="fm" ')).join("")}</div>`:""}
+ <p class="note">Metadata record: <span class="mono">metadata/documents/${d.id}.json</span></p>`}
+function pick(id,scroll){sel=id;navi();rows();detail();history.replaceState(null,"","#doc="+id);if(scroll)$("detail").scrollIntoView({block:"nearest"})}
+$("seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){view=b.dataset.k;node="";seg();navi();rows()}});
+$("nav").addEventListener("click",e=>{const b=e.target.closest("button");if(b){node=b.dataset.n;navi();rows()}});
+$("q").addEventListener("input",e=>{q=e.target.value;navi();rows()});
+$("thead").addEventListener("click",e=>{const t=e.target.closest("th[data-s]");if(!t)return;const k=t.dataset.s;sd=sk===k?-sd:1;sk=k;head();rows()});
+$("rows").addEventListener("click",e=>{const r=e.target.closest("tr.r");if(r)pick(r.dataset.id)});
+$("rows").addEventListener("keydown",e=>{if(e.key==="Enter"){const r=e.target.closest("tr.r");if(r)pick(r.dataset.id)}});
+fetch("assets/catalogue.json").then(r=>r.json()).then(c=>{C=c;stats();seg();head();navi();rows();const go=()=>{const m=location.hash.match(/^#doc=(.+)$/);if(m&&C.documents.some(x=>x.id===decodeURIComponent(m[1]))){sel=decodeURIComponent(m[1]);navi();rows();detail()}};go();if(!sel)detail();window.addEventListener("hashchange",go)}).catch(e=>{$("rows").innerHTML='<tr><td colspan="7" class="note">Could not load the catalogue: '+esc(e.message)+'</td></tr>'});
+</script>
+<script>
+(function(){
+const REPO="https://github.com/seus-project/gunnerus-case";
+const $=id=>document.getElementById(id);
+const enc=p=>p.split("/").map(encodeURIComponent).join("/");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const VIEWS=["construction-plan-deck-and-double-bottom","construction-plan-longitudinal-section","construction-plan-transverse-section","midship-section","shell-expansion","tank-arrangement","engine-room-arrangement"];
+let D=null,tab="documents",sel=null,qv="",fv="";
+
+(async()=>{
+  for(const u of ["assets/data.json","../data/shipbuilding_data.json"]){try{const r=await fetch(u);if(r.ok){D=await r.json();break}}catch(e){}}
+  if(!D){$("tview").innerHTML='<p class="muted">The data file could not be loaded.</p>';return}
+  fromHash();render();
+  addEventListener("hashchange",()=>{fromHash();render()});
+})();
+
+const TABS=[["documents","Documents"],["tanks","Tanks"],["equipment","Equipment"],["engine","Engine room"],["openings","Openings"],["differences","Differences"]];
+function drawTabs(){
+  const n={documents:"",tanks:D.tanks.length,equipment:D.equipment.length,engine:D.engine_room_equipment.length,openings:D.openings.length,differences:D.discrepancies.length};
+  $("ttabs").innerHTML=TABS.map(([k,l])=>`<button role="tab" aria-pressed="${k===tab}" data-t="${k}" type="button">${l} <span class="muted">${n[k]}</span></button>`).join("");
+}
+$("ttabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;tab=b.dataset.t;sel=null;qv="";fv="";if(tab==="documents")history.replaceState(null,"",location.pathname);render()});
+
+function fromHash(){const h=decodeURIComponent(location.hash.slice(1)),t=h.split(":");
+  if(t[0]==="documents"&&t[1]){location.replace("#doc="+t[1]);tab="documents";return}
+  if(["tanks","equipment","engine","openings","differences"].includes(t[0])){tab=t[0];sel=t[1]||null}else tab="documents"}
+function render(){
+  drawTabs();
+  const docs=tab==="documents";$("pdm").hidden=!docs;$("tables").hidden=docs;
+  if(docs)return;
+  const h="#"+tab+(sel?":"+sel:"");if(location.hash!==h)history.replaceState(null,"",h);
+  ({tanks,equipment,engine,openings,differences})[tab]();
+}
+const has=(o,q)=>!q||Object.values(o).some(v=>String(v??"").toLowerCase().includes(q));
+function tools(opts,csv){
+  return `<div class="tools"><input type="search" id="tq" placeholder="Search this table" value="${esc(qv)}" aria-label="Search this table">${opts||""}<span class="count" id="tcnt"></span><span class="dl"><a class="btn" href="${REPO}/blob/main/data/${csv}">${csv}</a><a class="btn" href="${REPO}/blob/main/data/shipbuilding_data.json">All as JSON</a></span></div>`;
+}
+function wire(f){$("tq").addEventListener("input",e=>{qv=e.target.value.toLowerCase();f()});const s=$("tf");if(s)s.addEventListener("change",e=>{fv=e.target.value;f()})}
+function opt(list,label){return `<select id="tf" aria-label="${label}"><option value="">${label}</option>${list.map(x=>`<option${x===fv?" selected":""}>${esc(x)}</option>`).join("")}</select>`}
+const uniq=a=>[...new Set(a.filter(Boolean))].sort();
+
+/* DOCUMENTS: a small product-data view. A document points to what is shown on it. */
+function documents(){
+  const rows=()=>D.documents.filter(d=>has(d,qv)&&(!fv||d.origin===fv));
+  $("tview").innerHTML=tools(opt(uniq(D.documents.map(d=>d.origin)),"All origins"),"documents.csv")+'<div class="split" id="tsp"><div class="tw"><table><thead><tr><th>Title</th><th>Origin</th><th>Document no.</th><th>Kind</th><th>Formats</th></tr></thead><tbody id="ttb"></tbody></table></div><aside class="tdetail" id="tdet" hidden></aside></div>';
+  const draw=()=>{const r=rows();$("tcnt").textContent=r.length+" of "+D.documents.length;
+    $("ttb").innerHTML=r.map(d=>`<tr class="pick${d.id===sel?" sel":""}" data-id="${d.id}" tabindex="0"><td><b>${esc(d.title)}</b></td><td>${esc(d.origin)}</td><td class="mono">${esc(d.project_doc_no)}</td><td>${esc(d.kind)}</td><td class="mono">${esc(d.formats)}</td></tr>`).join("");
+    detail()};
+  $("ttb").addEventListener("click",e=>{const t=e.target.closest("tr");if(t){sel=t.dataset.id;history.replaceState(null,"","#documents:"+sel);draw()}});
+  $("ttb").addEventListener("keydown",e=>{if(e.key==="Enter"){const t=e.target.closest("tr");if(t)t.click()}});
+  wire(draw);draw();
+}
+function detail(){
+  const el=$("tdet"),sp=$("tsp"),d=D.documents.find(x=>x.id===sel);
+  if(!d){el.hidden=true;sp.classList.remove("has-detail");return}
+  sp.classList.add("has-detail");el.hidden=false;
+  const eq=D.equipment.filter(e=>(e.shown_on||"").split(", ").includes(d.id));
+  const base=d.path.replace(/ /g,"%20");
+  const files=d.formats.split(" ").map(f=>f.replace(/\(.*\)/,"")).filter(f=>/^[a-z0-9]+$/.test(f)).map(f=>`<a href="${REPO}/blob/main/${enc(d.path)}.${f}">${f.toUpperCase()}</a>`).join(" · ");
+  const hasView=VIEWS.includes(d.id);
+  const extra=[];
+  if(d.id==="tank-arrangement"||d.id==="tank-plan")extra.push(`<h3>Tanks on this drawing</h3><p><button class="tag" data-go="tanks" type="button">${D.tanks.length} rows in the Tanks table</button></p>`);
+  if(d.id==="freeboard-plan")extra.push(`<h3>Schedules on this drawing</h3><p><button class="tag" data-go="openings" type="button">${D.openings.length} openings</button></p>`);
+  if(d.id==="engine-room-arrangement")extra.push(`<h3>Equipment table</h3><p>${D.engine_room_equipment.length} numbered items on the drawing. <a href="${REPO}/blob/main/data/engine_room_equipment.csv">engine_room_equipment.csv</a></p>`);
+  el.innerHTML=`<h2>${esc(d.title)}</h2><p class="muted">${esc(d.kind)} · ${esc(d.origin)}</p>
+  <dl><dt>Doc no.</dt><dd class="mono">${esc(d.project_doc_no||"–")}</dd><dt>Group</dt><dd>${esc(d.group||"–")}</dd><dt>Files</dt><dd>${files||"–"}${d.in_repo==="no"?' <span class="tag warn">not in repository</span>':""}</dd><dt>Licence</dt><dd>${esc(d.licence)}</dd></dl>
+  ${hasView?`<p><a class="btn primary" href="views.html#${d.id}">Open the layered view</a></p>`:""}
+  ${extra.join("")}
+  <h3>Equipment labelled on this drawing</h3>${eq.length?`<p>${eq.length} items.</p><ul>${eq.slice(0,40).map(e=>`<li><a href="#equipment:${e.no}" data-eq="${e.no}">${esc(e.name)}</a> <span class="muted">(${esc(e.quantity)})</span></li>`).join("")}</ul>${eq.length>40?`<p class="muted">and ${eq.length-40} more in the Equipment tab.</p>`:""}`:'<p class="muted">None of the 127 listed items has a matching label on this drawing.</p>'}`;
+  el.onclick=e=>{const a=e.target.closest("[data-eq]"),b=e.target.closest("[data-go]");
+    if(a){e.preventDefault();tab="equipment";sel=a.dataset.eq;qv="";fv="";render()}
+    if(b){tab=b.dataset.go;sel=null;qv="";fv="";render()}};
+}
+
+/* TANKS */
+function tanks(){
+  const T=D.tanks,liquid=T.filter(t=>!/dry/i.test(t.group));
+  const grp={};liquid.forEach(t=>{if(t.net_volume_m3)grp[t.group]=(grp[t.group]||0)+t.net_volume_m3});
+  $("tview").innerHTML=`<div class="sums">${Object.entries(grp).map(([g,v])=>`<div class="sum"><b>${v.toFixed(2)} m³</b><span>${esc(g)}, sum of rows</span></div>`).join("")}</div>
+  <p class="lead">C-JOB gives net volume and mass per tank on the tank arrangement. SARC gives the modelled volume and centre of gravity from its PIAS model; the last column is SARC divided by C-JOB. Tanks marked “inferred” were matched by position and volume.</p>`+
+  tools(opt(uniq(T.map(t=>t.group)),"All groups"),"tanks.csv")+'<div class="tw"><table><thead><tr><th>No</th><th>Name</th><th>Group</th><th>Frames</th><th class="num">C-JOB m³</th><th class="num">Mass t</th><th>SARC tank</th><th class="num">SARC m³</th><th class="num">LCG m</th><th class="num">VCG m</th><th class="num">Ratio</th></tr></thead><tbody id="ttb"></tbody></table></div>';
+  const draw=()=>{const r=T.filter(t=>has(t,qv)&&(!fv||t.group===fv));$("tcnt").textContent=r.length+" of "+T.length;
+    $("ttb").innerHTML=r.map(t=>{const w=t.sarc_over_cjob&&Math.abs(t.sarc_over_cjob-1)>.05;
+      return `<tr><td class="mono">${esc(t.tank_no)}</td><td>${esc(t.name)}${t.match&&t.match.startsWith("inferred")?' <span class="tag">inferred</span>':""}</td><td>${esc(t.group)}</td><td class="mono">${esc(t.frames)}</td><td class="num">${t.net_volume_m3??""}</td><td class="num">${t.mass_t??""}</td><td class="mono">${esc(t.sarc_tank)} ${esc(t.sarc_name)}</td><td class="num">${t.sarc_volume_m3??""}</td><td class="num">${t.sarc_lcg_m??""}</td><td class="num">${t.sarc_vcg_m??""}</td><td class="num">${t.sarc_over_cjob?(w?`<span class="tag warn">${t.sarc_over_cjob}</span>`:t.sarc_over_cjob):""}</td></tr>`}).join("")};
+  wire(draw);draw();
+}
+
+/* EQUIPMENT */
+function equipment(){
+  const E=D.equipment;
+  $("tview").innerHTML=tools(opt(uniq(E.map(e=>e.group)),"All groups"),"equipment.csv")+'<div class="split" id="tsp"><div class="tw"><table><thead><tr><th class="num">No</th><th>Name</th><th>Qty</th><th>Group</th><th>Shown on</th></tr></thead><tbody id="ttb"></tbody></table></div><aside class="tdetail" id="tdet" hidden></aside></div>';
+  const draw=()=>{const r=E.filter(e=>has(e,qv)&&(!fv||e.group===fv));$("tcnt").textContent=r.length+" of "+E.length;
+    $("ttb").innerHTML=r.map(e=>`<tr class="pick${String(e.no)===sel?" sel":""}" data-no="${e.no}" tabindex="0"><td class="num">${e.no}</td><td><b>${esc(e.name)}</b></td><td>${esc(e.quantity)}</td><td>${esc(e.group)}</td><td class="mono" style="white-space:nowrap">${e.shown_on?(n=>n+(n===1?" drawing":" drawings"))(e.shown_on.split(", ").length):"–"}</td></tr>`).join("");
+    eqDetail()};
+  $("ttb").addEventListener("click",e=>{const t=e.target.closest("tr");if(t){sel=t.dataset.no;history.replaceState(null,"","#equipment:"+sel);draw()}});
+  $("ttb").addEventListener("keydown",e=>{if(e.key==="Enter"){const t=e.target.closest("tr");if(t)t.click()}});
+  wire(draw);draw();
+}
+function eqDetail(){
+  const el=$("tdet"),sp=$("tsp"),e=D.equipment.find(x=>String(x.no)===String(sel));
+  if(!e){el.hidden=true;sp.classList.remove("has-detail");return}
+  sp.classList.add("has-detail");el.hidden=false;
+  const docs=(e.shown_on||"").split(", ").filter(Boolean).map(s=>D.documents.find(d=>d.id===s)).filter(Boolean);
+  const er=D.engine_room_equipment.filter(x=>String(x.main_list_no)===String(e.no));
+  const dis=D.discrepancies.filter(d=>d.what.includes(`item ${e.no}`)||d.what.includes(`items ${e.no} `)||new RegExp(`Items [^.]*\\b${e.no}\\b`).test(d.what));
+  el.innerHTML=`<h2>${esc(e.name)}</h2><p class="muted">Item ${e.no} · ${esc(e.group)}</p>
+  <dl><dt>Quantity</dt><dd>${esc(e.quantity)}</dd>${e.note?`<dt>Note</dt><dd>${esc(e.note)}</dd>`:""}<dt>Spec</dt><dd>${e.spec_text?esc(e.spec_text)+`<br><span class="muted">${esc(e.spec_section)}</span>`:'<span class="muted">no matching line</span>'}</dd></dl>
+  <h3>Shown on</h3>${docs.length?docs.map(d=>`<button class="tag" data-doc="${d.id}" type="button">${esc(d.title)}</button>`).join(""):'<p class="muted">No drawing carries a matching label.</p>'}
+  ${er.length?`<h3>Engine room arrangement</h3><ul>${er.map(x=>`<li>No ${x.er_no}: ${esc(x.name)}, ${esc(x.quantity)}${x.details?` <span class="muted">(${esc(x.details)})</span>`:""} <span class="muted">${x.name_match} match</span></li>`).join("")}</ul>`:""}
+  ${dis.length?`<h3>Known issues</h3>${dis.map(d=>`<p>${esc(d.what)}</p>`).join("")}`:""}`;
+  el.onclick=e=>{const b=e.target.closest("[data-doc]");if(b){tab="documents";sel=b.dataset.doc;qv="";fv="";render()}};
+}
+
+/* ENGINE ROOM: the numbered table on the drawing, with how each line was matched to the main list */
+function engine(){
+  const R=D.engine_room_equipment,st=r=>r.name_match==="exact"?"matched":r.name_match==="approximate"?"approximate match":"not matched";
+  $("tview").innerHTML=`<p class="lead">The equipment table of the engine room arrangement. The last columns note how each line was linked to the list of main equipment: matched on the name, matched approximately, or not matched. Unmatched lines are simply not in the list under that name.</p>`+tools(opt(["matched","approximate match","not matched"],"All matches"),"engine_room_equipment.csv")+'<div class="tw"><table><thead><tr><th class="num">No</th><th>Name</th><th>Qty</th><th>Details</th><th>Match</th><th>Main list item</th></tr></thead><tbody id="ttb"></tbody></table></div>';
+  const draw=()=>{const r=R.filter(x=>has(x,qv)&&(!fv||st(x)===fv));$("tcnt").textContent=r.length+" of "+R.length;
+    $("ttb").innerHTML=r.map(x=>`<tr><td class="num">${x.er_no}</td><td><b>${esc(x.name)}</b></td><td>${esc(x.quantity)}</td><td>${esc(x.details)}</td><td><span class="tag${x.name_match?"":" warn"}">${st(x)}</span></td><td>${x.main_list_no?`<a href="#equipment:${x.main_list_no}" data-eq="${x.main_list_no}">${x.main_list_no} ${esc(x.main_list_name)}</a>`:"–"}</td></tr>`).join("")};
+  $("ttb").addEventListener("click",e=>{const a=e.target.closest("[data-eq]");if(a){e.preventDefault();tab="equipment";sel=a.dataset.eq;qv="";fv="";render()}});
+  wire(draw);draw();
+}
+
+/* OPENINGS */
+function openings(){
+  const O=D.openings;
+  $("tview").innerHTML=`<p class="lead">The schedules on the freeboard plan: closing appliances and openings that matter for load line and watertight integrity.</p>`+tools(opt(uniq(O.map(o=>o.kind)),"All kinds"),"openings.csv")+'<div class="tw"><table><thead><tr><th>Kind</th><th>Pos</th><th>Location</th><th>Deck</th><th class="num">Qty</th><th>Dimension</th><th class="num">Height / sill mm</th><th>Type</th><th>Remarks</th></tr></thead><tbody id="ttb"></tbody></table></div>';
+  const draw=()=>{const r=O.filter(o=>has(o,qv)&&(!fv||o.kind===fv));$("tcnt").textContent=r.length+" of "+O.length;
+    $("ttb").innerHTML=r.map(o=>`<tr><td>${esc(o.kind)}</td><td class="mono">${esc(o.pos)}</td><td>${esc(o.location)}</td><td>${esc(o.deck)}</td><td class="num">${esc(o.quantity)}</td><td class="mono">${esc(o.dimension)}</td><td class="num">${esc(o.height_above_deck_mm||o.sill_height_mm)}</td><td>${esc(o.type||o.material)}</td><td>${esc(o.remarks)}</td></tr>`).join("")};
+  wire(draw);draw();
+}
+
+/* DIFFERENCES */
+function differences(){
+  $("tview").innerHTML=`<p class="lead">Places where two sources of the same data set disagree, plus the known issues from the README. They are listed, not resolved.</p>`+tools("","discrepancies.csv")+'<div id="ttb"></div>';
+  const draw=()=>{const r=D.discrepancies.filter(d=>has(d,qv));$("tcnt").textContent=r.length+" of "+D.discrepancies.length;
+    $("ttb").innerHTML=r.map(d=>`<div class="issue"><b>${esc(d.topic)}</b><p>${esc(d.what)}</p>${d.note?`<p class="muted">${esc(d.note)}</p>`:""}<span class="tag">${esc(d.sources)}</span></div>`).join("")};
+  wire(draw);draw();
+}
+
+})();
+</script>
+</body>
+</html>

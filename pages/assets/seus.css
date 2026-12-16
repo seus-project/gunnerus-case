@@ -1,0 +1,79 @@
+/* SEUS look: taken from seus-project.eu (orange #c8711f, slate, Segoe UI/Inter, light only). Loaded after page.css. */
+:root[data-theme="light"]{
+  --paper:#f5f6f8;--bg:#f5f6f8;--sheet:#fff;--ink:#22282e;--ink-2:#38414a;--ink-3:#5b6670;--ink2:#38414a;--ink3:#5b6670;
+  --rule:#e4e7eb;--rule-2:#eef0f3;--ntnu:#a85c17;--ntnu-ink:#7e430f;--orange:#a85c17;--ntnu-wash:#fdf1e6;--orange-wash:#fdf1e6;
+  --display:"Segoe UI","Inter",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  --body:"Segoe UI","Inter",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color-scheme:light}
+body{font:400 16px/1.6 var(--body)}
+h1,h2,h3{font-weight:800;line-height:1.2;letter-spacing:0;color:var(--ink-2)}
+h2{font-size:clamp(1.35rem,2.4vw,1.8rem)}h3{font-size:1.05rem}
+.sum b{font-weight:800}
+/* site header */
+.sh{background:#fff;border-bottom:1px solid #e4e7eb;position:sticky;top:0;z-index:100}
+.sh-in{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;gap:20px;max-width:1160px;margin:0 auto}
+.sh-brand img{height:67px;width:auto;margin:-13.5px 0}
+.sh nav ul{list-style:none;display:flex;gap:2px;margin:0;padding:0;align-items:center}
+.sh nav a{display:inline-block;padding:10px 14px;color:#38414a;font-size:14.5px;font-weight:600;border-radius:6px;text-decoration:none}
+.sh nav a:hover{background:#f5f6f8}
+.sh nav a.on{color:#a85c17;background:#fdf1e6}
+.sh-toggle{display:none;background:none;border:1px solid #e4e7eb;border-radius:6px;padding:8px 10px;cursor:pointer}
+.sh-toggle span{display:block;width:20px;height:2px;background:#38414a;margin:4px 0}
+@media(max-width:860px){.sh-toggle{display:inline-block}.sh nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid #e4e7eb;box-shadow:0 14px 34px rgba(34,40,46,.14)}.sh nav.open{display:block}.sh nav ul{flex-direction:column;align-items:stretch;padding:8px}}
+/* case bar and hero */
+.cb{background:#fff;border-bottom:1px solid #e4e7eb}
+.cb-in{max-width:1160px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;min-height:50px}
+.cb b{font-size:12px;white-space:nowrap;letter-spacing:.06em;text-transform:uppercase;color:#5b6670}
+.cb nav{display:flex;gap:5px;margin-left:auto;flex-wrap:wrap}
+.cb nav a{font-size:13.5px;font-weight:700;padding:6px 12px;white-space:nowrap;border-radius:999px;border:1px solid #e4e7eb;color:#38414a;text-decoration:none;background:#fff}
+.cb nav a:hover{border-color:#c8711f}
+.cb nav a[aria-current]{background:#c8711f;border-color:#c8711f;color:#fff}
+.ph{background:linear-gradient(120deg,#38414a,#2b333a);color:#fff;padding:54px 0 44px}
+.ph-in{max-width:1160px;margin:0 auto;padding:0 24px}
+.ph .k{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#ffcf94;margin:0 0 12px;display:flex;align-items:center;gap:8px;font-family:var(--body)}
+.ph .k::before{content:"";width:22px;height:2px;background:#c8711f}
+.ph h1{font-size:clamp(26px,3.6vw,38px);font-weight:800;color:#fff;margin:0 0 12px;max-width:26ch}
+.ph p.l{font-size:16px;color:#d6dce1;max-width:68ch;margin:0}
+.ph .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.sb{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:7px;font-weight:700;font-size:14.5px;border:2px solid #c8711f;text-decoration:none}
+.sb.p{background:#c8711f;color:#fff}.sb.p:hover{background:#a85c17;border-color:#a85c17;color:#fff}
+.sb.o{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.7);color:#fff}.sb.o:hover{background:rgba(255,255,255,.18);color:#fff}
+.legendwrap{max-width:1160px;margin:0 auto;padding:18px 24px 0}
+/* about + footer */
+.about{background:#fff;border-top:1px solid #e4e7eb;margin-top:56px;padding:44px 0}
+.about-in{max-width:1160px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1.1fr 1fr;gap:28px}
+.about h2{margin:0 0 10px}.about p{margin:0 0 10px;color:#5b6670;font-size:14.5px}
+.about .box{background:#f5f6f8;border:1px solid #e4e7eb;border-radius:10px;padding:20px 22px}
+.about .box h3{margin:0 0 8px;color:#a85c17;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.about .box p{color:#38414a}
+@media(max-width:860px){.about-in{grid-template-columns:1fr}}
+footer.sf{background:#38414a;color:#cfd5db;padding:44px 0 0;margin:0;border:0}
+footer.sf a{color:#cfd5db}footer.sf a:hover{color:#fff}
+.sf-in{max-width:1160px;margin:0 auto;padding:0 24px}
+.sf-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.1fr;gap:32px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.12)}
+.sf-grid h4{color:#fff;font-size:14px;margin:0 0 14px}
+.sf-grid ul{list-style:none;padding:0;margin:0}.sf-grid li{margin-bottom:9px;font-size:14px}
+.sf-grid p{font-size:13.5px;color:#b6bec6;max-width:34ch;margin:0}
+.sf-logo{width:150px;height:auto;margin-top:18px;background:#fff;border-radius:4px;padding:6px}
+.eu-ack{display:flex;align-items:center;gap:16px;padding:22px 0}
+.eu-ack img{width:286px;height:auto;background:#fff;border-radius:4px;padding:6px;flex:none}
+.eu-ack p{font-size:14px;color:#a7afb7;margin:0;line-height:1.55}
+.sf-bot{border-top:1px solid rgba(255,255,255,.12);padding:16px 0 22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px;color:#97a0a8}
+.ext::after{content:" ↗";font-size:.8em}
+@media(max-width:900px){.sf-grid{grid-template-columns:1fr 1fr}.eu-ack{flex-direction:column;align-items:flex-start}.eu-ack img{width:220px}}
+@media(max-width:560px){.sf-grid{grid-template-columns:1fr}}
+
+/* slim header: SEUS logo, case name, link to the SEUS website; the case tabs below */
+.gt{background:#fff;border-bottom:1px solid #e4e7eb}
+.gt-in{max-width:1160px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;gap:16px}
+.gt-brand img{height:52px;width:auto;display:block}
+.gt-name{font:700 13px/1.15 var(--body,Inter,system-ui,sans-serif);letter-spacing:.06em;text-transform:uppercase;color:#5b6670;border-left:1px solid #e4e7eb;padding-left:16px}
+.gt-site{margin-left:auto;font-size:14px;font-weight:600;color:#a85c17;text-decoration:none}
+.gt-site:hover{text-decoration:underline}
+.cb{position:sticky;top:0;z-index:100}
+.cb-in{min-height:48px}
+.cb nav{margin-left:0}
+.sf{padding:8px 0 0}
+.sf .eu-ack{flex-direction:row;align-items:center;padding:22px 0}
+.sf .eu-ack img{width:240px}
+@media(max-width:760px){.sf .eu-ack{flex-direction:column;align-items:flex-start}}

@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SEUS · Gunnerus Case</title>
+<meta name="description" content="R/V Gunnerus as an open case for SEUS (Smart European Shipbuilding): production drawings, a 3D model, engineering documents, structured metadata and SEUS cases built on them. Open for research and teaching.">
+<style>
+:root{
+  --paper:#f5f6f8; --sheet:#ffffff; --ink:#22282e; --ink-2:#38414a; --ink-3:#5b6670;
+  --rule:#e4e7eb; --rule-2:#eef0f3;
+  --ntnu:#a85c17; --ntnu-ink:#7e430f; --ntnu-wash:#fbeedd;
+  --hull:#97aaae; --prop:#93a0c2; --prop-wash:#eaedf5; --prop-ink:#3d4b73;
+  --seus-orange:#c8711f; --seus-slate:#5b6670;
+  --viewer:#eceef1; --shadow:0 1px 2px rgba(34,40,46,.06),0 8px 24px rgba(34,40,46,.06);
+  --logo-filter:none;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#15191d; --sheet:#1d2329; --ink:#e8ebee; --ink-2:#b9c0c7; --ink-3:#8e99a3;
+    --rule:#2c343c; --rule-2:#232a31;
+    --ntnu:#e39a50; --ntnu-ink:#f0b97f; --ntnu-wash:#33261a;
+    --hull:#7d8f94; --prop:#93a0c2; --prop-wash:#222838; --prop-ink:#b9c3e0;
+    --viewer:#181d22; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+    --logo-filter:brightness(0) invert(1);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#15191d; --sheet:#1d2329; --ink:#e8ebee; --ink-2:#b9c0c7; --ink-3:#8e99a3;
+    --rule:#2c343c; --rule-2:#232a31;
+    --ntnu:#e39a50; --ntnu-ink:#f0b97f; --ntnu-wash:#33261a;
+    --hull:#7d8f94; --prop:#93a0c2; --prop-wash:#222838; --prop-ink:#b9c3e0;
+    --viewer:#181d22; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+    --logo-filter:brightness(0) invert(1);
+    color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+[hidden]{display:none!important}
+a{color:var(--ntnu)}
+a:hover{color:var(--ntnu-ink)}
+:focus-visible{outline:2px solid var(--ntnu);outline-offset:2px;border-radius:2px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:clamp(16px,4vw,40px)}
+.mono{font-family:var(--mono);font-size:.82em;letter-spacing:0}
+.tnum{font-variant-numeric:tabular-nums}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.05;letter-spacing:.005em;text-wrap:balance;margin:0}
+h2{font-size:clamp(2rem,4vw,2.75rem)}
+h3{font-size:1.35rem;font-weight:600}
+p{margin:0}
+.eyebrow{font:500 .78rem/1.2 var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--ink-3)}
+.lede{font-size:1.15rem;color:var(--ink-2);max-width:62ch}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:24px;min-height:64px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)}
+.brand img{height:26px;width:auto;filter:var(--logo-filter)}
+.brand .fallback{font:700 1.4rem/1 var(--body);letter-spacing:.02em;color:var(--ntnu)}
+.brand .sep{width:1px;height:26px;background:var(--rule)}
+.brand .name{font:600 1.1rem/1 var(--display);letter-spacing:.04em;text-transform:uppercase}
+.nav{display:flex;gap:2px;margin-left:auto;flex-wrap:nowrap;white-space:nowrap}
+.nav a{font:500 .95rem/1 var(--body);color:var(--ink-2);text-decoration:none;padding:8px 10px;border-radius:6px}
+.nav a:hover{background:var(--rule-2);color:var(--ink)}
+.gh{display:inline-flex;align-items:center;gap:8px;font:600 .9rem/1 var(--body);color:#fff;background:var(--ntnu);padding:10px 14px;border-radius:6px;text-decoration:none;white-space:nowrap}
+.gh:hover{color:#fff;background:var(--ntnu-ink)}
+:root[data-theme="dark"] .gh{color:#0c151d}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .gh{color:#0c151d}}
+.gh svg{width:16px;height:16px;fill:currentColor}
+@media (max-width:1040px){.nav{display:none}.top .gh{margin-left:auto}}
+@media (max-width:420px){.brand .sep,.brand .name{display:none}}
+
+/* hero */
+.hero{padding-block:clamp(36px,6vw,72px) 0}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
+.hero h1{font-size:clamp(3.4rem,10vw,7.5rem);font-weight:700;letter-spacing:-.005em;line-height:.9;margin-block:14px 18px}
+.hero h1 .rv{color:var(--ntnu)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 1rem/1 var(--body);padding:13px 18px;border-radius:6px;text-decoration:none;border:1px solid var(--rule);color:var(--ink);background:var(--sheet)}
+.btn:hover{border-color:var(--ink-3);color:var(--ink)}
+.btn.primary{background:var(--ntnu);border-color:var(--ntnu);color:#fff}
+.btn.primary:hover{background:var(--ntnu-ink);border-color:var(--ntnu-ink);color:#fff}
+:root[data-theme="dark"] .btn.primary{color:#0c151d}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.primary{color:#0c151d}}
+.inventory{display:grid;grid-template-columns:repeat(2,auto);gap:14px 28px;font-family:var(--display);align-self:end}
+.inventory div{display:flex;flex-direction:column}
+.inventory b{font-size:2.6rem;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+.inventory span{font:500 .72rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--ink-3);margin-top:4px}
+@media (max-width:760px){.hero-grid{grid-template-columns:minmax(0,1fr)}.inventory{grid-template-columns:repeat(4,auto);justify-content:start}}
+@media (max-width:480px){.inventory{grid-template-columns:repeat(2,auto)}}
+
+/* viewer */
+.stage{margin-top:clamp(28px,4vw,48px);position:relative;background:var(--viewer);border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.stage canvas{display:block;width:100%;height:clamp(340px,56vw,600px);touch-action:none;cursor:grab}
+.stage canvas:active{cursor:grabbing}
+.stage .status{position:absolute;inset:0;display:grid;place-items:center;font:500 .85rem var(--mono);color:var(--ink-3);pointer-events:none;text-align:center;padding:24px}
+.explore{display:flex;flex-direction:column;gap:10px;padding:12px 14px 14px;border-top:1px solid var(--rule);background:var(--sheet)}
+.explore .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.explore .lbl{font:500 .7rem/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-right:4px}
+.gchip{display:inline-flex;align-items:center;gap:7px;font:500 .82rem/1 var(--body);color:var(--ink-2);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:6px 11px 6px 7px;cursor:pointer}
+.gchip:hover{border-color:var(--ink-3);color:var(--ink)}
+.gchip .sw{width:14px;height:14px;border-radius:50%;background:var(--c);border:1px solid rgba(0,0,0,.25);flex:none}
+.gchip b{font:600 .74rem/1 var(--mono);color:var(--ink)}
+.gchip[aria-pressed="false"]{opacity:.45}
+.gchip[aria-pressed="false"] .sw{background:transparent}
+.cut{display:inline-flex;align-items:center;gap:8px;font:500 .82rem var(--body);color:var(--ink-2)}
+.cut input[type=range]{width:min(260px,48vw);accent-color:var(--ntnu)}
+.cut output{font:500 .78rem var(--mono);color:var(--ink);min-width:6.5em}
+.pick{position:absolute;left:14px;top:14px;max-width:min(340px,calc(100% - 28px));background:var(--sheet);border:1px solid var(--rule);border-radius:8px;box-shadow:var(--shadow);padding:12px 34px 12px 14px;font-size:.9rem;display:grid;gap:4px}
+.pick .sfi{font:600 .72rem/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);display:flex;align-items:center;gap:6px}
+.pick .sfi i{width:10px;height:10px;border-radius:50%;background:var(--c);display:inline-block}
+.pick b{font:600 1.1rem/1.2 var(--display)}
+.pick .it{font:.8rem var(--mono);color:var(--ink-2)}
+.pick .note{font-size:.78rem;color:var(--prop-ink)}
+.pick button{position:absolute;right:6px;top:6px;border:0;background:none;color:var(--ink-3);font-size:1.1rem;cursor:pointer;line-height:1;padding:4px}
+.explore .fine{font-size:.78rem;color:var(--ink-3)}
+.stage .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 14px;border-top:1px solid var(--rule);background:var(--sheet)}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.seg button,.tog{font:500 .85rem/1 var(--body);color:var(--ink-2);background:transparent;border:0;padding:9px 12px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--rule)}
+.seg button:hover,.tog:hover{color:var(--ink);background:var(--rule-2)}
+.seg button[aria-pressed="true"],.tog[aria-pressed="true"]{background:var(--ntnu-wash);color:var(--ntnu-ink)}
+.tog{border:1px solid var(--rule);border-radius:6px}
+.bar .hint{margin-left:auto;font:.78rem var(--mono);color:var(--ink-3)}
+@media (max-width:640px){.bar .hint{display:none}}
+/* title block overlaid on viewer */
+.tblock{position:absolute;right:14px;top:14px;pointer-events:none;background:var(--sheet);border:1.5px solid var(--ink);font-family:var(--mono);font-size:.72rem;color:var(--ink);display:grid;grid-template-columns:auto auto;min-width:260px;box-shadow:var(--shadow)}
+.tblock div{padding:5px 9px;border-top:1px solid var(--ink)}
+.tblock div:nth-child(-n+2){border-top:0}
+.tblock div:nth-child(odd){border-right:1px solid var(--ink);color:var(--ink-3);text-transform:uppercase;letter-spacing:.06em;font-size:.66rem;display:flex;align-items:center}
+.tblock .head{grid-column:1/-1;border-right:0!important;font:600 1rem/1.1 var(--display);letter-spacing:.06em;color:var(--ink)!important;font-size:1rem!important;background:var(--ntnu-wash)}
+@media (max-width:720px){.tblock{display:none}}
+
+/* particulars */
+.particulars{margin-top:22px;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));border:1px solid var(--rule);border-radius:10px;background:var(--sheet);overflow:hidden}
+.particulars div{padding:14px 16px;border-left:1px solid var(--rule)}
+.particulars div:first-child{border-left:0}
+.particulars dt{font:500 .68rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3)}
+.particulars dd{margin:6px 0 0;font:600 1.45rem/1.1 var(--display);font-variant-numeric:tabular-nums;white-space:nowrap}
+.particulars dd small{font:500 .9rem var(--body);color:var(--ink-2);margin-left:2px}
+.particulars .wide dd{white-space:normal;font-size:1.05rem;line-height:1.2}
+@media (max-width:1000px){.particulars{grid-template-columns:repeat(4,minmax(0,1fr))}.particulars div:nth-child(4n+1){border-left:0}.particulars div:nth-child(n+5){border-top:1px solid var(--rule)}}
+@media (max-width:520px){.particulars{grid-template-columns:repeat(2,minmax(0,1fr))}.particulars div{border-left:0!important;border-top:1px solid var(--rule)}.particulars div:nth-child(-n+2){border-top:0}.particulars div:nth-child(even){border-left:1px solid var(--rule)!important}}
+.src-note{margin-top:10px;font:.78rem var(--mono);color:var(--ink-3)}
+
+/* sections */
+section.block{padding-block:clamp(56px,8vw,96px) 0}
+.sec-head{display:grid;gap:12px;margin-bottom:32px;max-width:760px}
+.uses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.uses li{list-style:none;padding:18px 20px 4px 0;display:grid;gap:8px;align-content:start}
+.uses li+li{padding-left:20px;border-left:1px solid var(--rule)}
+.uses h3{font-size:1.3rem}
+.uses p{color:var(--ink-2);font-size:.98rem}
+.uses ul,.uses{margin:0;padding:0}
+@media (max-width:860px){.uses{grid-template-columns:repeat(2,minmax(0,1fr))}.uses li:nth-child(3){padding-left:0;border-left:0}.uses li:nth-child(n+3){border-top:1px solid var(--rule);margin-top:12px}}
+@media (max-width:520px){.uses{grid-template-columns:minmax(0,1fr)}.uses li{padding-left:0!important;border-left:0!important}.uses li+li{border-top:1px solid var(--rule);margin-top:4px}}
+
+/* drawings */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px;align-items:center}
+.filters .count{margin-left:auto;font:.8rem var(--mono);color:var(--ink-3)}
+.chip{font:500 .9rem/1 var(--body);border:1px solid var(--rule);background:var(--sheet);color:var(--ink-2);padding:9px 14px;border-radius:999px;cursor:pointer}
+.chip:hover{border-color:var(--ink-3);color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card .thumb{display:block;aspect-ratio:4/3;background:#fff;border:0;padding:0;width:100%;cursor:zoom-in;border-bottom:1px solid var(--rule);position:relative}
+.card .thumb img{width:100%;height:100%;object-fit:contain;padding:10px}
+:root[data-theme="dark"] .card .thumb img{filter:invert(.92) hue-rotate(180deg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .card .thumb img{filter:invert(.92) hue-rotate(180deg)}}
+:root[data-theme="dark"] .card .thumb{background:#162330}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .card .thumb{background:#162330}}
+.card .thumb .scale{position:absolute;left:10px;top:10px;font:500 .7rem/1 var(--mono);background:var(--ink);color:var(--paper);padding:5px 7px;border-radius:3px}
+.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px 14px;font:.74rem var(--mono);color:var(--ink-3)}
+.card .by{font:600 .7rem/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;padding:4px 6px;border-radius:3px}
+.by.pk{background:var(--ntnu-wash);color:var(--ntnu-ink)}
+.by.cj{background:var(--prop-wash);color:var(--prop-ink)}
+.card p{font-size:.95rem;color:var(--ink-2)}
+.files{display:flex;gap:6px;margin-top:auto;padding-top:10px;flex-wrap:wrap}
+.files a{flex:1;min-width:84px;display:flex;flex-direction:column;gap:2px;text-decoration:none;border:1px solid var(--rule);border-radius:6px;padding:8px 10px;color:var(--ink)}
+.files a:hover{border-color:var(--ntnu);background:var(--ntnu-wash)}
+.files b{font:600 .85rem/1.1 var(--mono)}
+.files span{font:.7rem/1.1 var(--mono);color:var(--ink-3)}
+
+/* lightbox */
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(1200px,96vw);width:100%}
+dialog.lb::backdrop{background:rgba(8,16,24,.82)}
+.lb figure{margin:0;background:#fff;border-radius:8px;overflow:hidden}
+.lb img{width:100%;max-height:78vh;object-fit:contain;background:#fff}
+.lb figcaption{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:12px 16px;background:var(--sheet);color:var(--ink)}
+.lb figcaption b{font:600 1.15rem var(--display)}
+.lb figcaption .sp{margin-left:auto;display:flex;gap:8px}
+.lb button.x{font:600 .9rem var(--body);border:1px solid var(--rule);background:var(--sheet);color:var(--ink);border-radius:6px;padding:9px 12px;cursor:pointer}
+
+/* model & docs */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px}
+@media (max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:22px}
+.panel h3{margin-bottom:6px}
+.panel>p{color:var(--ink-2);font-size:.96rem;margin-bottom:14px}
+.tbl{width:100%;border-collapse:collapse;font-size:.93rem}
+.tbl th{text-align:left;font:500 .68rem/1.2 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);padding:8px 10px 8px 0;border-bottom:1px solid var(--rule)}
+.tbl td{padding:10px 10px 10px 0;border-bottom:1px solid var(--rule-2);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl a{font-family:var(--mono);font-size:.8rem;margin-right:8px;white-space:nowrap}
+.scroll{overflow-x:auto}
+.badge{display:inline-block;font:600 .68rem/1 var(--mono);padding:4px 6px;border-radius:3px;background:var(--prop-wash);color:var(--prop-ink);letter-spacing:.04em;white-space:nowrap}
+.warn{margin-top:14px;border-left:3px solid var(--prop);padding:10px 14px;background:var(--prop-wash);color:var(--ink);font-size:.9rem;border-radius:0 6px 6px 0}
+
+/* metadata */
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--rule);margin-bottom:22px;overflow-x:auto}
+.tabs button{font:600 1.05rem/1 var(--display);letter-spacing:.04em;text-transform:uppercase;background:none;border:0;border-bottom:3px solid transparent;padding:12px 16px;color:var(--ink-3);cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ntnu)}
+.tabs button .n{font:500 .72rem var(--mono);color:var(--ink-3);margin-left:6px}
+.decks{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px}
+@media (max-width:760px){.decks{grid-template-columns:minmax(0,1fr)}}
+.deck-list{display:flex;flex-direction:column;gap:6px}
+.deck-list button{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;text-align:left;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);border-radius:6px;padding:12px 14px;cursor:pointer;font:500 1rem var(--body)}
+.deck-list button span{font:.75rem var(--mono);color:var(--ink-3)}
+.deck-list button[aria-pressed="true"]{border-color:var(--ntnu);background:var(--ntnu-wash)}
+.deck-list .lvl{font:500 .68rem var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);padding:4px 2px}
+.code{font:500 .76rem/1 var(--mono);padding:4px 6px;border-radius:3px;background:var(--rule-2);color:var(--ink-2);white-space:nowrap;display:inline-block}
+.code.vis{background:var(--ntnu-wash);color:var(--ntnu-ink)}
+.muted{color:var(--ink-3)}
+.meta-foot{margin-top:18px;display:flex;flex-wrap:wrap;gap:12px 24px;font-size:.9rem;color:var(--ink-2);align-items:center}
+
+/* discrepancies */
+.diff{width:100%;border-collapse:collapse;font-size:.95rem}
+.diff th,.diff td{padding:12px 14px 12px 0;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.diff th{font:500 .68rem var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3)}
+.diff td.v{font:600 1.2rem var(--display);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* credits */
+.credits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media (max-width:860px){.credits{grid-template-columns:minmax(0,1fr)}}
+.credits .panel h3{font-size:1.5rem}
+.credits .role{font:500 .72rem var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--ink-3);margin-bottom:10px}
+.lic{margin-top:24px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px}
+@media (max-width:860px){.lic{grid-template-columns:minmax(0,1fr)}}
+.lic ul{margin:10px 0 0;padding-left:18px;color:var(--ink-2)}
+.lic li{margin-bottom:6px}
+.attr{font:.9rem/1.55 var(--mono);background:var(--paper);border:1px dashed var(--ink-3);border-radius:6px;padding:14px 16px;margin-top:10px;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all}
+.cite{margin-top:24px}
+.cite .head{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:baseline;justify-content:space-between}
+.cite .doi{font:500 .85rem var(--mono)}
+.cite .ref{font-size:1rem;line-height:1.6;margin-top:12px;max-width:80ch;overflow-wrap:anywhere}
+.cite .doi{overflow-wrap:anywhere}
+.cite pre{font:.82rem/1.5 var(--mono);background:var(--paper);border:1px dashed var(--ink-3);border-radius:6px;padding:14px 16px;margin:10px 0 0;overflow-x:auto;white-space:pre}
+.cite .acts{display:flex;flex-wrap:wrap;gap:8px}
+.cite h4{font:600 1.05rem var(--display);letter-spacing:.02em;margin:22px 0 0}
+.copy{margin-top:10px;font:600 .9rem var(--body);border:1px solid var(--rule);background:var(--sheet);color:var(--ink);border-radius:6px;padding:9px 12px;cursor:pointer}
+.copy:hover{border-color:var(--ink-3)}
+
+/* SEUS cases */
+.cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:20px}
+.case{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.case .thumb{display:block;aspect-ratio:16/9;background:#fff;border-bottom:1px solid var(--rule)}
+.case .thumb img{width:100%;height:100%;object-fit:cover;object-position:top}
+.case .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.case h3{font-size:1.5rem}
+.case .meta{font:.76rem/1.5 var(--mono);color:var(--ink-3)}
+.case p{font-size:.96rem;color:var(--ink-2)}
+.case .tags{display:flex;flex-wrap:wrap;gap:6px}
+.case .tags span{font:500 .7rem/1 var(--mono);padding:5px 7px;border-radius:3px;background:var(--ntnu-wash);color:var(--ntnu-ink)}
+.case .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.case-add{border:1px dashed var(--rule);border-radius:10px;padding:20px;color:var(--ink-3);font-size:.95rem;display:grid;gap:8px;align-content:center}
+
+footer{margin-top:clamp(64px,9vw,110px);border-top:1px solid var(--rule);padding-block:28px 40px;background:var(--sheet)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;font-size:.9rem;color:var(--ink-2)}
+footer .brand img{height:22px}
+footer .wrap.foot{display:grid;gap:18px}
+footer .eu{display:flex;gap:16px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--rule)}
+footer .eu img{width:150px;height:auto;flex:none}
+footer .eu p{font-size:.86rem;color:var(--ink-3);max-width:70ch}
+footer .row{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center}
+footer .end{margin-left:auto;font:.78rem var(--mono);color:var(--ink-3)}
+.sdgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.sdcard{display:flex;flex-direction:column;gap:8px;background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}
+.sdcard:hover{border-color:var(--ntnu);color:var(--ink)}
+.sdcard b{font:600 1.5rem/1.1 var(--display)}
+.sdcard span{font-size:.95rem;color:var(--ink-2)}
+.sdcard i{margin-top:auto;font:600 .9rem var(--body);font-style:normal;color:var(--ntnu)}
+.guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:16px}
+.gcard{display:flex;flex-direction:column;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}
+.gcard:hover{border-color:var(--ntnu)}
+.gcard img{width:100%;height:190px;object-fit:cover;object-position:center;background:#fff;border-bottom:1px solid var(--rule);display:block}
+.gcard div{padding:14px 16px 16px}
+.gcard .gk{font:500 .72rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ntnu);margin:0 0 6px}
+.gcard b{display:block;font:600 1.25rem/1.2 var(--display);margin-bottom:6px}
+.gcard span{font-size:.93rem;color:var(--ink-2)}
+.hero-grid{grid-template-columns:minmax(0,1fr)}
+.dwg{margin:28px 0 18px;background:#fff;border:1px solid var(--rule);border-radius:12px;padding:14px 16px 10px}
+.dwg img{width:100%;height:auto;display:block}
+.dwg figcaption{font:500 .74rem/1.4 var(--mono);color:var(--ink-3);margin-top:8px;letter-spacing:.03em}
+</style>
+<link rel="stylesheet" href="assets/seus.css">
+</head>
+<body>
+
+<a class="skip" href="#main" style="position:absolute;left:-999px">Skip to content</a>
+<header class="gt"><div class="gt-in">
+<a class="gt-brand" href="https://seus-project.eu/" aria-label="SEUS project website"><img src="assets/img/logo-ntnu.png" alt="SEUS: Smart European Shipbuilding"></a>
+<span class="gt-name">Gunnerus<br>Case</span>
+<a class="gt-site ext" href="https://seus-project.eu/" target="_blank" rel="noopener">seus-project.eu</a>
+</div></header>
+<div class="cb"><div class="cb-in">
+<nav aria-label="Gunnerus case"><a href="index.html" aria-current="page">Overview</a><a href="documents.html">Data explorer</a><a href="door-case.html">Cases</a><a href="sarc.html">Stability</a><a href="explorer.html">3D explorer</a><a href="views.html">2D CAD</a></nav></div></div>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Gunnerus Case · SEUS · Smart European Shipbuilding · CC BY-NC 4.0</p>
+          <h1><span class="rv">R/V</span> Gunnerus</h1>
+          <p class="lede">A real research vessel, documented in full and used as an open case in SEUS: production drawings, a 3D model, engineering documents, structured metadata and the SEUS cases built on them. Based on the <a href="https://github.com/shiplab/gunnerus">NTNU Gunnerus Open Data Set</a>, extended for SEUS.</p>
+          <div class="cta">
+            <a class="btn primary" href="#cases">See the SEUS cases</a>
+            <a class="btn" href="#drawings">Browse the drawings</a>
+            <a class="btn" href="explorer.html">Open the 3D explorer</a>
+            <a class="btn" href="assets/repository-guide.pdf">Repository guide (PDF)</a>
+            <a class="btn" href="https://github.com/seus-project/gunnerus-case">Repository on GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <figure class="dwg"><a href="documents.html#doc=ga-gunnerus"><img src="assets/ga-profile.webp" width="2000" height="722" alt="Profile of R/V Gunnerus from the general arrangement drawing, frames 0 to 60"></a><figcaption>General arrangement Rev1, profile · polarkonsult · frames 0–60 at 500 mm · <a href="documents.html#doc=ga-gunnerus">document record</a></figcaption></figure>
+      <dl class="particulars">
+        <div><dt>Length o.a.</dt><dd class="tnum">36.25<small>m</small></dd></div>
+        <div><dt>Length b.p.</dt><dd class="tnum">33.90<small>m</small></dd></div>
+        <div><dt>Breadth mld.</dt><dd class="tnum">9.60<small>m</small></dd></div>
+        <div><dt>Depth 1-deck</dt><dd class="tnum">4.287<small>m</small></dd></div>
+        <div><dt>Draught, oper.</dt><dd class="tnum">2.50<small>m</small></dd></div>
+        <div><dt>Deadweight</dt><dd class="tnum">169<small>t</small></dd></div>
+        <div><dt>Frame spacing</dt><dd class="tnum">500<small>mm</small></dd></div>
+        <div class="wide"><dt>Class</dt><dd>DNV +1A1 Ice C E0 R2</dd></div>
+      </dl>
+      <p class="src-note">Main particulars as stated on Lines Plan Rev0 (polarkonsult). In service since 2006, home port Trondheim.</p>
+    </div>
+  </section>
+
+  <section class="block" id="sections">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Site sections</p>
+        <h2>Drawings, data, cases and models</h2>
+        <p class="lede">The site is organised in six sections, one per tab. Each opens on R/V Gunnerus data from the repository; every page links back to the documents and folders it comes from.</p>
+      </div>
+      <div class="guide">
+        <a class="gcard" href="documents.html"><img src="assets/thumbs/tank-arrangement.webp" alt="" loading="lazy"><div><p class="gk">Data explorer · polarkonsult, C-JOB, SARC</p><b>Documents and shipbuilding data</b><span>All 30 drawings, documents and models with thumbnail and metadata, by lifecycle folder, type, SFI group or origin. Tables read from the drawings: 24 tanks, 127 equipment items, 43 engine room items, 56 openings, and the differences between sources.</span></div></a>
+        <a class="gcard" href="views.html"><img src="assets/cad-2d.webp" alt="" loading="lazy"><div><p class="gk">2D CAD · C-JOB DXF</p><b>Construction drawings, layer by layer</b><span>Deck and double bottom, longitudinal and transverse sections, midship section, shell expansion, tank arrangement and engine room, drawn from the DXF layers. Switch plating, stiffeners, frames and text; search labels; zoom.</span></div></a>
+        <a class="gcard" href="explorer.html"><img src="assets/model-3d.webp" alt="" loading="lazy"><div><p class="gk">3D explorer · C-JOB model</p><b>3D model by SFI group</b><span>The glTF of the C-JOB model, coloured by SFI group. Pick a part for its equipment, specification lines and the drawings that show it, with links to the documents and repository folders.</span></div></a>
+        <a class="gcard" href="sarc.html"><img src="assets/sarc-hull.webp" alt="" loading="lazy"><div><p class="gk">Stability · SARC · PIAS</p><b>Hull model and ship data booklet</b><span>Outer hull rebuilt by SARC in PIAS Fairway and exported to CADMATIC as IGES. Preliminary ship data and stability booklet: hydrostatics, cross curves, tank volumes, seven loading conditions. For education only.</span></div></a>
+        <a class="gcard" href="door-case.html"><img src="assets/cases/door-case.webp" alt="" loading="lazy"><div><p class="gk">Cases · change management</p><b>Door case: door 304 moves 30 cm aft</b><span>One synthetic change followed through issue, revised drawings, a new part and the stability check, as a step-by-step simulation, with a companion document in PDF.</span></div></a>
+        <a class="gcard ext" href="https://github.com/seus-project/gunnerus-case" target="_blank" rel="noopener"><img src="assets/thumbs/ga-gunnerus.webp" alt="" loading="lazy"><div><p class="gk">GitHub</p><b>Repository</b><span>All files, with a README that describes the folders, sources and licence. Based on the NTNU Gunnerus Open Data Set.</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="drawings">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Production drawings · A0 sheets</p>
+        <h2>Fifteen drawings, each in DWG, DXF and PDF</h2>
+        <p class="lede">From the general arrangement and lines plan to shell expansion and the fire zone plan. Drawing units are millimetres. Frames run from 0 at the aft perpendicular at 500 mm spacing.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter drawings by source">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="chip" data-filter="pk" aria-pressed="false">polarkonsult originals</button>
+        <button type="button" class="chip" data-filter="cj" aria-pressed="false">C-JOB &amp; NTNU derivatives</button>
+        <span class="count" id="dcount"></span>
+      </div>
+      <div class="grid" id="dgrid"></div>
+      <p class="src-note">PDF opens GitHub's viewer. DWG (AutoCAD 2018, AC1032) is the authoritative source; DXF is the ASCII exchange format.</p>
+    </div>
+  </section>
+
+  <section class="block" id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">cases/ · made in SEUS</p>
+        <h2>SEUS cases on Gunnerus</h2>
+        <p class="lede">User cases, student work and training material built on the Gunnerus drawings in SEUS. Each case has its own folder with its files and a README.</p>
+      </div>
+      <div class="cases" id="caseGrid"><p class="muted" id="caseStatus" style="font:.85rem var(--mono)">Loading the cases…</p></div>
+    </div>
+  </section>
+
+  <section class="block" id="documents">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">3D model &amp; engineering documents</p>
+        <h2>3D model and engineering documents</h2>
+      </div>
+      <div class="two">
+        <div class="panel">
+          <h3>3D model</h3>
+          <p>A light glTF model of hull and superstructure, made by NTNU from the C-JOB CAD model, with parts grouped by SFI group; it is the model shown in the 3D explorer. The full CAD model (Rhino and STEP, about 1.1 GB) is not part of this repository and stays in the <a href="https://github.com/shiplab/gunnerus">Gunnerus Open Data Set</a>.</p>
+          <div class="scroll">
+          <table class="tbl">
+            <thead><tr><th>File</th><th>Format</th><th>Size</th></tr></thead>
+            <tbody>
+              <tr><td><a href="https://github.com/seus-project/gunnerus-case/raw/main/derived/3d/gunnerus.glb">derived/3d/gunnerus.glb</a></td><td>glTF, simplified (NTNU)</td><td class="num">3.5 MB</td></tr>
+            </tbody>
+          </table>
+          </div>
+          <p style="margin-top:14px;font-size:.96rem">Want to steer her? <a href="https://shiplab.github.io/openbridge/index.html">Pilot Gunnerus through Trondheim harbour</a> in the OpenBridge simulator demo, built on vessel.js.</p>
+        </div>
+        <div class="panel">
+          <h3>C-JOB engineering documents <span class="badge">CC BY-NC 4.0</span></h3>
+          <p>Supporting documents from C-JOB project 25.1142. All Revision 0, status preliminary, December 2025.</p>
+          <div class="scroll">
+          <table class="tbl" id="docs"></table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="metadata">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">metadata/gunnerus_metadata.json</p>
+        <h2>General arrangement metadata</h2>
+        <p class="lede">The GA drawing read into structured JSON: decks and spaces, tanks and equipment. Every entry carries its SFI group code and, where the mapping is unambiguous, a DNV VIS/GMOD v3.10a top-level node, so it joins against other SFI- or VIS-coded datasets.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Metadata views">
+        <button role="tab" id="tab-decks" aria-selected="true" aria-controls="pane-decks">Decks &amp; spaces<span class="n" id="n-spaces"></span></button>
+        <button role="tab" id="tab-tanks" aria-selected="false" aria-controls="pane-tanks">Tanks<span class="n" id="n-tanks"></span></button>
+        <button role="tab" id="tab-equip" aria-selected="false" aria-controls="pane-equip">Equipment<span class="n" id="n-equip"></span></button>
+      </div>
+      <div id="meta-status" class="muted">Loading metadata…</div>
+      <div role="tabpanel" id="pane-decks" aria-labelledby="tab-decks" hidden>
+        <div class="decks">
+          <div class="deck-list" id="deckList"><div class="lvl">Top to bottom</div></div>
+          <div class="scroll"><table class="tbl" id="spaceTbl"></table></div>
+        </div>
+      </div>
+      <div role="tabpanel" id="pane-tanks" aria-labelledby="tab-tanks" hidden>
+        <p class="warn" style="margin:0 0 16px">This list is read from the GA and does not reconcile with the capacity totals. Use <b>Tank Plan Rev1</b> (tanks 1–15, 202.42 m³ net) when the tank data matters.</p>
+        <div class="scroll"><table class="tbl" id="tankTbl"></table></div>
+      </div>
+      <div role="tabpanel" id="pane-equip" aria-labelledby="tab-equip" hidden>
+        <p class="warn" style="margin:0 0 16px">The propulsion entry was inferred from geometry and is wrong. The engine room arrangement identifies <b>PM azimuth drives</b>, port and starboard.</p>
+        <div class="scroll"><table class="tbl" id="equipTbl"></table></div>
+      </div>
+      <div class="meta-foot">
+        <a class="btn" href="https://github.com/seus-project/gunnerus-case/blob/main/metadata/gunnerus_metadata.json">View the JSON on GitHub</a>
+        <a href="https://github.com/seus-project/gunnerus-case/blob/main/metadata/README.md">Structure, units and known limitations</a>
+        <span class="muted"><span class="code">null</span> means the drawing does not state the value.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="discrepancies">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Traceability</p>
+        <h2>Discrepancies between sheets</h2>
+        <p class="lede">Values are kept as printed on each sheet rather than silently corrected. These are the known differences.</p>
+      </div>
+      <div class="scroll">
+      <table class="diff">
+        <thead><tr><th>Quantity</th><th>Sheet A</th><th></th><th>Sheet B</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>Deadweight</td><td>GA Gunnerus Rev1</td><td class="v">164 t</td><td>Lines Plan, Engine Room Arrangement</td><td class="v">169 t</td></tr>
+          <tr><td>Depth to A-deck</td><td>GA Gunnerus Rev1</td><td class="v">6.60 m</td><td>Lines Plan, Engine Room Arrangement</td><td class="v">6.687 m</td></tr>
+          <tr><td>Built year</td><td>Freeboard Plan Rev0</td><td class="v">2005</td><td>Safety Fire Zone Plan Rev0</td><td class="v">2006</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Purpose</p>
+        <h2>Scarcity of complete ship data</h2>
+        <p class="lede">Design and engineering material for a vessel is normally proprietary, which makes it hard to test digital shipbuilding tools and to teach with realistic data. NTNU operates Gunnerus and holds its drawings, so one real ship can be shown in full. SEUS uses it as an open case, and the cases built on it are published here.</p>
+      </div>
+      <ul class="uses">
+        <li><h3>Research</h3><p>Ship design, hydrodynamics, structures and digital ship models, on a hull that exists and sails.</p></li>
+        <li><h3>Teaching</h3><p>Student projects and courses built around full drawings, not simplified textbook examples.</p></li>
+        <li><h3>Benchmarking</h3><p>A shared reference for validation and reproducible experiments across groups.</p></li>
+        <li><h3>Digital tools</h3><p>Test data for digital shipbuilding tools, CAD pipelines and exchange formats.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="licence">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Credit &amp; licence</p>
+        <h2>Credits and licence</h2>
+      </div>
+      <div class="credits">
+        <div class="panel">
+          <p class="role">Designer · original drawings</p>
+          <h3>polarkonsult</h3>
+          <p class="muted" style="margin-top:8px">All published material traces back to polarkonsult originals. Polarkonsult keeps full rights to use and adapt the design commercially.</p>
+          <p style="margin-top:12px"><a href="https://www.polarkonsult.com/">polarkonsult.com</a></p>
+        </div>
+        <div class="panel">
+          <p class="role">Derivative drawings · 3D model · documents</p>
+          <h3>C-JOB</h3>
+          <p class="muted" style="margin-top:8px">Nine drawings in <span class="mono">extended/CJOB/</span>, made with NTNU from polarkonsult drawings, plus the 3D model and engineering documents.</p>
+          <p style="margin-top:12px"><a href="https://c-job.com/contact-us/nikolayev/">c-job.com</a></p>
+        </div>
+        <div class="panel">
+          <p class="role">Owner, operator · publisher</p>
+          <h3>NTNU</h3>
+          <p class="muted" style="margin-top:8px">R/V Gunnerus is owned and operated by NTNU and supports research in biology, technology, geology, archaeology, oceanography and fisheries.</p>
+          <p style="margin-top:12px"><a href="https://www.ntnu.edu/gunnerus">ntnu.edu/gunnerus</a></p>
+        </div>
+      </div>
+      <div class="lic">
+        <div class="panel">
+          <h3>CC BY-NC 4.0</h3>
+          <ul>
+            <li><b>Open for non-commercial use.</b> Use, share and adapt the material for research, teaching and other non-commercial work.</li>
+            <li><b>No commercial use</b> without approval from polarkonsult.</li>
+            <li><b>SEUS cases</b> follow the licence stated in their own README. The default is the same CC BY-NC 4.0, because they show Gunnerus drawings.</li>
+            <li><b>As is.</b> Provided without warranty, responsibility or liability of any kind.</li>
+          </ul>
+          <p style="margin-top:12px"><a href="https://creativecommons.org/licenses/by-nc/4.0/">Licence summary</a> · <a href="https://github.com/seus-project/gunnerus-case/blob/main/LICENSE">Full text</a></p>
+        </div>
+        <div class="panel">
+          <h3>Attribution</h3>
+          <div class="attr" id="attr">Ha, J. &amp; Gaspar, H. M. (2026). Gunnerus Case. NTNU, SEUS project. CC BY-NC 4.0, https://creativecommons.org/licenses/by-nc/4.0/</div>
+          <button type="button" class="copy" id="copyAttr">Copy attribution</button>
+          <p class="muted" style="margin-top:14px;font-size:.92rem">Single drawing or document: add its title, number, revision and origin, for example <i>Tank Arrangement Rev0, C-JOB 25.1142-000-009, in Ha &amp; Gaspar (2026)</i>. State any changes made to the material.</p>
+        </div>
+      </div>
+      <div class="panel cite" id="cite">
+        <div class="head">
+          <h3>Citation</h3>
+          <a class="doi" href="https://doi.org/10.5281/zenodo.22983657">Based on doi:10.5281/zenodo.22983657</a>
+        </div>
+        <p class="muted" style="margin-top:6px;font-size:.92rem">If you use this data set in a publication, please cite it, and the original Gunnerus Open Data Set it builds on. A DOI for this edition is assigned at its first release.</p>
+        <p class="ref" id="citeText">Ha, J., &amp; Gaspar, H. M. (2026). <i>Gunnerus Case: drawings, 3D model, metadata and SEUS cases</i> [Data set]. NTNU, Smart European Shipbuilding (SEUS), Horizon Europe grant No 101096224. https://github.com/seus-project/gunnerus-case. Based on Ha, J., &amp; Gaspar, H. M. (2026). <i>Gunnerus Open Data Set</i>. Zenodo. https://doi.org/10.5281/zenodo.22983657</p>
+        <pre id="citeBib">@misc{seus_gunnerus_case,
+  author       = {Ha, Jisang and Gaspar, Henrique M.},
+  title        = {Gunnerus Case: drawings, 3D model, metadata and SEUS cases},
+  year         = {2026},
+  howpublished = {\url{https://github.com/seus-project/gunnerus-case}},
+  note         = {Smart European Shipbuilding (SEUS), Horizon Europe grant No 101096224. Based on the Gunnerus Open Data Set, doi:10.5281/zenodo.22983657. Drawings and design data courtesy of polarkonsult; derivative drawings, 3D model and engineering documents by C-JOB and NTNU; published by NTNU. CC BY-NC 4.0}
+}</pre>
+        <div class="acts">
+          <button type="button" class="copy" data-copy="citeText" data-label="Copy citation">Copy citation</button>
+          <button type="button" class="copy" data-copy="citeBib" data-label="Copy BibTeX">Copy BibTeX</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="sf"><div class="sf-in">
+<div class="eu-ack"><img src="assets/img/eu-cofunded.svg" alt="Co-funded by the European Union"><p>This Gunnerus repository is co-funded by the European Union through the SEUS project, Horizon Europe Framework Programme (HORIZON), grant agreement No 101096224. Views and opinions expressed are those of the author(s) only and do not necessarily reflect those of the European Union or the granting authority. Neither the European Union nor the granting authority can be held responsible for them. Data shared for education and research under CC BY-NC 4.0; preliminary, not for construction, operation or any safety-critical use.</p></div>
+<div class="sf-bot"><span>Based on the <a class="ext" href="https://github.com/shiplab/gunnerus" target="_blank" rel="noopener">NTNU Gunnerus Open Data Set</a> · Data: polarkonsult, C-JOB, NTNU, SARC · CC BY-NC 4.0</span><span><a class="ext" href="https://seus-project.eu/" target="_blank" rel="noopener">seus-project.eu</a> · Source: <a class="ext" href="https://github.com/seus-project/gunnerus-case" target="_blank" rel="noopener">GitHub repository</a></span></div>
+</div></footer>
+
+<dialog class="lb" id="lb" aria-label="Drawing preview">
+  <figure>
+    <img id="lbImg" alt="">
+    <figcaption><b id="lbTitle"></b><span class="mono muted" id="lbMeta"></span>
+      <span class="sp"><a class="btn primary" id="lbPdf" href="#">Open full PDF</a><button type="button" class="x" id="lbClose">Close</button></span>
+    </figcaption>
+  </figure>
+</dialog>
+
+<script>
+const REPO="https://github.com/seus-project/gunnerus-case";
+const enc=p=>p.split("/").map(encodeURIComponent).join("/");
+const blob=p=>`${REPO}/blob/main/${enc(p)}`, raw=p=>`${REPO}/raw/main/${enc(p)}`;
+const D=[
+ ["ga-gunnerus","General arrangement","polarkonsult","GA Gunnerus Rev1","1:100","2026-08-19","165821B7","pk","Profile and inboard profile, all deck plans, wheelhouse, section at frame 17 and the view from aft, with main dimensions and capacity tables.",[1.5,7.0,53.0]],
+ ["tank-plan","Tank plan","polarkonsult","Tank Plan Rev1","1:50","2026-08-19","","pk","Tank arrangement in profile and on the tank top, with a schedule of frame range, net volume and mass for tanks 1–15 and the cargo hold. 202.42 m³ in total.",[0.6,0.3,0.9]],
+ ["lines-plan","Lines plan","polarkonsult","Lines Plan Rev0","1:100","2026-08-19","","pk","The moulded hull form as sheer plan, body plan and half-breadth plan, with the main particulars table.",[0.5,8.7,42.7]],
+ ["profile-and-plan","Profile and plan","polarkonsult","Profile and Plan Rev0","1:50 / 1:25 / 1:10","2026-08-31","","pk","Hull structure at the centreline and at 2700–1400 FCL, the 1-deck plan and the tanktops and single bottom, with scantlings, girders, pillars and welding details.",[1.6,1.7,3.6]],
+ ["midship-section","Midship section","polarkonsult","Midship Section Rev0","1:50","2026-08-31","","pk","Transverse sections through the midbody with scantlings, new and existing bulkheads, and the old and new baselines from the lengthening.",[0.5,0.4,1.9]],
+ ["shell-expansion","Shell expansion","polarkonsult","Shell Expansion Rev0","1:50","2026-08-31","","pk","Shell plating developed over the length: plate thicknesses, seams and butts, sea chest, HiPAP opening and knuckle lines. Sheet 1 starboard, sheet 2 port.",[0.7,0.4,1.6]],
+ ["engine-room-arrangement","Engine room arrangement","extended/CJOB","Engine Room Arrangement Rev0","1:100","2026-08-31","25.1142-052-100","cj","Machinery spaces in section and plan, with a 43-item equipment list: 3 × 475 kW main engines, PM azimuth drives, converters and pumps.",[0.7,2.9,12.6]],
+ ["construction-plan-deck-and-double-bottom","Construction plan, deck and double bottom","extended/CJOB","Construction Plan Deck and Double Bottom Rev0","1:50","2026-09-11","25.1142-100-120","cj","Framing plans for the 1-deck, tanktop and single bottom and A-deck, plus the wheelhouse top and superstructure top.",[0.8,0.7,3.5]],
+ ["construction-plan-longitudinal-section","Construction plan, longitudinal section","extended/CJOB","Construction Plan Longitudinal Section Rev0","1:50","2026-09-25","25.1142-100-121","cj","Structural section at the centreline from keel to wheelhouse top, with scantling callouts.",[0.2,0.5,2.6]],
+ ["construction-plan-transverse-section","Construction plan, transverse section","extended/CJOB","Construction Plan Transverse Section Rev0","1:50","2026-09-25","25.1142-100-122","cj","Numbered frame sections along the length, including the transom, with stringer, floor and detail callouts.",[0.8,0.8,3.8]],
+ ["draught-and-hullmarks","Draught and hullmarks","extended/CJOB","Draught and Hullmarks Rev0","1:50","2026-09-11","25.1142-650-102","cj","Draught mark positions and hull marking templates: name, home port, bow thruster and underwater equipment markings.",[0.8,1.5,6.9]],
+ ["freeboard-plan","Freeboard plan","extended/CJOB","Freeboard Plan Rev0","1:150","2026-09-25","25.1142-000-019","cj","Openings and closing appliances over profile and deck plans: air pipes, windows, doors, hatches, ventilators and freeing ports.",[1.4,5.6,22.8]],
+ ["retractable-telescopic-divers-platform-arrangement","Diver's platform arrangement","extended/CJOB","Retractable Telescopic Diver's Platform Arrangement Rev0","1:25","2026-09-25","25.1142-560-000","cj","The stern diving platform in stored and launched position, with frame details and a parts list.",[0.3,0.5,1.9]],
+ ["safety-fire-zone-plan","Safety fire zone plan","extended/CJOB","Safety Fire Zone Plan Rev0","1:100","2026-09-11","25.1142-570-100","cj","Fire-fighting equipment and escape routes over the profile and deck plans, with a numbered legend.",[2.1,5.4,22.1]],
+ ["tank-arrangement","Tank arrangement","extended/CJOB","Tank Arrangement Rev0","1:100","2026-09-11","25.1142-000-009","cj","Tank arrangement and schedule in profile and plans, separate from the polarkonsult tank plan.",[0.3,0.4,1.3]]
+].map(a=>({slug:a[0],title:a[1],dir:a[2],file:a[3],scale:a[4],date:a[5],no:a[6],src:a[7],desc:a[8],size:a[9]}));
+const ZDXF={"ga-gunnerus":6.1,"lines-plan":7.2};  // DXF over 25 MB, published zipped
+const mb=v=>v<1?`${Math.round(v*1024)} kB`:`${v.toFixed(1)} MB`;
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+const grid=document.getElementById("dgrid");
+grid.innerHTML=D.map((d,i)=>{const p=`${d.dir}/${d.file}`;return `
+<article class="card" data-src="${d.src}">
+  <button type="button" class="thumb" data-i="${i}" aria-label="Preview ${esc(d.title)}">
+    <img src="assets/thumbs/${d.slug}.webp" alt="Thumbnail of ${esc(d.title)} drawing" loading="lazy" width="1200" height="850">
+    <span class="scale">${esc(d.scale)}</span>
+  </button>
+  <div class="body">
+    <div class="meta"><span class="by ${d.src}">${d.src==="pk"?"polarkonsult":"C-JOB / NTNU"}</span><span>${d.date}</span>${d.no?`<span>${d.no}</span>`:""}</div>
+    <h3>${esc(d.title)}</h3>
+    <p>${esc(d.desc)}</p>
+    <div class="files">
+      <a href="${blob(p+".pdf")}"><b>PDF</b><span>${mb(d.size[0])}</span></a>
+      <a href="${raw(p+".dwg")}"><b>DWG</b><span>${mb(d.size[1])}</span></a>
+      ${ZDXF[d.slug]?`<a href="${raw(p+".dxf.zip")}"><b>DXF (zip)</b><span>${mb(ZDXF[d.slug])}</span></a>`:`<a href="${raw(p+".dxf")}"><b>DXF</b><span>${mb(d.size[2])}</span></a>`}
+    </div>
+  </div>
+</article>`}).join("");
+const dcount=document.getElementById("dcount");
+function filt(f){document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.filter===f));let n=0;grid.querySelectorAll(".card").forEach(c=>{const s=f==="all"||c.dataset.src===f;c.hidden=!s;n+=s});dcount.textContent=`${n} of ${D.length} drawings`;}
+document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>filt(c.dataset.filter));filt("all");
+
+const lb=document.getElementById("lb");
+grid.addEventListener("click",e=>{const b=e.target.closest(".thumb");if(!b)return;const d=D[b.dataset.i];
+  document.getElementById("lbImg").src=`assets/thumbs/${d.slug}.webp`;document.getElementById("lbImg").alt=d.title;
+  document.getElementById("lbTitle").textContent=d.title;document.getElementById("lbMeta").textContent=`${d.file} · ${d.scale}`;
+  document.getElementById("lbPdf").href=blob(`${d.dir}/${d.file}.pdf`);
+  if(lb.showModal)lb.showModal();});
+document.getElementById("lbClose").onclick=()=>lb.close();
+lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
+
+const DOCS=[["Weight calculation","25.1142-000-002","2025-12-24",3,["pdf","xlsx"],"Weight Calculation Rev0","Light-ship weight breakdown with centres of gravity: 411.79 t."],
+ ["Gross/net tonnage calculation","25.1142-000-024","2025-12-24",2,["pdf","xlsm"],"Gross and Net Tonnage Calculation Rev0","IMO Tonnage 1969 Annex I calculation."],
+ ["Specification","25.1142-030-005","2025-12-18",12,["pdf"],"Specification Rev0","Preliminary vessel specification."],
+ ["List of project documents","25.1142-080-001","2025-12-24",3,["pdf"],"List of Project Documents Rev0","Index of the 19 project deliverables."],
+ ["List of main equipment","25.1142-080-309","2025-12-18",9,["pdf"],"List of Main Equipment Rev0","Numbered equipment list, grouped by system."]];
+document.getElementById("docs").innerHTML=`<thead><tr><th>Document</th><th>Doc. no.</th><th>Pages</th><th>Files</th></tr></thead><tbody>`+
+ DOCS.map(d=>`<tr><td><b>${d[0]}</b><br><span class="muted" style="font-size:.88rem">${d[6]}</span></td><td class="num mono">${d[1]}</td><td class="num">${d[3]}</td><td>${d[4].map(x=>{const p=`extended/CJOB/docs/${d[5]}.${x}`;return `<a href="${x==="pdf"?blob(p):raw(p)}">.${x}</a>`}).join("")}</td></tr>`).join("")+`</tbody>`;
+
+const at=document.getElementById("attr"),cb=document.getElementById("copyAttr");
+cb.onclick=async()=>{try{await navigator.clipboard.writeText(at.textContent);cb.textContent="Copied";}catch(e){const r=document.createRange();r.selectNodeContents(at);const s=getSelection();s.removeAllRanges();s.addRange(r);cb.textContent="Selected. Press Ctrl+C to copy";}setTimeout(()=>cb.textContent="Copy attribution",2500)};
+
+document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=async()=>{const el=document.getElementById(b.dataset.copy),t=el.textContent.replace(/\s+\n/g,"\n").trim();
+  try{await navigator.clipboard.writeText(t);b.textContent="Copied";}catch(e){const r=document.createRange();r.selectNodeContents(el);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);b.textContent="Selected. Press Ctrl+C to copy";}
+  setTimeout(()=>b.textContent=b.dataset.label,2500)});
+
+/* metadata */
+const tabs=[...document.querySelectorAll('[role="tab"]')];
+function showTab(t){tabs.forEach(b=>{const on=b===t;b.setAttribute("aria-selected",on);document.getElementById(b.getAttribute("aria-controls")).hidden=!on||!window.__meta});}
+tabs.forEach(b=>b.onclick=()=>showTab(b));
+const codes=(r)=>`${r.sfi_subgroup?`<span class="code" title="SFI">${esc(r.sfi_subgroup)}</span> `:""}${r.vis_gmod_ref?`<span class="code vis" title="VIS/GMOD">VIS ${esc(r.vis_gmod_ref)}</span>`:""}`;
+async function loadMeta(){
+  const urls=["metadata/gunnerus_metadata.json","../metadata/gunnerus_metadata.json","https://raw.githubusercontent.com/seus-project/gunnerus-case/main/metadata/gunnerus_metadata.json"];
+  let m=null;for(const u of urls){try{const r=await fetch(u);if(r.ok){m=await r.json();break}}catch(e){}}
+  const st=document.getElementById("meta-status");
+  if(!m){st.textContent="The metadata file could not be loaded here. Open it on GitHub with the link below.";return}
+  window.__meta=m;st.hidden=true;
+  const decks=m.general_arrangement.decks||m.general_arrangement;
+  const nSp=decks.reduce((a,d)=>a+d.spaces.length,0);
+  document.getElementById("n-spaces").textContent=nSp;document.getElementById("n-tanks").textContent=m.tanks.length;document.getElementById("n-equip").textContent=m.equipment_inventory.length;
+  const dl=document.getElementById("deckList");
+  decks.forEach((d,i)=>{const b=document.createElement("button");b.type="button";b.innerHTML=`${esc(d.deck_name)}<span>${d.spaces.length}</span>`;b.onclick=()=>deck(i);dl.appendChild(b)});
+  function deck(i){[...dl.querySelectorAll("button")].forEach((b,j)=>b.setAttribute("aria-pressed",j===i));const d=decks[i];
+    document.getElementById("spaceTbl").innerHTML=`<caption style="text-align:left;padding-bottom:10px;caption-side:top"><span class="muted" style="font-size:.9rem">SFI group ${esc(d.sfi_group)}: ${esc(d.sfi_group_desc)}</span></caption><thead><tr><th>Space</th><th>Area</th><th>Codes</th><th>SFI description</th></tr></thead><tbody>`+
+    d.spaces.map(s=>`<tr><td>${esc(s.name)}</td><td class="num">${s.area_m2!=null?s.area_m2+" m²":s.area_or_vol?esc(s.area_or_vol):s.dims_mm?esc(s.dims_mm)+" mm":'<span class="muted">null</span>'}</td><td>${codes(s)}</td><td class="muted">${esc(s.sfi_desc||"")}</td></tr>`).join("")+`</tbody>`;}
+  deck(2);
+  document.getElementById("tankTbl").innerHTML=`<thead><tr><th>No.</th><th>Content</th><th>Capacity</th><th>Location</th><th>SFI</th></tr></thead><tbody>`+
+    m.tanks.map(t=>`<tr><td class="num mono">${t.no??'<span class="muted">–</span>'}</td><td>${esc(t.content)}</td><td class="num">${t.capacity_m3!=null?t.capacity_m3+" m³":'<span class="muted">null</span>'}</td><td class="muted">${esc(t.location)}</td><td>${codes(t)}</td></tr>`).join("")+`</tbody>`;
+  document.getElementById("equipTbl").innerHTML=`<thead><tr><th>Item</th><th>Location</th><th>Codes</th><th>Notes</th></tr></thead><tbody>`+
+    m.equipment_inventory.map(e=>`<tr><td><b>${esc(e.item)}</b>${e.capacity?`<br><span class="muted">${esc(e.capacity)}</span>`:""}${e.confidence?`<br><span class="badge">${esc(e.confidence.replaceAll("_"," "))}</span>`:""}</td><td class="muted">${esc(e.location)}</td><td>${codes(e)}</td><td class="muted" style="font-size:.88rem">${esc(e.notes||"")}</td></tr>`).join("")+`</tbody>`;
+  showTab(tabs[0]);
+}
+loadMeta();
+</script>
+
+<script>
+/* SEUS cases: cases/cases.json (copied to assets/cases.json on the site) */
+(async()=>{
+  const grid=document.getElementById("caseGrid");
+  let C=null;
+  for(const u of ["assets/cases.json","../cases/cases.json"]){try{const r=await fetch(u);if(r.ok){C=(await r.json()).cases;break}}catch(e){}}
+  if(!C){grid.innerHTML=`<p class="muted">The case list could not be loaded here. <a href="${REPO}/tree/main/cases">Open the cases folder on GitHub</a>.</p>`;return}
+  const fmtDate=d=>{const t=new Date(d);return isNaN(t)?esc(d):t.toLocaleDateString("en-GB",{month:"short",year:"numeric"})};
+  grid.innerHTML=C.map(c=>{
+    const first=c.page?{label:"Open the case",page:c.page}:(c.files&&c.files[0]);
+    const href=f=>f.page?f.page:blob(f.path);
+    const img=`<img src="assets/cases/${esc(c.thumb)}" alt="Preview of the case: ${esc(c.title)}" loading="lazy">`;
+    return `<article class="case">
+      ${first?`<a class="thumb" href="${href(first)}" aria-label="Open ${esc(first.label)}">${img}</a>`:`<div class="thumb">${img}</div>`}
+      <div class="body">
+        <h3>${esc(c.title)}</h3>
+        <div class="meta">${esc((c.authors||[]).join(", "))}${c.organisation?" · "+esc(c.organisation):""}${c.date?" · "+fmtDate(c.date):""}</div>
+        <p>${esc(c.summary)}</p>
+        <div class="tags">${(c.tags||[]).map(t=>`<span>${esc(t)}</span>`).join("")}</div>
+        <div class="acts">
+          ${(c.page?[first]:[]).concat(c.files||[]).map((f,i)=>`<a class="btn${i?"":" primary"}" href="${href(f)}">${esc(f.label)}</a>`).join("")}
+          <a class="btn" href="${REPO}/tree/main/${enc(c.folder)}">Case folder</a>
+        </div>
+      </div>
+    </article>`}).join("")+
+    `<div class="case-add"><b>More cases to come.</b><span>Student work and new platform cases are added to <a href="${REPO}/tree/main/cases">cases/</a> as they are made.</span></div>`;
+})();
+</script>
+</body>
+</html>

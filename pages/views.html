@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2D CAD · SEUS Gunnerus Case</title>
+<meta name="description" content="Layered views of the Gunnerus construction drawings, tank arrangement and engine room, drawn from the DXF files. Switch layers, search the labels, zoom.">
+<link rel="stylesheet" href="assets/page.css">
+<style>
+.page-head{padding-block:clamp(28px,4vw,48px) 18px}
+.page-head h1{font-size:clamp(2.4rem,6vw,4rem);font-weight:700;margin-block:10px 12px}
+.app{display:grid;grid-template-columns:300px minmax(0,1fr);gap:18px;align-items:start}
+.side{display:grid;gap:14px;position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto;padding-right:2px}
+.box{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:12px 14px}
+.box h2{font:600 .78rem/1.2 var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--ink-3);margin:0 0 10px}
+.vlist{display:grid;gap:4px}
+.vlist button{all:unset;cursor:pointer;padding:8px 10px;border-radius:6px;font:500 .95rem/1.25 var(--body);color:var(--ink-2)}
+.vlist button:hover{background:var(--rule-2);color:var(--ink)}
+.vlist button[aria-current="true"]{background:var(--ntnu-wash);color:var(--ntnu-ink);font-weight:600}
+.vlist small{display:block;font:400 .76rem var(--mono);color:var(--ink-3);margin-top:2px}
+.layers{display:grid;gap:2px;max-height:300px;overflow:auto}
+.layers label{display:grid;grid-template-columns:auto 14px 1fr auto;gap:8px;align-items:center;font:400 .84rem/1.3 var(--mono);padding:3px 2px;cursor:pointer;border-radius:4px}
+.layers label:hover{background:var(--rule-2)}
+.sw{width:14px;height:14px;border-radius:3px;border:1px solid var(--rule)}
+.layers .n{color:var(--ink-3)}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.mini{font:500 .82rem/1 var(--body);border:1px solid var(--rule);background:var(--sheet);color:var(--ink-2);padding:7px 10px;border-radius:6px;cursor:pointer}
+.mini:hover{border-color:var(--ink-3);color:var(--ink)}
+input[type=search]{width:100%;font:400 .95rem var(--body);padding:9px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--paper);color:var(--ink)}
+.hits{display:grid;gap:2px;max-height:200px;overflow:auto;margin-top:8px}
+.hits button{all:unset;cursor:pointer;font:400 .82rem/1.3 var(--mono);padding:4px 6px;border-radius:4px;color:var(--ink-2)}
+.hits button:hover{background:var(--rule-2)}
+.stagewrap{background:var(--viewer);border:1px solid var(--rule);border-radius:8px;overflow:hidden;position:relative}
+.bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 14px;background:var(--sheet);border-bottom:1px solid var(--rule)}
+.bar b{font:600 1.2rem var(--display)}
+.bar .sp{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.stage{height:min(72vh,760px);min-height:380px;touch-action:none;cursor:grab;background:#fff}
+.stage.drag{cursor:grabbing}
+.stage svg{display:block;width:100%;height:100%;color:#1b1f23;background:#fff}
+.stage svg.nolabels text{display:none}
+:root[data-theme="dark"] .stage svg{filter:invert(.92) hue-rotate(180deg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .stage svg{filter:invert(.92) hue-rotate(180deg)}}
+:root[data-theme="dark"] .stage{background:#162330}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .stage{background:#162330}}
+.note{font-size:.92rem;color:var(--ink-3);padding:10px 14px;border-top:1px solid var(--rule);background:var(--sheet)}
+.note a{white-space:nowrap}
+.loading{position:absolute;inset:48px 0 0;display:grid;place-items:center;font:500 .9rem var(--mono);color:var(--ink-3);pointer-events:none}
+@media (max-width:900px){.app{grid-template-columns:1fr}.side{position:static;max-height:none}}
+</style>
+<link rel="stylesheet" href="assets/seus.css">
+</head>
+<body>
+<a class="skip" href="#main" style="position:absolute;left:-999px">Skip to content</a>
+<header class="gt"><div class="gt-in">
+<a class="gt-brand" href="https://seus-project.eu/" aria-label="SEUS project website"><img src="assets/img/logo-ntnu.png" alt="SEUS: Smart European Shipbuilding"></a>
+<span class="gt-name">Gunnerus<br>Case</span>
+<a class="gt-site ext" href="https://seus-project.eu/" target="_blank" rel="noopener">seus-project.eu</a>
+</div></header>
+<div class="cb"><div class="cb-in">
+<nav aria-label="Gunnerus case"><a href="index.html">Overview</a><a href="documents.html">Data explorer</a><a href="door-case.html">Cases</a><a href="sarc.html">Stability</a><a href="explorer.html">3D explorer</a><a href="views.html" aria-current="page">2D CAD</a></nav></div></div><section class="ph"><div class="ph-in"><p class="k">2D CAD · drawn from the DXF files</p><h1>2D CAD: construction drawings by layer</h1><p class="l">The construction plans, the tank arrangement, the engine room and the shell expansion, shown from the CAD layers. Switch layers on and off to separate plating, stiffeners, frames and text, search the labels, and zoom to any detail.</p></div></section><main id="main">
+  <div class="wrap" style="padding-top:28px">
+
+    <div class="app">
+      <aside class="side" aria-label="View controls">
+        <div class="box"><h2>Drawing</h2><div class="vlist" id="vlist"></div></div>
+        <div class="box"><h2>Layers</h2>
+          <div class="row"><button class="mini" id="allOn" type="button">All</button><button class="mini" id="allOff" type="button">None</button><button class="mini" id="txt" type="button" aria-pressed="true">Text: on</button></div>
+          <div class="layers" id="layers"></div>
+        </div>
+        <div class="box"><h2>Find a label</h2>
+          <input type="search" id="q" placeholder="e.g. FR 32, DOOR, 304" aria-label="Search labels in this drawing" autocomplete="off">
+          <div class="hits" id="hits" aria-live="polite"></div>
+        </div>
+      </aside>
+
+      <section class="stagewrap" aria-label="Drawing view">
+        <div class="bar"><b id="title">Loading</b><span class="sp"><button class="mini" id="zin" type="button" aria-label="Zoom in">+</button><button class="mini" id="zout" type="button" aria-label="Zoom out">−</button><button class="mini" id="fit" type="button">Fit</button></span></div>
+        <div class="stage" id="stage" role="img" aria-label="Layered CAD drawing, drag to move and scroll to zoom"></div>
+        <div class="loading" id="loading">Loading drawing…</div>
+        <p class="note" id="info"></p>
+      </section>
+    </div>
+  </div>
+</main><footer class="sf"><div class="sf-in">
+<div class="eu-ack"><img src="assets/img/eu-cofunded.svg" alt="Co-funded by the European Union"><p>This Gunnerus repository is co-funded by the European Union through the SEUS project, Horizon Europe Framework Programme (HORIZON), grant agreement No 101096224. Views and opinions expressed are those of the author(s) only and do not necessarily reflect those of the European Union or the granting authority. Neither the European Union nor the granting authority can be held responsible for them. Data shared for education and research under CC BY-NC 4.0; preliminary, not for construction, operation or any safety-critical use.</p></div>
+<div class="sf-bot"><span>Based on the <a class="ext" href="https://github.com/shiplab/gunnerus" target="_blank" rel="noopener">NTNU Gunnerus Open Data Set</a> · Data: polarkonsult, C-JOB, NTNU, SARC · CC BY-NC 4.0</span><span><a class="ext" href="https://seus-project.eu/" target="_blank" rel="noopener">seus-project.eu</a> · Source: <a class="ext" href="https://github.com/seus-project/gunnerus-case" target="_blank" rel="noopener">GitHub repository</a></span></div>
+</div></footer>
+
+<script>
+const REPO="https://github.com/seus-project/gunnerus-case";
+const $=id=>document.getElementById(id);
+const stage=$("stage");
+let VIEWS=[],cur=null,svg=null,vb=null,home=null;
+const enc=p=>p.split("/").map(encodeURIComponent).join("/");
+
+fetch("assets/views/views.json").then(r=>r.json()).then(v=>{
+  VIEWS=v;
+  $("vlist").innerHTML=v.map(x=>`<button type="button" data-s="${x.slug}">${x.title}<small>${Math.round(x.bytes/1000)} kB · ${x.layers.length} layers</small></button>`).join("");
+  $("vlist").addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(b.dataset.s)});
+  show(location.hash.slice(1)||v[0].slug);
+}).catch(()=>{$("title").textContent="The view list could not be loaded";$("loading").hidden=true});
+
+async function show(slug){
+  const v=VIEWS.find(x=>x.slug===slug)||VIEWS[0];cur=v;
+  location.hash=v.slug;
+  document.querySelectorAll("#vlist button").forEach(b=>b.setAttribute("aria-current",b.dataset.s===v.slug?"true":"false"));
+  $("title").textContent=v.title;$("loading").hidden=false;$("hits").innerHTML="";$("q").value="";
+  const base=v.source.replace(/\.dxf$/,"");
+  $("info").innerHTML=`${v.note} Source: <a href="${REPO}/blob/main/${enc(v.source)}">${v.source.split("/").pop()}</a> · <a href="${REPO}/blob/main/${enc(base+".pdf")}">PDF</a> · <a href="${REPO}/blob/main/${enc(base+".dwg")}">DWG</a>. Layers keep the names used in the CAD file.`;
+  try{
+    const t=await (await fetch(`assets/views/${v.slug}.svg`)).text();
+    if(cur!==v)return;
+    stage.innerHTML=t;svg=stage.querySelector("svg");
+    svg.removeAttribute("width");svg.removeAttribute("height");
+    const a=svg.viewBox.baseVal;home=[a.x,a.y,a.width,a.height];vb=home.slice();setVB();
+    $("txt").setAttribute("aria-pressed","true");$("txt").textContent="Text: on";
+    $("layers").innerHTML=v.layers.map((l,i)=>`<label title="${l.name}"><input type="checkbox" checked data-l="${i}"><span class="sw" style="background:${l.color==="currentColor"?"#1b1f23":l.color}"></span><span>${l.name}</span><span class="n">${l.paths+l.texts}</span></label>`).join("");
+  }catch(e){stage.innerHTML="";$("info").textContent="The drawing could not be loaded."}
+  $("loading").hidden=true;
+}
+const gOf=i=>svg&&svg.querySelector(`g[data-layer="${CSS.escape(cur.layers[i].name)}"]`);
+$("layers").addEventListener("change",e=>{const c=e.target.closest("input");if(!c)return;const g=gOf(+c.dataset.l);if(g)g.style.display=c.checked?"":"none"});
+function all(on){document.querySelectorAll("#layers input").forEach(c=>{c.checked=on;const g=gOf(+c.dataset.l);if(g)g.style.display=on?"":"none"})}
+$("allOn").onclick=()=>all(true);$("allOff").onclick=()=>all(false);
+$("txt").onclick=()=>{const on=$("txt").getAttribute("aria-pressed")==="true";svg&&svg.classList.toggle("nolabels",on);$("txt").setAttribute("aria-pressed",String(!on));$("txt").textContent="Text: "+(on?"off":"on")};
+
+/* pan and zoom */
+function setVB(){svg.setAttribute("viewBox",vb.map(n=>+n.toFixed(1)).join(" "))}
+function pt(cx,cy){const p=svg.createSVGPoint();p.x=cx;p.y=cy;return p.matrixTransform(svg.getScreenCTM().inverse())}
+function zoom(f,cx,cy){
+  const r=stage.getBoundingClientRect();const p=pt(cx??r.left+r.width/2,cy??r.top+r.height/2);
+  const nw=Math.min(home[2]*1.5,Math.max(home[2]/400,vb[2]*f)),k=nw/vb[2];
+  vb=[p.x-(p.x-vb[0])*k,p.y-(p.y-vb[1])*k,nw,vb[3]*k];setVB();
+}
+stage.addEventListener("wheel",e=>{if(!svg)return;e.preventDefault();zoom(e.deltaY<0?.8:1.25,e.clientX,e.clientY)},{passive:false});
+let drag=null;
+stage.addEventListener("pointerdown",e=>{if(!svg)return;drag={x:e.clientX,y:e.clientY,vb:vb.slice()};stage.setPointerCapture(e.pointerId);stage.classList.add("drag")});
+stage.addEventListener("pointermove",e=>{if(!drag)return;
+  const m=svg.getScreenCTM().a;const dx=(e.clientX-drag.x)/m,dy=(e.clientY-drag.y)/m;vb=[drag.vb[0]-dx,drag.vb[1]-dy,vb[2],vb[3]];setVB()});
+stage.addEventListener("pointerup",()=>{drag=null;stage.classList.remove("drag")});
+$("zin").onclick=()=>zoom(.7);$("zout").onclick=()=>zoom(1.4);$("fit").onclick=()=>{vb=home.slice();setVB()};
+
+/* search the text labels */
+let tmr;
+$("q").addEventListener("input",()=>{clearTimeout(tmr);tmr=setTimeout(find,160)});
+function find(){
+  const q=$("q").value.trim().toLowerCase(),box=$("hits");box.innerHTML="";
+  svg&&svg.querySelectorAll(".hl").forEach(n=>n.remove());
+  if(!svg||q.length<2)return;
+  const hits=[...svg.querySelectorAll("text")].filter(t=>t.textContent.toLowerCase().includes(q));
+  if(!hits.length){box.textContent="No label found.";return}
+  box.innerHTML=hits.slice(0,60).map((t,i)=>`<button type="button" data-i="${i}">${t.textContent.slice(0,44)}<span style="color:var(--ink-3)"> · ${t.parentNode.dataset.layer}</span></button>`).join("")+(hits.length>60?`<span class="muted" style="font:.8rem var(--mono);padding:4px 6px">${hits.length-60} more, narrow the search</span>`:"");
+  box.onclick=e=>{const b=e.target.closest("button");if(b)goTo(hits[+b.dataset.i])};
+  hits.slice(0,200).forEach(markHit);
+}
+function bbox(t){const b=t.getBBox();
+  // text sits in its own coordinate system through transform; take the box in drawing units
+  const tr=t.transform.baseVal.consolidate();const M=tr?tr.matrix:null;
+  const pts=[[b.x,b.y],[b.x+b.width,b.y],[b.x,b.y+b.height],[b.x+b.width,b.y+b.height]].map(([x,y])=>M?[M.a*x+M.c*y+M.e,M.b*x+M.d*y+M.f]:[x,y]);
+  const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);return[Math.min(...xs),Math.min(...ys),Math.max(...xs)-Math.min(...xs),Math.max(...ys)-Math.min(...ys)]}
+function markHit(t){const [x,y,w,h]=bbox(t),r=document.createElementNS("http://www.w3.org/2000/svg","rect"),pad=Math.max(w,h)*.4+60;
+  r.setAttribute("class","hl");r.setAttribute("x",x-pad);r.setAttribute("y",y-pad);r.setAttribute("width",w+2*pad);r.setAttribute("height",h+2*pad);
+  r.setAttribute("fill","none");r.setAttribute("stroke","#e5252a");r.setAttribute("stroke-width","2");r.setAttribute("vector-effect","non-scaling-stroke");svg.appendChild(r)}
+function goTo(t){const [x,y,w,h]=bbox(t),cx=x+w/2,cy=y+h/2,nw=Math.max(home[2]/12,w*14),r=stage.getBoundingClientRect(),nh=nw*r.height/r.width;
+  vb=[cx-nw/2,cy-nh/2,nw,nh];setVB()}
+</script>
+</body>
+</html>

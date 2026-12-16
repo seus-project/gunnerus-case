@@ -1,0 +1,1111 @@
+[
+ {
+  "slug": "construction-plan-deck-and-double-bottom",
+  "title": "Construction plan, deck and double bottom",
+  "note": "Plating, longitudinals and floors of the decks and the double bottom.",
+  "source": "extended/CJOB/Construction Plan Deck and Double Bottom Rev0.dxf",
+  "width": 70495,
+  "height": 49725,
+  "layers": [
+   {
+    "name": "S0CO1",
+    "color": "#ff0000",
+    "paths": 1081,
+    "texts": 8
+   },
+   {
+    "name": "0",
+    "color": "currentColor",
+    "paths": 1065,
+    "texts": 5
+   },
+   {
+    "name": "S0TX2",
+    "color": "#8f8f00",
+    "paths": 345,
+    "texts": 156
+   },
+   {
+    "name": "S0DA1",
+    "color": "#ff0000",
+    "paths": 440,
+    "texts": 0
+   },
+   {
+    "name": "S0CO2",
+    "color": "#8f8f00",
+    "paths": 183,
+    "texts": 0
+   },
+   {
+    "name": "S0PH1",
+    "color": "#ff0000",
+    "paths": 150,
+    "texts": 0
+   },
+   {
+    "name": "S0DA2",
+    "color": "#8f8f00",
+    "paths": 129,
+    "texts": 0
+   },
+   {
+    "name": "S0CO5",
+    "color": "#00b5b5",
+    "paths": 95,
+    "texts": 0
+   },
+   {
+    "name": "S0DIM",
+    "color": "#8f8f00",
+    "paths": 47,
+    "texts": 36
+   },
+   {
+    "name": "S0DA3",
+    "color": "#00d900",
+    "paths": 79,
+    "texts": 0
+   },
+   {
+    "name": "S0TX3",
+    "color": "#00d900",
+    "paths": 0,
+    "texts": 47
+   },
+   {
+    "name": "S0PH2",
+    "color": "#8f8f00",
+    "paths": 15,
+    "texts": 0
+   },
+   {
+    "name": "S0CO3",
+    "color": "#00d900",
+    "paths": 8,
+    "texts": 0
+   },
+   {
+    "name": "U0CO1",
+    "color": "#ff0000",
+    "paths": 7,
+    "texts": 0
+   },
+   {
+    "name": "POSNR",
+    "color": "#8f8f00",
+    "paths": 3,
+    "texts": 3
+   },
+   {
+    "name": "REV C3",
+    "color": "#00d900",
+    "paths": 5,
+    "texts": 1
+   },
+   {
+    "name": "S0CE1",
+    "color": "#ff0000",
+    "paths": 6,
+    "texts": 0
+   },
+   {
+    "name": "_-0",
+    "color": "currentColor",
+    "paths": 0,
+    "texts": 5
+   },
+   {
+    "name": "LASTLUKE",
+    "color": "#ff0000",
+    "paths": 1,
+    "texts": 1
+   },
+   {
+    "name": "I0CO2",
+    "color": "#8f8f00",
+    "paths": 1,
+    "texts": 0
+   },
+   {
+    "name": "REV C1",
+    "color": "#ff00ff",
+    "paths": 0,
+    "texts": 0
+   }
+  ],
+  "bytes": 284300
+ },
+ {
+  "slug": "construction-plan-longitudinal-section",
+  "title": "Construction plan, longitudinal section",
+  "note": "Girders, bulkheads and deck structure in profile.",
+  "source": "extended/CJOB/Construction Plan Longitudinal Section Rev0.dxf",
+  "width": 50923,
+  "height": 37227,
+  "layers": [
+   {
+    "name": "S0CO1",
+    "color": "#ff0000",
+    "paths": 365,
+    "texts": 9
+   },
+   {
+    "name": "S0TX2",
+    "color": "#8f8f00",
+    "paths": 198,
+    "texts": 98
+   },
+   {
+    "name": "0",
+    "color": "currentColor",
+    "paths": 269,
+    "texts": 8
+   },
+   {
+    "name": "S0CO5",
+    "color": "#00b5b5",
+    "paths": 77,
+    "texts": 0
+   },
+   {
+    "name": "S0CO2",
+    "color": "#8f8f00",
+    "paths": 74,
+    "texts": 0
+   },
+   {
+    "name": "S0TX3",
+    "color": "#00d900",
+    "paths": 13,
+    "texts": 51
+   },
+   {
+    "name": "S0CO3",
+    "color": "#00d900",
+    "paths": 61,
+    "texts": 0
+   },
+   {
+    "name": "S0DIM",
+    "color": "#8f8f00",
+    "paths": 47,
+    "texts": 11
+   },
+   {
+    "name": "S0PH1",
+    "color": "#ff0000",
+    "paths": 19,
+    "texts": 0
+   },
+   {
+    "name": "S0DA1",
+    "color": "#ff0000",
+    "paths": 16,
+    "texts": 0
+   },
+   {
+    "name": "U0CO1",
+    "color": "#ff0000",
+    "paths": 10,
+    "texts": 0
+   },
+   {
+    "name": "00-DIM1",
+    "color": "#ff0000",
+    "paths": 5,
+    "texts": 0
+   },
+   {
+    "name": "S0CE1",
+    "color": "#ff0000",
+    "paths": 1,
+    "texts": 0
+   },
+   {
+    "name": "S0PH2",
+    "color": "#8f8f00",
+    "paths": 1,
+    "texts": 0
+   },
+   {
+    "name": "_-0",
+    "color": "currentColor",
+    "paths": 0,
+    "texts": 1
+   },
+   {
+    "name": "REV C1",
+    "color": "#ff00ff",
+    "paths": 0,
+    "texts": 0
+   }
+  ],
+  "bytes": 119059
+ },
+ {
+  "slug": "construction-plan-transverse-section",
+  "title": "Construction plan, transverse section",
+  "note": "Frames, beams and stiffeners in the transverse sections.",
+  "source": "extended/CJOB/Construction Plan Transverse Section Rev0.dxf",
+  "width": 85955,
+  "height": 52610,
+  "layers": [
+   {
+    "name": "0",
+    "color": "currentColor",
+    "paths": 3971,
+    "texts": 12
+   },
+   {
+    "name": "S0CO1",
+    "color": "#ff0000",
+    "paths": 1948,
+    "texts": 46
+   },
+   {
+    "name": "S0TX2",
+    "color": "#8f8f00",
+    "paths": 338,
+    "texts": 306
+   },
+   {
+    "name": "S0DIM",
+    "color": "#8f8f00",
+    "paths": 253,
+    "texts": 163
+   },
+   {
+    "name": "S0CO2",
+    "color": "#8f8f00",
+    "paths": 324,
+    "texts": 1
+   },
+   {
+    "name": "035",
+    "color": "#8f8f00",
+    "paths": 225,
+    "texts": 0
+   },
+   {
+    "name": "S0CO5",
+    "color": "#00b5b5",
+    "paths": 206,
+    "texts": 0
+   },
+   {
+    "name": "S0PH1",
+    "color": "#ff0000",
+    "paths": 192,
+    "texts": 0
+   },
+   {
+    "name": "3D_VISIBLE",
+    "color": "#ac8100",
+    "paths": 125,
+    "texts": 0
+   },
+   {
+    "name": "S0DA2",
+    "color": "#8f8f00",
+    "paths": 96,
+    "texts": 0
+   },
+   {
+    "name": "S0DA1",
+    "color": "#ff0000",
+    "paths": 95,
+    "texts": 0
+   },
+   {
+    "name": "S0PH2",
+    "color": "#8f8f00",
+    "paths": 57,
+    "texts": 0
+   },
+   {
+    "name": "S0DA3",
+    "color": "#00d900",
+    "paths": 32,
+    "texts": 0
+   },
+   {
+    "name": "S0CO3",
+    "color": "#00d900",
+    "paths": 26,
+    "texts": 0
+   },
+   {
+    "name": "_-0",
+    "color": "currentColor",
+    "paths": 0,
+    "texts": 17
+   },
+   {
+    "name": "S0TX4",
+    "color": "#00b5b5",
+    "paths": 0,
+    "texts": 6
+   },
+   {
+    "name": "POSNR",
+    "color": "#8f8f00",
+    "paths": 2,
+    "texts": 1
+   },
+   {
+    "name": "DIM_SYMB",
+    "color": "#00d900",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "S0TX3",
+    "color": "#00d900",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "INSPKT",
+    "color": "currentColor",
+    "paths": 1,
+    "texts": 0
+   },
+   {
+    "name": "U0CO1",
+    "color": "#ff0000",
+    "paths": 1,
+    "texts": 0
+   },
+   {
+    "name": "REV C1",
+    "color": "#ff00ff",
+    "paths": 0,
+    "texts": 0
+   }
+  ],
+  "bytes": 1233865
+ },
+ {
+  "slug": "midship-section",
+  "title": "Midship section",
+  "note": "The original polarkonsult midship section.",
+  "source": "polarkonsult/Midship Section Rev0.dxf",
+  "width": 44207,
+  "height": 31427,
+  "layers": [
+   {
+    "name": "S0CO1",
+    "color": "#ff0000",
+    "paths": 1442,
+    "texts": 73
+   },
+   {
+    "name": "0",
+    "color": "currentColor",
+    "paths": 1409,
+    "texts": 6
+   },
+   {
+    "name": "S0TX2",
+    "color": "#8f8f00",
+    "paths": 209,
+    "texts": 281
+   },
+   {
+    "name": "S0DIM",
+    "color": "#8f8f00",
+    "paths": 211,
+    "texts": 165
+   },
+   {
+    "name": "S0CO5",
+    "color": "#00b5b5",
+    "paths": 163,
+    "texts": 1
+   },
+   {
+    "name": "S0DA2",
+    "color": "#8f8f00",
+    "paths": 163,
+    "texts": 0
+   },
+   {
+    "name": "S0CO2",
+    "color": "#8f8f00",
+    "paths": 134,
+    "texts": 0
+   },
+   {
+    "name": "S0PH1",
+    "color": "#ff0000",
+    "paths": 115,
+    "texts": 0
+   },
+   {
+    "name": "MANN",
+    "color": "#ff0000",
+    "paths": 113,
+    "texts": 0
+   },
+   {
+    "name": "LASTLUKE",
+    "color": "#ff0000",
+    "paths": 10,
+    "texts": 71
+   },
+   {
+    "name": "S0PH2",
+    "color": "#8f8f00",
+    "paths": 32,
+    "texts": 0
+   },
+   {
+    "name": "S0DA1",
+    "color": "#ff0000",
+    "paths": 26,
+    "texts": 0
+   },
+   {
+    "name": "Rev A5",
+    "color": "#ff00ff",
+    "paths": 14,
+    "texts": 6
+   },
+   {
+    "name": "Rev A1",
+    "color": "currentColor",
+    "paths": 12,
+    "texts": 6
+   },
+   {
+    "name": "Rev A4",
+    "color": "currentColor",
+    "paths": 10,
+    "texts": 5
+   },
+   {
+    "name": "Rev A3",
+    "color": "#ff00ff",
+    "paths": 8,
+    "texts": 4
+   },
+   {
+    "name": "Rev A2",
+    "color": "currentColor",
+    "paths": 6,
+    "texts": 3
+   },
+   {
+    "name": "Kuttlinje",
+    "color": "#ff00ff",
+    "paths": 5,
+    "texts": 0
+   },
+   {
+    "name": "Rev A6",
+    "color": "currentColor",
+    "paths": 2,
+    "texts": 1
+   },
+   {
+    "name": "Rev A7",
+    "color": "#ff00ff",
+    "paths": 2,
+    "texts": 1
+   },
+   {
+    "name": "Rev A8",
+    "color": "#ff00ff",
+    "paths": 2,
+    "texts": 1
+   },
+   {
+    "name": "Rev A9",
+    "color": "currentColor",
+    "paths": 2,
+    "texts": 1
+   },
+   {
+    "name": "% kommentar",
+    "color": "#ff0000",
+    "paths": 0,
+    "texts": 2
+   },
+   {
+    "name": "S0TX4",
+    "color": "#00b5b5",
+    "paths": 0,
+    "texts": 2
+   },
+   {
+    "name": "HEL-035",
+    "color": "#8f8f00",
+    "paths": 1,
+    "texts": 0
+   },
+   {
+    "name": "Ramme",
+    "color": "currentColor",
+    "paths": 1,
+    "texts": 0
+   },
+   {
+    "name": "S0CO3",
+    "color": "#00d900",
+    "paths": 1,
+    "texts": 0
+   },
+   {
+    "name": "S0DA3",
+    "color": "#00d900",
+    "paths": 1,
+    "texts": 0
+   }
+  ],
+  "bytes": 510292
+ },
+ {
+  "slug": "shell-expansion",
+  "title": "Shell expansion",
+  "note": "Shell plating laid out flat, with openings.",
+  "source": "polarkonsult/Shell Expansion Rev0.dxf",
+  "width": 87347,
+  "height": 18352,
+  "layers": [
+   {
+    "name": "S0CO1",
+    "color": "#ff0000",
+    "paths": 702,
+    "texts": 9
+   },
+   {
+    "name": "S0DA1",
+    "color": "#ff0000",
+    "paths": 341,
+    "texts": 0
+   },
+   {
+    "name": "S0TX2",
+    "color": "#8f8f00",
+    "paths": 91,
+    "texts": 216
+   },
+   {
+    "name": "S0PH1",
+    "color": "#ff0000",
+    "paths": 234,
+    "texts": 0
+   },
+   {
+    "name": "LASTLUKE",
+    "color": "#ff0000",
+    "paths": 160,
+    "texts": 66
+   },
+   {
+    "name": "S0DA3",
+    "color": "#00d900",
+    "paths": 210,
+    "texts": 0
+   },
+   {
+    "name": "S0CO2",
+    "color": "#8f8f00",
+    "paths": 113,
+    "texts": 0
+   },
+   {
+    "name": "0",
+    "color": "currentColor",
+    "paths": 73,
+    "texts": 10
+   },
+   {
+    "name": "U0CO1",
+    "color": "#ff0000",
+    "paths": 32,
+    "texts": 0
+   },
+   {
+    "name": "REV C2",
+    "color": "#8f8f00",
+    "paths": 15,
+    "texts": 2
+   },
+   {
+    "name": "VCCNULL",
+    "color": "#0000ff",
+    "paths": 12,
+    "texts": 0
+   },
+   {
+    "name": "S0CO5",
+    "color": "#00b5b5",
+    "paths": 11,
+    "texts": 0
+   },
+   {
+    "name": "S0DA2",
+    "color": "#8f8f00",
+    "paths": 11,
+    "texts": 0
+   },
+   {
+    "name": "S0CE1",
+    "color": "#ff0000",
+    "paths": 10,
+    "texts": 0
+   },
+   {
+    "name": "S0CO3",
+    "color": "#00d900",
+    "paths": 10,
+    "texts": 0
+   },
+   {
+    "name": "CENN",
+    "color": "currentColor",
+    "paths": 8,
+    "texts": 0
+   },
+   {
+    "name": "BHII",
+    "color": "currentColor",
+    "paths": 6,
+    "texts": 0
+   },
+   {
+    "name": "Rev A3",
+    "color": "currentColor",
+    "paths": 4,
+    "texts": 2
+   },
+   {
+    "name": "Kuttlinje",
+    "color": "#ff00ff",
+    "paths": 5,
+    "texts": 0
+   },
+   {
+    "name": "-BHII",
+    "color": "currentColor",
+    "paths": 4,
+    "texts": 0
+   },
+   {
+    "name": "-BHIU",
+    "color": "currentColor",
+    "paths": 4,
+    "texts": 0
+   },
+   {
+    "name": "L_7",
+    "color": "currentColor",
+    "paths": 4,
+    "texts": 0
+   },
+   {
+    "name": "Rev A2",
+    "color": "currentColor",
+    "paths": 2,
+    "texts": 1
+   },
+   {
+    "name": "CON1",
+    "color": "currentColor",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "L_5",
+    "color": "currentColor",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "S0PH2",
+    "color": "#8f8f00",
+    "paths": 0,
+    "texts": 0
+   }
+  ],
+  "bytes": 286324
+ },
+ {
+  "slug": "tank-arrangement",
+  "title": "Tank arrangement",
+  "note": "Tanks and compartments with the capacity table.",
+  "source": "extended/CJOB/Tank Arrangement Rev0.dxf",
+  "width": 58160,
+  "height": 34045,
+  "layers": [
+   {
+    "name": "0",
+    "color": "currentColor",
+    "paths": 1238,
+    "texts": 1
+   },
+   {
+    "name": "S0CO1",
+    "color": "#ff0000",
+    "paths": 325,
+    "texts": 0
+   },
+   {
+    "name": "Text",
+    "color": "currentColor",
+    "paths": 68,
+    "texts": 131
+   },
+   {
+    "name": "S0TX2",
+    "color": "#8f8f00",
+    "paths": 0,
+    "texts": 171
+   },
+   {
+    "name": "S0CO3",
+    "color": "#00d900",
+    "paths": 120,
+    "texts": 1
+   },
+   {
+    "name": "S0PH1",
+    "color": "#ff0000",
+    "paths": 78,
+    "texts": 0
+   },
+   {
+    "name": "S0CE1",
+    "color": "#ff0000",
+    "paths": 60,
+    "texts": 0
+   },
+   {
+    "name": "S0DA1",
+    "color": "#ff0000",
+    "paths": 33,
+    "texts": 0
+   },
+   {
+    "name": "S0TX3",
+    "color": "#00d900",
+    "paths": 0,
+    "texts": 30
+   },
+   {
+    "name": "S0CO5",
+    "color": "#00b5b5",
+    "paths": 23,
+    "texts": 0
+   },
+   {
+    "name": "S0CO2",
+    "color": "#8f8f00",
+    "paths": 15,
+    "texts": 0
+   },
+   {
+    "name": "FURNITURE",
+    "color": "#808080",
+    "paths": 7,
+    "texts": 0
+   },
+   {
+    "name": "S0DIM",
+    "color": "#8f8f00",
+    "paths": 0,
+    "texts": 5
+   },
+   {
+    "name": "M0CO2",
+    "color": "#8f8f00",
+    "paths": 3,
+    "texts": 0
+   },
+   {
+    "name": "U0CO2",
+    "color": "#8f8f00",
+    "paths": 3,
+    "texts": 0
+   },
+   {
+    "name": "005-FURNITURE",
+    "color": "#808080",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "00_Paper_Layout_Thick",
+    "color": "currentColor",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "013-SHUTTERING",
+    "color": "currentColor",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "00_Paper_Layout_ Text",
+    "color": "currentColor",
+    "paths": 0,
+    "texts": 1
+   },
+   {
+    "name": "S0PH2",
+    "color": "#8f8f00",
+    "paths": 1,
+    "texts": 0
+   }
+  ],
+  "bytes": 149292
+ },
+ {
+  "slug": "engine-room-arrangement",
+  "title": "Engine room arrangement",
+  "note": "Machinery layout with the numbered equipment table.",
+  "source": "extended/CJOB/Engine Room Arrangement Rev0.dxf",
+  "width": 17880,
+  "height": 31058,
+  "layers": [
+   {
+    "name": "GENERATORSETT",
+    "color": "#ff0000",
+    "paths": 70896,
+    "texts": 0
+   },
+   {
+    "name": "KOMP",
+    "color": "#ff0000",
+    "paths": 2620,
+    "texts": 0
+   },
+   {
+    "name": "0",
+    "color": "currentColor",
+    "paths": 470,
+    "texts": 30
+   },
+   {
+    "name": "S0CO3",
+    "color": "#00d900",
+    "paths": 304,
+    "texts": 0
+   },
+   {
+    "name": "CO1",
+    "color": "#ff0000",
+    "paths": 134,
+    "texts": 0
+   },
+   {
+    "name": "DAMPER",
+    "color": "#ff00ff",
+    "paths": 126,
+    "texts": 0
+   },
+   {
+    "name": "S0PH1",
+    "color": "#ff0000",
+    "paths": 105,
+    "texts": 0
+   },
+   {
+    "name": "OBRYS",
+    "color": "#ff00ff",
+    "paths": 82,
+    "texts": 0
+   },
+   {
+    "name": "ARMATUR",
+    "color": "#8f8f00",
+    "paths": 58,
+    "texts": 0
+   },
+   {
+    "name": "LINJE",
+    "color": "#00d900",
+    "paths": 56,
+    "texts": 0
+   },
+   {
+    "name": "M0CO2",
+    "color": "#8f8f00",
+    "paths": 56,
+    "texts": 0
+   },
+   {
+    "name": "M0CO3",
+    "color": "#00d900",
+    "paths": 54,
+    "texts": 0
+   },
+   {
+    "name": "POSNR",
+    "color": "#8f8f00",
+    "paths": 53,
+    "texts": 0
+   },
+   {
+    "name": "LASTLUKE",
+    "color": "#ff0000",
+    "paths": 1,
+    "texts": 48
+   },
+   {
+    "name": "SKYMLI-LMEK0",
+    "color": "#00d900",
+    "paths": 46,
+    "texts": 0
+   },
+   {
+    "name": "M0CE1",
+    "color": "#ff0000",
+    "paths": 40,
+    "texts": 0
+   },
+   {
+    "name": "S0CO5",
+    "color": "#00b5b5",
+    "paths": 39,
+    "texts": 0
+   },
+   {
+    "name": "S0TX1",
+    "color": "#ff0000",
+    "paths": 0,
+    "texts": 37
+   },
+   {
+    "name": "S0CO1",
+    "color": "#ff0000",
+    "paths": 33,
+    "texts": 0
+   },
+   {
+    "name": "M0PH1",
+    "color": "#ff0000",
+    "paths": 30,
+    "texts": 0
+   },
+   {
+    "name": "CO2",
+    "color": "#8f8f00",
+    "paths": 26,
+    "texts": 0
+   },
+   {
+    "name": "I0CE1",
+    "color": "#ff0000",
+    "paths": 24,
+    "texts": 0
+   },
+   {
+    "name": "025CON",
+    "color": "#8f8f00",
+    "paths": 22,
+    "texts": 0
+   },
+   {
+    "name": "INNERG-LMEK0",
+    "color": "#8f8f00",
+    "paths": 22,
+    "texts": 0
+   },
+   {
+    "name": "TAVLER",
+    "color": "#8f8f00",
+    "paths": 20,
+    "texts": 0
+   },
+   {
+    "name": "SCE1",
+    "color": "#ff0000",
+    "paths": 19,
+    "texts": 0
+   },
+   {
+    "name": "I0CO1",
+    "color": "#ff0000",
+    "paths": 18,
+    "texts": 0
+   },
+   {
+    "name": "U0CO1",
+    "color": "#ff0000",
+    "paths": 14,
+    "texts": 0
+   },
+   {
+    "name": "S0DA3",
+    "color": "#00d900",
+    "paths": 11,
+    "texts": 0
+   },
+   {
+    "name": "S0TX2",
+    "color": "#8f8f00",
+    "paths": 3,
+    "texts": 8
+   },
+   {
+    "name": "U0CO2",
+    "color": "#8f8f00",
+    "paths": 10,
+    "texts": 0
+   },
+   {
+    "name": "S0CO2",
+    "color": "#8f8f00",
+    "paths": 9,
+    "texts": 0
+   },
+   {
+    "name": "I0CO2",
+    "color": "#8f8f00",
+    "paths": 8,
+    "texts": 0
+   },
+   {
+    "name": "CENTRL-LMEK0",
+    "color": "#8f8f00",
+    "paths": 6,
+    "texts": 0
+   },
+   {
+    "name": "700-XX-CO3",
+    "color": "#00d900",
+    "paths": 4,
+    "texts": 0
+   },
+   {
+    "name": "S0CE1",
+    "color": "#ff0000",
+    "paths": 3,
+    "texts": 0
+   },
+   {
+    "name": "S0DA1",
+    "color": "#ff0000",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "HIDDLN-LMEC0",
+    "color": "#00d900",
+    "paths": 1,
+    "texts": 0
+   },
+   {
+    "name": "S0DA2",
+    "color": "#8f8f00",
+    "paths": 1,
+    "texts": 0
+   }
+  ],
+  "bytes": 2588639
+ }
+]
