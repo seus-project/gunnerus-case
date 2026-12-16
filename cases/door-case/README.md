@@ -4,7 +4,7 @@ A teaching case on R/V Gunnerus. One owner request during detail design is follo
 
 > **Synthetic case data.** The project, document numbers, revisions, dates, issue and part records are a mock-up made for teaching. They do not describe changes made to R/V Gunnerus, they do not reflect the complexity of a real change process, and they do not show how the software tools developed in SEUS are used or what they can do. The drawing geometry comes from the Gunnerus drawings in this repository; the shelf position is illustrative.
 
-**Case page:** [`pages/door-case.html`](../../pages/door-case.html), on the website under *Cases*, with a step-by-step simulation of the change.
+**Case page:** [`door-case.html`](../../door-case.html), on the website under *Cases*, with a step-by-step simulation of the change.
 
 **Companion document:** [`SEUS_Gunnerus_door_case_report.pdf`](SEUS_Gunnerus_door_case_report.pdf), *Moving door 304: a change management case on R/V Gunnerus* (Gaspar, 2026), 23 pages. It writes the page out in full, places the case in the multi-structure PLM data model, and compares change handling with separate tools and with a central PLM.
 

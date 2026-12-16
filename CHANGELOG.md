@@ -7,9 +7,9 @@ Notable changes to the SEUS Gunnerus Case. Versions follow the tagged releases. 
 ### Added
 
 - `metadata/catalogue.json`, `metadata/documents/` and `data/document_metadata.csv`: a metadata record for each of the 30 drawings, documents, models and SARC files, built by `data/tools/build_metadata.py`, with the SARC ship particulars and loading conditions.
-- `pages/documents.html` (tab "Documents"): a proto-PDM view: browse by lifecycle folder, type, SFI group or origin, with thumbnails, metadata and file links. `pages/explorer.html` (tab "3D explorer"): the 3D model of R/V Gunnerus, where each drawing links to its record in Documents, to its repository folder and, for the construction drawings, to the layers in Construction views. The site tab "Layout" is now "Repository". The lifecycle folders and SFI groups are a proposal.
+- `documents.html` (tab "Data explorer"): a proto-PDM view: browse by lifecycle folder, type, SFI group or origin, with thumbnails, metadata and file links. `pages/explorer.html` (tab "3D explorer"): the 3D model of R/V Gunnerus, where each drawing links to its record in Documents, to its repository folder and, for the construction drawings, to the layers in Construction views. The site tab "Layout" is now "Repository". The lifecycle folders and SFI groups are a proposal.
 - `cases/`: SEUS cases built on Gunnerus, each in its own folder with a README and an entry in `cases/cases.json`, with a template and instructions for adding more.
-- `cases/door-case/` and `pages/door-case.html`: the door case as a web page with a step-by-step simulation (no slides). Door 304 on the A-deck moves 30 cm aft, followed step by step in a synthetic mock-up project: open issue, revised drawings, a new part, the stability check, with a companion document in PDF.
+- `cases/door-case/` and `door-case.html`: the door case as a web page with a step-by-step simulation (no slides). Door 304 on the A-deck moves 30 cm aft, followed step by step in a synthetic mock-up project: open issue, revised drawings, a new part, the stability check, with a companion document in PDF.
 - `sarc/`: SARC material for PIAS: the outer hull as IGES for CADMATIC, a preliminary ship data and stability booklet (PDF, with a notice page), the PIAS brochure. Educational use only; LOCOPIAS and the internal geometry will follow.
 - `data/`: Shipbuilding data compiled from the drawings (24 tanks and compartments, 127 items of equipment, 43 engine room items, 56 openings, 25 documents) as CSV and JSON, with `discrepancies.csv` for places where sources disagree, and the script that builds it.
 - `extended/CJOB/docs/`: the C-JOB freeboard calculation (`25.1142-000-020`) and the list of project documents.
@@ -18,6 +18,7 @@ Notable changes to the SEUS Gunnerus Case. Versions follow the tagged releases. 
 
 ### Changed
 
+- The website is served from the repository root (GitHub Pages: deploy from branch `main`, root): the pages are in the root, their images and scripts in `assets/`, the build scripts in `tools/`. The pages read the data files where they are in the repository, so the Pages workflow and the `pages/` folder are gone.
 - One licence for the whole edition: CC BY-NC 4.0, including the C-JOB engineering documents (their page footers still carry the CC BY-SA 4.0 notice of the original issue).
 - Website restyled to the SEUS palette. The ship explorer no longer shows measured channels.
 - README, `CITATION.cff` and `.zenodo.json` rewritten for the SEUS edition; the DOI of the original data set is kept as a reference, and a new DOI is assigned at the first release.

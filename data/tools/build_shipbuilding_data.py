@@ -4,7 +4,7 @@
 Run from the repository root:   python3 data/tools/build_shipbuilding_data.py
 Needs:  pip install ezdxf     (and `pdftotext` from poppler for the SARC booklet; skipped if missing)
 
-Reads   extended/CJOB/*.dxf, pages/assets/explorer/explorer.json, sarc/docs/*.pdf
+Reads   extended/CJOB/*.dxf, assets/explorer/explorer.json, sarc/docs/*.pdf
 Writes  data/*.csv and data/shipbuilding_data.json
 
 Every row carries its source. Nothing here is measured or checked against the real vessel: the numbers are
@@ -284,7 +284,7 @@ def _freeing(rows):
 
 # ---------------------------------------------------------------- equipment
 def build_equipment():
-    ex = json.load(open(os.path.join(ROOT, "pages", "assets", "explorer", "explorer.json"), encoding="utf-8"))
+    ex = json.load(open(os.path.join(ROOT, "assets", "explorer", "explorer.json"), encoding="utf-8"))
     main = []
     for it in ex["items"]:
         sp = it.get("spec") or {}
@@ -317,7 +317,7 @@ def build_equipment():
 
 # ---------------------------------------------------------------- documents
 def build_documents():
-    ex = json.load(open(os.path.join(ROOT, "pages", "assets", "explorer", "explorer.json"), encoding="utf-8"))
+    ex = json.load(open(os.path.join(ROOT, "assets", "explorer", "explorer.json"), encoding="utf-8"))
     cj_no = {
         "tank-arrangement": "000-009", "freeboard-plan": "000-019", "engine-room-arrangement": "052-100",
         "construction-plan-deck-and-double-bottom": "100-120", "construction-plan-longitudinal-section": "100-121",
@@ -377,7 +377,7 @@ def build_discrepancies(tanks, er, main):
         if m and str(e["quantity"]).strip() and str(m["quantity"]).split()[0] != str(e["quantity"]).split()[0]:
             d.append(dict(topic="Equipment quantity", what=f'{e["name"]}: {e["quantity"]} on the engine room arrangement vs {m["quantity"]} in the main list (item {m["no"]})',
                           sources="Engine Room Arrangement; List of Main Equipment", note="Name match is automatic; check by hand."))
-    for i in json.load(open(os.path.join(ROOT, "pages", "assets", "explorer", "explorer.json"), encoding="utf-8"))["issues"]:
+    for i in json.load(open(os.path.join(ROOT, "assets", "explorer", "explorer.json"), encoding="utf-8"))["issues"]:
         d.append(dict(topic=i["title"], what=i["text"], sources="README known issues / equipment list", note=""))
     return d
 

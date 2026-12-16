@@ -89,7 +89,8 @@ The folder READMEs describe what each sheet shows. [`polarkonsult/README.md`](po
 | [`metadata/`](metadata/README.md) | The general arrangement drawing as structured JSON. See [Metadata](#metadata). |
 | [`derived/`](derived/README.md) | A 3.6 MB glTF of the C-JOB model with parts grouped by SFI group and equipment matched to the C-JOB list, plus older, approximate material from vessel.js (2020): a textured visual model and a ship specification with hull offsets. For visualisation and teaching, not a source for dimensions. |
 | [`cases/`](cases/README.md) | SEUS cases built on Gunnerus: user cases, student work, training material. See [SEUS cases](#seus-cases). |
-| [`pages/`](pages/README.md) | Source of the [website](https://seus-project.github.io/gunnerus-case/). |
+| `index.html`, `documents.html`, `door-case.html`, `sarc.html`, `explorer.html`, `views.html`, [`assets/`](assets/README.md) | The [website](https://seus-project.github.io/gunnerus-case/), served by GitHub Pages from the repository root. |
+| [`tools/`](tools/) | Scripts that make the 2D CAD views and the 3D explorer index. |
 | [`docs/`](docs/SEUS_Gunnerus_repository_guide.pdf) | **Repository guide** (PDF): what an open data repository is, what this one contains, the website tabs and the terms of use, for readers away from the computer or as an appendix to a report. |
 | [`images/`](images/README.md) | Images used in this README. |
 

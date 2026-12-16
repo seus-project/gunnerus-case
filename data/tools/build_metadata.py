@@ -2,7 +2,7 @@
 """Build the metadata catalogue of the SEUS edition.
 Reads the repository files (PDF, SARC files) and data/shipbuilding_data.json. CAD details (layers, labels, units) are read from the DXF exports when present, as in the Gunnerus Open Data Set; otherwise the values already recorded in metadata/documents/ are kept.
 Writes  metadata/documents/<id>.json, metadata/catalogue.json, data/document_metadata.csv
-and thumbnails pages/assets/thumbs/<id>.webp.   Run from the repository root:
+and thumbnails assets/thumbs/<id>.webp.   Run from the repository root:
     python3 data/tools/build_metadata.py
 Needs: ezdxf, Pillow, poppler-utils (pdfinfo, pdftoppm, pdftotext)."""
 import json, os, re, csv, subprocess, collections, datetime, sys
@@ -11,10 +11,10 @@ from PIL import Image
 ROOT = os.getcwd()
 P = lambda *a: os.path.join(ROOT, *a)
 D = json.load(open(P("data", "shipbuilding_data.json")))
-_v = json.load(open(P("pages", "assets", "views", "views.json"))) if os.path.exists(P("pages", "assets", "views", "views.json")) else []
+_v = json.load(open(P("assets", "views", "views.json"))) if os.path.exists(P("assets", "views", "views.json")) else []
 _v = _v.get("views", _v) if isinstance(_v, dict) else _v
 VIEWS = {(v.get("id") or v.get("slug") or os.path.splitext(os.path.basename(v.get("file", "")))[0]) for v in _v}
-os.makedirs(P("metadata", "documents"), exist_ok=True); os.makedirs(P("pages", "assets", "thumbs"), exist_ok=True)
+os.makedirs(P("metadata", "documents"), exist_ok=True); os.makedirs(P("assets", "thumbs"), exist_ok=True)
 
 DESC = {
  "ga-gunnerus": "General arrangement of R/V Gunnerus: decks, superstructure, accommodation, deck equipment and life-saving equipment.",
@@ -201,7 +201,7 @@ for d in docs:
     if d["id"] == "sarc-booklet": r["sarc"] = sarc
     if d["id"] == "sarc-brochure": pass
     # thumbnail
-    tpath = P("pages", "assets", "thumbs", d["id"] + ".webp"); src = None
+    tpath = P("assets", "thumbs", d["id"] + ".webp"); src = None
     if pdf: src = P(pdf["path"])
     if d["id"] == "sarc-hull-image": src = P("sarc/hull/Gunnerus_hull_Fairway.png")
     if d["id"] == "sarc-hull": src = P("sarc/hull/Gunnerus_hull_Fairway.png")

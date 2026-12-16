@@ -1,6 +1,6 @@
 # SARC: PIAS hull model and ship data
 
-Website page: [`pages/sarc.html`](../pages/sarc.html) (*SARC case*).
+Website page: [`sarc.html`](../sarc.html) (*Stability* tab).
 
 Material from **SARC** (the Netherlands) for the SEUS edition of the Gunnerus open data. SARC rebuilt the outer hull of R/V Gunnerus in PIAS from the open Gunnerus 3D data and produced a first, reduced ship data and stability booklet. This folder is for SARC material only, so that the loading computer software (LOCOPIAS) and later PIAS files can be added next to it.
 

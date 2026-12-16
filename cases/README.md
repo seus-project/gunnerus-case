@@ -1,6 +1,6 @@
 # SEUS cases
 
-Material made in SEUS (Smart European Shipbuilding) on top of R/V Gunnerus: user cases, student projects, training material and models. Each case lives in its own folder here and is listed in [`cases.json`](cases.json), which is what the [website](../pages/README.md) reads.
+Material made in SEUS (Smart European Shipbuilding) on top of R/V Gunnerus: user cases, student projects, training material and models. Each case lives in its own folder here and is listed in [`cases.json`](cases.json), which is what the [website](../assets/README.md) reads.
 
 | Case | What it is |
 | --- | --- |
@@ -12,7 +12,7 @@ Material made in SEUS (Smart European Shipbuilding) on top of R/V Gunnerus: user
 2. Put the files in it. Prefer open formats next to native ones (PDF, STEP, IFC, glTF, CSV).
 3. Fill in the README: who made it, when, with which tools, what it shows, which Gunnerus drawings it uses and the licence.
 4. Add an entry to [`cases.json`](cases.json) (title, short summary, authors, date, tags, `thumb`, `folder`, `files`).
-5. Put a thumbnail (WebP, about 1200 px wide) in `pages/assets/cases/`.
+5. Put a thumbnail (WebP, about 1200 px wide) in `assets/cases/`.
 6. Keep single files below 25 MB, the limit for uploads through the GitHub website. Zip larger files.
 
 Work made by students for SEUS is published with the consent of its authors. Name the authors in the README and in `cases.json`.
