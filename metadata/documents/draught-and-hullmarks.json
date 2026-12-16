@@ -1,0 +1,82 @@
+{
+ "id": "draught-and-hullmarks",
+ "title": "Draught and hullmarks",
+ "kind": "drawing",
+ "origin": "C-JOB / NTNU",
+ "document_no": "25.1142-650-102",
+ "revision": "Rev0",
+ "description": "Draught marks and hull marks.",
+ "group": "Hull and structure",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "dwg",
+   "path": "extended/CJOB/Draught and Hullmarks Rev0.dwg",
+   "bytes": 1587813
+  },
+  {
+   "format": "pdf",
+   "path": "extended/CJOB/Draught and Hullmarks Rev0.pdf",
+   "bytes": 852419
+  }
+ ],
+ "lifecycle": "02 Statutory and class",
+ "doc_type": "Drawing",
+ "sfi": [
+  {
+   "code": "2",
+   "name": "Hull"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 1,
+  "page_size": "A0",
+  "creator": "AutoCAD 2027 - 한국어(Korean) 2027 (26.0s (LMS Tech))",
+  "created": "Fri Sep 25 14:51:28 2026 UTC"
+ },
+ "cad": {
+  "dxf_version": "AC1032",
+  "units": "unitless",
+  "layers": 34,
+  "entities": 4261,
+  "text_labels": 127,
+  "blocks_inserted": 63,
+  "top_layers": [
+   {
+    "layer": "0",
+    "entities": 991
+   },
+   {
+    "layer": "GENERATORSETT",
+    "entities": 873
+   },
+   {
+    "layer": "XREF",
+    "entities": 802
+   },
+   {
+    "layer": "S0CO1",
+    "entities": 466
+   },
+   {
+    "layer": "S0CO2",
+    "entities": 404
+   },
+   {
+    "layer": "S0CO3",
+    "entities": 194
+   }
+  ],
+  "based_on": "DRAUGHT AND HULLMARKS Rev0",
+  "drawing_date": "2026-09-11"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/draught-and-hullmarks.webp",
+  "view": null
+ },
+ "links": {
+  "equipment_items": 6
+ },
+ "lines_of_note": []
+}

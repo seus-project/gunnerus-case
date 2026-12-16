@@ -188,7 +188,7 @@ function detail(){const d=C.documents.find(x=>x.id===sel);const el=$("detail");
  const cl=[m("Lifecycle folder",d.lifecycle),m("Type",d.doc_type),m("SFI groups",d.sfi.map(x=>x.code+" "+x.name).join("; ")),m("Group in source",d.group)].join("");
  const dt=[m("Drawing date",d.cad?.drawing_date),m("Based on",d.cad?.based_on),m("PDF exported",d.pdf?.created)].join("");
  let tc=[];if(d.pdf){tc.push(m("PDF",[d.pdf.pages+" page"+(d.pdf.pages>1?"s":""),d.pdf.page_size].filter(Boolean).join(", ")),m("Author",d.pdf.author),m("Made with",(d.pdf.creator||"").replace(/\s*-\s*한국어.*$/,"")))}
- if(d.cad){tc.push(m("CAD file","DXF "+d.cad.dxf_version+", "+d.cad.units),m("Extent",d.cad.extent_m?d.cad.extent_m.join(" × ")+" m":""),m("Content",nf(d.cad.entities)+" entities, "+d.cad.layers+" layers, "+nf(d.cad.text_labels)+" labels"),m("Layers (top)",d.cad.top_layers.map(l=>l.layer+" "+l.entities).join(", ")))}
+ if(d.cad){tc.push(m("CAD file","AutoCAD "+d.cad.dxf_version+", "+d.cad.units),m("Extent",d.cad.extent_m?d.cad.extent_m.join(" × ")+" m":""),m("Content",nf(d.cad.entities)+" entities, "+d.cad.layers+" layers, "+nf(d.cad.text_labels)+" labels"),m("Layers (top)",d.cad.top_layers.map(l=>l.layer+" "+l.entities).join(", ")))}
  if(d.iges)tc.push(m("IGES",d.iges.entity_types.map(x=>x.count+" "+x.name).join(", ")));if(d.frames_listed)tc.push(m("Frames listed",d.frames_listed));
  el.innerHTML=`<div class="pv">${d.preview.thumb?`<img src="${d.preview.thumb}" alt="Preview of ${esc(d.title)}">`:'<span class="note">No preview for this item.</span>'}</div>
  <h2>${esc(d.title)}</h2><p class="d">${esc(d.description)}</p>

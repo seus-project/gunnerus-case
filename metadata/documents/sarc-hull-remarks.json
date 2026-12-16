@@ -1,0 +1,33 @@
+{
+ "id": "sarc-hull-remarks",
+ "title": "IGES conversion remarks",
+ "kind": "data",
+ "origin": "SARC",
+ "document_no": "",
+ "revision": "",
+ "description": "Remarks on the conversion from Fairway to IGES (renamed components, limits of the IGES format).",
+ "group": "SARC",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "txt",
+   "path": "sarc/hull/gunnerus.2CADMATIC.remarks.txt",
+   "bytes": 18728
+  }
+ ],
+ "lifecycle": "03 Detail design and production",
+ "doc_type": "Data file",
+ "sfi": [
+  {
+   "code": "2",
+   "name": "Hull"
+  }
+ ],
+ "classification_note": "proposed",
+ "preview": {
+  "thumb": null,
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}

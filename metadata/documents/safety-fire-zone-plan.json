@@ -1,0 +1,86 @@
+{
+ "id": "safety-fire-zone-plan",
+ "title": "Safety fire zone plan",
+ "kind": "drawing",
+ "origin": "C-JOB / NTNU",
+ "document_no": "25.1142-570-100",
+ "revision": "Rev0",
+ "description": "Safety plan: fire zones, life-saving and fire-fighting equipment.",
+ "group": "Deckhouse and superstructure, Accommodation and outfitting, Lifesaving equipment",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "dwg",
+   "path": "extended/CJOB/Safety Fire Zone Plan Rev0.dwg",
+   "bytes": 5677910
+  },
+  {
+   "format": "pdf",
+   "path": "extended/CJOB/Safety Fire Zone Plan Rev0.pdf",
+   "bytes": 2181298
+  }
+ ],
+ "lifecycle": "02 Statutory and class",
+ "doc_type": "Drawing",
+ "sfi": [
+  {
+   "code": "5",
+   "name": "Equipment for crew and passengers"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 1,
+  "page_size": "A0",
+  "creator": "AutoCAD 2027 - 한국어(Korean) 2027 (26.0s (LMS Tech))",
+  "created": "Fri Sep 11 15:07:40 2026 UTC"
+ },
+ "cad": {
+  "dxf_version": "AC1032",
+  "units": "mm",
+  "layers": 30,
+  "entities": 647,
+  "text_labels": 67,
+  "blocks_inserted": 343,
+  "top_layers": [
+   {
+    "layer": "%symbol",
+    "entities": 274
+   },
+   {
+    "layer": "%posline",
+    "entities": 151
+   },
+   {
+    "layer": "%legend",
+    "entities": 100
+   },
+   {
+    "layer": "SAFETX2",
+    "entities": 49
+   },
+   {
+    "layer": "0",
+    "entities": 21
+   },
+   {
+    "layer": "S0TX2",
+    "entities": 20
+   }
+  ],
+  "extent_m": [
+   95.2,
+   138.5
+  ],
+  "based_on": "SAFETY FIRE ZONE PLAN Rev0",
+  "drawing_date": "2026-09-11"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/safety-fire-zone-plan.webp",
+  "view": null
+ },
+ "links": {
+  "equipment_items": 16
+ },
+ "lines_of_note": []
+}

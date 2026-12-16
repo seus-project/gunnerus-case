@@ -1,0 +1,33 @@
+{
+ "id": "sarc-hull-image",
+ "title": "Hull model in Fairway",
+ "kind": "image",
+ "origin": "SARC",
+ "document_no": "",
+ "revision": "",
+ "description": "Picture of the hull model in Fairway.",
+ "group": "SARC",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "png",
+   "path": "sarc/hull/Gunnerus_hull_Fairway.png",
+   "bytes": 513214
+  }
+ ],
+ "lifecycle": "03 Detail design and production",
+ "doc_type": "Image",
+ "sfi": [
+  {
+   "code": "2",
+   "name": "Hull"
+  }
+ ],
+ "classification_note": "proposed",
+ "preview": {
+  "thumb": "assets/thumbs/sarc-hull-image.webp",
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}

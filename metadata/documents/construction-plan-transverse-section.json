@@ -1,0 +1,80 @@
+{
+ "id": "construction-plan-transverse-section",
+ "title": "Construction plan, transverse section",
+ "kind": "drawing",
+ "origin": "C-JOB / NTNU",
+ "document_no": "25.1142-100-122",
+ "revision": "Rev0",
+ "description": "Construction plan: transverse sections.",
+ "group": "Hull and structure",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "dwg",
+   "path": "extended/CJOB/Construction Plan Transverse Section Rev0.dwg",
+   "bytes": 879095
+  },
+  {
+   "format": "pdf",
+   "path": "extended/CJOB/Construction Plan Transverse Section Rev0.pdf",
+   "bytes": 849327
+  }
+ ],
+ "lifecycle": "03 Detail design and production",
+ "doc_type": "Drawing",
+ "sfi": [
+  {
+   "code": "2",
+   "name": "Hull"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 1,
+  "page_size": "A0",
+  "creator": "AutoCAD 2027 - 한국어(Korean) 2027 (26.0s (LMS Tech))",
+  "created": "Fri Sep 25 14:03:08 2026 UTC"
+ },
+ "cad": {
+  "dxf_version": "AC1032",
+  "units": "unitless",
+  "layers": 34,
+  "entities": 3896,
+  "text_labels": 354,
+  "blocks_inserted": 566,
+  "top_layers": [
+   {
+    "layer": "S0CO1",
+    "entities": 1684
+   },
+   {
+    "layer": "S0TX2",
+    "entities": 459
+   },
+   {
+    "layer": "S0DIM",
+    "entities": 403
+   },
+   {
+    "layer": "S0CO2",
+    "entities": 358
+   },
+   {
+    "layer": "035",
+    "entities": 225
+   },
+   {
+    "layer": "S0CO5",
+    "entities": 206
+   }
+  ],
+  "based_on": "CONSTRUCTION PLAN Rev0",
+  "drawing_date": "2026-09-25"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/construction-plan-transverse-section.webp",
+  "view": "construction-plan-transverse-section"
+ },
+ "links": {},
+ "lines_of_note": []
+}

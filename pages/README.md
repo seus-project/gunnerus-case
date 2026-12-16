@@ -20,7 +20,7 @@ Source for the GitHub Pages site that presents this repository, <https://seus-pr
 | `door-case.html` | Door case: door 304 moves 30 cm aft, with a step-by-step simulation of a synthetic change. |
 | `sarc.html` | SARC case: PIAS hull for CADMATIC, ship data booklet, particulars and loading conditions, SARC and PIAS. Reads nothing; built from `metadata/catalogue.json`. |
 | `views.html` | Layered views of the construction drawings, tank arrangement, engine room and shell expansion, with layer switches, label search and zoom. Reads `assets/views/*.svg`. |
-| `assets/views/` | The SVG views and `views.json`, made by `tools/build_views.py` from the DXF files. |
+| `assets/views/` | The SVG views and `views.json`, made by `tools/build_views.py` from the DXF exports of the drawings (in the Gunnerus Open Data Set). |
 | `assets/page.css` | Shared styles of the site pages. |
 | `tools/build_views.py` | Converts DXF drawings to layered SVG (needs `ezdxf`). The freeboard, fire zone and general arrangement drawings are too heavy and are left out. |
 | `tools/build_explorer_data.py` | Builds `assets/explorer/explorer.json`. Needs `pdftotext` (poppler). Explains how each kind of link is made; the keyword patterns for drawing labels and the hand-made links are at the top of the script. |

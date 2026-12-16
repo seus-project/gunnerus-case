@@ -1,0 +1,84 @@
+{
+ "id": "lines-plan",
+ "title": "Lines plan",
+ "kind": "drawing",
+ "origin": "polarkonsult",
+ "document_no": "",
+ "revision": "Rev0",
+ "description": "Hull lines: body plan, sheer plan and half-breadth plan.",
+ "group": "Hull and structure",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "dwg",
+   "path": "polarkonsult/Lines Plan Rev0.dwg",
+   "bytes": 9143471
+  },
+  {
+   "format": "pdf",
+   "path": "polarkonsult/Lines Plan Rev0.pdf",
+   "bytes": 557268
+  }
+ ],
+ "lifecycle": "01 Basic design",
+ "doc_type": "Drawing",
+ "sfi": [
+  {
+   "code": "1",
+   "name": "Ship general"
+  },
+  {
+   "code": "2",
+   "name": "Hull"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 1,
+  "page_size": "A0",
+  "creator": "AutoCAD 2027 - English 2027 (26.0s (LMS Tech))",
+  "created": "Wed Sep  2 16:31:20 2026 UTC"
+ },
+ "cad": {
+  "dxf_version": "AC1032",
+  "units": "unitless",
+  "layers": 46,
+  "entities": 655,
+  "text_labels": 163,
+  "blocks_inserted": 8,
+  "top_layers": [
+   {
+    "layer": "03_Lines_Frames1",
+    "entities": 155
+   },
+   {
+    "layer": "00_Grid",
+    "entities": 132
+   },
+   {
+    "layer": "00_Text",
+    "entities": 101
+   },
+   {
+    "layer": "Make2D$Visible$Curves$0",
+    "entities": 77
+   },
+   {
+    "layer": "03_Lines_Waterlines",
+    "entities": 57
+   },
+   {
+    "layer": "03_Lines_Grid",
+    "entities": 53
+   }
+  ],
+  "based_on": "LINES PLAN Rev0",
+  "drawing_date": "2026-08-19"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/lines-plan.webp",
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}

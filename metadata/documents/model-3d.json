@@ -1,0 +1,37 @@
+{
+ "id": "model-3d",
+ "title": "3D model (glTF)",
+ "kind": "model",
+ "origin": "C-JOB / NTNU",
+ "document_no": "25.1142-000-113",
+ "revision": "",
+ "description": "3D model of hull and superstructure as a light glTF file, made by NTNU from the C-JOB CAD model, with parts grouped by SFI group. The full CAD model (Rhino and STEP) is in the Gunnerus Open Data Set.",
+ "group": "",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "glb",
+   "path": "derived/3d/gunnerus.glb",
+   "bytes": 3591108
+  }
+ ],
+ "lifecycle": "03 Detail design and production",
+ "doc_type": "3D model",
+ "sfi": [
+  {
+   "code": "1",
+   "name": "Ship general"
+  },
+  {
+   "code": "2",
+   "name": "Hull"
+  }
+ ],
+ "classification_note": "proposed",
+ "preview": {
+  "thumb": null,
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}

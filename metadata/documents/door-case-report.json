@@ -1,0 +1,42 @@
+{
+ "id": "door-case-report",
+ "title": "Moving door 304: a change management case on R/V Gunnerus",
+ "kind": "document",
+ "origin": "NTNU",
+ "document_no": "",
+ "revision": "",
+ "description": "Companion document (Gaspar, 2026) to the Cases page: change management in ship design and construction, with a synthetic door case on R/V Gunnerus (door 304 moved 30 cm aft).",
+ "group": "Cases",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "pdf",
+   "path": "cases/door-case/SEUS_Gunnerus_door_case_report.pdf",
+   "bytes": 1452512
+  }
+ ],
+ "lifecycle": "05 Reference material",
+ "doc_type": "Calculation or report",
+ "sfi": [
+  {
+   "code": "1",
+   "name": "Ship general"
+  },
+  {
+   "code": "5",
+   "name": "Equipment for crew and passengers"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 23,
+  "page_size": "A4",
+  "author": "Henrique M. Gaspar"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/door-case-report.webp",
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}

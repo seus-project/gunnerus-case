@@ -1,0 +1,38 @@
+{
+ "id": "repository-guide",
+ "title": "The Gunnerus Case: a guide to the open data repository",
+ "kind": "document",
+ "origin": "NTNU",
+ "document_no": "",
+ "revision": "",
+ "description": "Guide to this repository in PDF (Gaspar, 2026): open data repositories, the contents of this one, the website tabs, the value of real design and construction drawings, and the terms of use. For readers away from the computer and as a report appendix.",
+ "group": "Guides",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "pdf",
+   "path": "docs/SEUS_Gunnerus_repository_guide.pdf",
+   "bytes": 8067733
+  }
+ ],
+ "lifecycle": "05 Reference material",
+ "doc_type": "Reference document",
+ "sfi": [
+  {
+   "code": "1",
+   "name": "Ship general"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 14,
+  "page_size": "A4",
+  "author": "Henrique M. Gaspar"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/repository-guide.webp",
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}

@@ -1,0 +1,94 @@
+{
+ "id": "ga-gunnerus",
+ "title": "General arrangement",
+ "kind": "drawing",
+ "origin": "polarkonsult",
+ "document_no": "",
+ "revision": "Rev1",
+ "description": "General arrangement of R/V Gunnerus: decks, superstructure, accommodation, deck equipment and life-saving equipment.",
+ "group": "Deckhouse and superstructure, Deck handling and research equipment, Accommodation and outfitting, Lifesaving equipment",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "dwg",
+   "path": "polarkonsult/GA Gunnerus Rev1.dwg",
+   "bytes": 7335008
+  },
+  {
+   "format": "pdf",
+   "path": "polarkonsult/GA Gunnerus Rev1.pdf",
+   "bytes": 1555647
+  }
+ ],
+ "lifecycle": "01 Basic design",
+ "doc_type": "Drawing",
+ "sfi": [
+  {
+   "code": "1",
+   "name": "Ship general"
+  },
+  {
+   "code": "2",
+   "name": "Hull"
+  },
+  {
+   "code": "4",
+   "name": "Ship equipment"
+  },
+  {
+   "code": "5",
+   "name": "Equipment for crew and passengers"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 1,
+  "page_size": "A0",
+  "creator": "AutoCAD 2027 - English 2027 (26.0s (LMS Tech))",
+  "created": "Wed Sep  2 16:28:51 2026 UTC"
+ },
+ "cad": {
+  "dxf_version": "AC1032",
+  "units": "unitless",
+  "layers": 34,
+  "entities": 5695,
+  "text_labels": 308,
+  "blocks_inserted": 322,
+  "top_layers": [
+   {
+    "layer": "S0CO1",
+    "entities": 2457
+   },
+   {
+    "layer": "S0DA1",
+    "entities": 824
+   },
+   {
+    "layer": "FURNITURE",
+    "entities": 631
+   },
+   {
+    "layer": "S0CO3",
+    "entities": 460
+   },
+   {
+    "layer": "S0CO2",
+    "entities": 419
+   },
+   {
+    "layer": "S0TX2",
+    "entities": 293
+   }
+  ],
+  "based_on": "165821B7 Rev1",
+  "drawing_date": "2026-08-19"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/ga-gunnerus.webp",
+  "view": null
+ },
+ "links": {
+  "equipment_items": 6
+ },
+ "lines_of_note": []
+}

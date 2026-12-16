@@ -378,7 +378,7 @@ footer .end{margin-left:auto;font:.78rem var(--mono);color:var(--ink-3)}
       <ul>
         <li><b>3D model:</b> each part in <code class="code">derived/3d/gunnerus-parts.json</code> names its SFI group and, where matched, the item number in the C-JOB list of main equipment. Two matches are tentative (anchor, workboat).</li>
         <li><b>Equipment list and specification:</b> both PDFs are parsed as text. A specification line is linked when it names the item.</li>
-        <li><b>Drawings:</b> the labels in each drawing's DXF file are searched with a keyword pattern per item; the matching label is shown as evidence. A drawing can show an item without labelling it, so a missing link does not mean the item is absent. The lines plan is left out of the search because its DXF also holds a copy of the GA labels.</li>
+        <li><b>Drawings:</b> the labels in each drawing's CAD file are searched with a keyword pattern per item; the matching label is shown as evidence. A drawing can show an item without labelling it, so a missing link does not mean the item is absent. The lines plan is left out of the search because its CAD file also holds a copy of the GA labels.</li>
         <li><b>GA metadata:</b> equipment entries are linked by hand, only where the match is clear.</li>
         <li><b>Weight calculation:</b> the eight SFI main groups of the C-JOB light-ship weight calculation, with their centres of gravity.</li>
         <li>All links are built by <a href="https://github.com/seus-project/gunnerus-case/blob/main/pages/tools/build_explorer_data.py"><code class="code">pages/tools/build_explorer_data.py</code></a>. Found a wrong link? <a href="https://github.com/seus-project/gunnerus-case/issues/new?template=data-error.yml">Report it</a>.</li>

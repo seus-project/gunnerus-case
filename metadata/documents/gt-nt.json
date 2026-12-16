@@ -1,0 +1,44 @@
+{
+ "id": "gt-nt",
+ "title": "Gross and net tonnage calculation",
+ "kind": "document",
+ "origin": "C-JOB / NTNU",
+ "document_no": "25.1142-000-024",
+ "revision": "Rev0",
+ "description": "Gross and net tonnage calculation.",
+ "group": "",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "pdf",
+   "path": "extended/CJOB/docs/Gross and Net Tonnage Calculation Rev0.pdf",
+   "bytes": 593698
+  },
+  {
+   "format": "xlsm",
+   "path": "extended/CJOB/docs/Gross and Net Tonnage Calculation Rev0.xlsm",
+   "bytes": 51498
+  }
+ ],
+ "lifecycle": "02 Statutory and class",
+ "doc_type": "Calculation or report",
+ "sfi": [
+  {
+   "code": "1",
+   "name": "Ship general"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 2,
+  "page_size": "letter",
+  "created": "Mon Feb  2 15:03:30 2026 UTC",
+  "author": "A.Haber"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/gt-nt.webp",
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sarc-hull-config",
+ "title": "Hull import settings",
+ "kind": "data",
+ "origin": "SARC",
+ "document_no": "",
+ "revision": "",
+ "description": "Import settings file for the hull IGES (CADMATIC).",
+ "group": "SARC",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "cfg",
+   "path": "sarc/hull/gunnerus.2CADMATIC.cfg",
+   "bytes": 846
+  }
+ ],
+ "lifecycle": "03 Detail design and production",
+ "doc_type": "Data file",
+ "sfi": [
+  {
+   "code": "2",
+   "name": "Hull"
+  }
+ ],
+ "classification_note": "proposed",
+ "preview": {
+  "thumb": null,
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}

@@ -1,0 +1,82 @@
+{
+ "id": "retractable-telescopic-divers-platform-arrangement",
+ "title": "Diver's platform arrangement",
+ "kind": "drawing",
+ "origin": "C-JOB / NTNU",
+ "document_no": "25.1142-560-000",
+ "revision": "Rev0",
+ "description": "Arrangement of the retractable telescopic diver's platform.",
+ "group": "Deck handling and research equipment",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "dwg",
+   "path": "extended/CJOB/Retractable Telescopic Diver's Platform Arrangement Rev0.dwg",
+   "bytes": 520215
+  },
+  {
+   "format": "pdf",
+   "path": "extended/CJOB/Retractable Telescopic Diver's Platform Arrangement Rev0.pdf",
+   "bytes": 268378
+  }
+ ],
+ "lifecycle": "03 Detail design and production",
+ "doc_type": "Drawing",
+ "sfi": [
+  {
+   "code": "4",
+   "name": "Ship equipment"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 1,
+  "page_size": "A0",
+  "creator": "AutoCAD 2027 - 한국어(Korean) 2027 (26.0s (LMS Tech))",
+  "created": "Fri Sep 25 15:03:28 2026 UTC"
+ },
+ "cad": {
+  "dxf_version": "AC1032",
+  "units": "unitless",
+  "layers": 21,
+  "entities": 530,
+  "text_labels": 66,
+  "blocks_inserted": 113,
+  "top_layers": [
+   {
+    "layer": "S0CO1",
+    "entities": 247
+   },
+   {
+    "layer": "S0TX2",
+    "entities": 116
+   },
+   {
+    "layer": "S0PH1",
+    "entities": 27
+   },
+   {
+    "layer": "S0DIM",
+    "entities": 26
+   },
+   {
+    "layer": "S0CO2",
+    "entities": 25
+   },
+   {
+    "layer": "S0PH5",
+    "entities": 22
+   }
+  ],
+  "based_on": "RETRACTABLE TELESCOPIC DIVER'S PLATFORM ARRANGEMENT Rev0",
+  "drawing_date": "2026-09-25"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/retractable-telescopic-divers-platform-arrangement.webp",
+  "view": null
+ },
+ "links": {
+  "equipment_items": 1
+ },
+ "lines_of_note": []
+}

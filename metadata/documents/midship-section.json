@@ -1,0 +1,80 @@
+{
+ "id": "midship-section",
+ "title": "Midship section",
+ "kind": "drawing",
+ "origin": "polarkonsult",
+ "document_no": "",
+ "revision": "Rev0",
+ "description": "Midship section with the main structural members.",
+ "group": "Hull and structure",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "dwg",
+   "path": "polarkonsult/Midship Section Rev0.dwg",
+   "bytes": 420325
+  },
+  {
+   "format": "pdf",
+   "path": "polarkonsult/Midship Section Rev0.pdf",
+   "bytes": 547803
+  }
+ ],
+ "lifecycle": "03 Detail design and production",
+ "doc_type": "Drawing",
+ "sfi": [
+  {
+   "code": "2",
+   "name": "Hull"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 1,
+  "page_size": "A0",
+  "creator": "AutoCAD 2027 - English 2027 (26.0s (LMS Tech))",
+  "created": "Wed Sep  2 16:33:00 2026 UTC"
+ },
+ "cad": {
+  "dxf_version": "AC1032",
+  "units": "unitless",
+  "layers": 32,
+  "entities": 2143,
+  "text_labels": 352,
+  "blocks_inserted": 328,
+  "top_layers": [
+   {
+    "layer": "S0CO1",
+    "entities": 834
+   },
+   {
+    "layer": "S0DIM",
+    "entities": 376
+   },
+   {
+    "layer": "S0TX2",
+    "entities": 290
+   },
+   {
+    "layer": "S0DA2",
+    "entities": 163
+   },
+   {
+    "layer": "S0CO5",
+    "entities": 143
+   },
+   {
+    "layer": "S0PH1",
+    "entities": 92
+   }
+  ],
+  "based_on": "166141A10 Rev0",
+  "drawing_date": "2026-08-31"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/midship-section.webp",
+  "view": "midship-section"
+ },
+ "links": {},
+ "lines_of_note": []
+}

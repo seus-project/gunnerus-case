@@ -1,0 +1,82 @@
+{
+ "id": "construction-plan-deck-and-double-bottom",
+ "title": "Construction plan, deck and double bottom",
+ "kind": "drawing",
+ "origin": "C-JOB / NTNU",
+ "document_no": "25.1142-100-120",
+ "revision": "Rev0",
+ "description": "Construction plan: deck and double-bottom structure.",
+ "group": "Hull and structure, Deckhouse and superstructure",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "dwg",
+   "path": "extended/CJOB/Construction Plan Deck and Double Bottom Rev0.dwg",
+   "bytes": 700878
+  },
+  {
+   "format": "pdf",
+   "path": "extended/CJOB/Construction Plan Deck and Double Bottom Rev0.pdf",
+   "bytes": 796261
+  }
+ ],
+ "lifecycle": "03 Detail design and production",
+ "doc_type": "Drawing",
+ "sfi": [
+  {
+   "code": "2",
+   "name": "Hull"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 1,
+  "page_size": "A0",
+  "creator": "AutoCAD 2027 - 한국어(Korean) 2027 (26.0s (LMS Tech))",
+  "created": "Fri Sep 25 13:12:19 2026 UTC"
+ },
+ "cad": {
+  "dxf_version": "AC1032",
+  "units": "unitless",
+  "layers": 34,
+  "entities": 3068,
+  "text_labels": 184,
+  "blocks_inserted": 611,
+  "top_layers": [
+   {
+    "layer": "S0CO1",
+    "entities": 1364
+   },
+   {
+    "layer": "S0DA1",
+    "entities": 442
+   },
+   {
+    "layer": "S0TX2",
+    "entities": 421
+   },
+   {
+    "layer": "S0PH1",
+    "entities": 150
+   },
+   {
+    "layer": "S0CO2",
+    "entities": 136
+   },
+   {
+    "layer": "S0DA2",
+    "entities": 129
+   }
+  ],
+  "based_on": "CONSTRUCTION PLAN Rev0",
+  "drawing_date": "2026-09-11"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/construction-plan-deck-and-double-bottom.webp",
+  "view": "construction-plan-deck-and-double-bottom"
+ },
+ "links": {
+  "equipment_items": 2
+ },
+ "lines_of_note": []
+}

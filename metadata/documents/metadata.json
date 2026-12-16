@@ -1,0 +1,33 @@
+{
+ "id": "metadata",
+ "title": "Structured ship metadata (SFI / VIS)",
+ "kind": "data",
+ "origin": "NTNU",
+ "document_no": "",
+ "revision": "",
+ "description": "Metadata of the original Gunnerus data set (NTNU).",
+ "group": "",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "json",
+   "path": "metadata/gunnerus_metadata.json",
+   "bytes": 24651
+  }
+ ],
+ "lifecycle": "05 Reference material",
+ "doc_type": "Data file",
+ "sfi": [
+  {
+   "code": "1",
+   "name": "Ship general"
+  }
+ ],
+ "classification_note": "proposed",
+ "preview": {
+  "thumb": null,
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}

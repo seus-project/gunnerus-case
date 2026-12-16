@@ -1,0 +1,91 @@
+{
+ "id": "engine-room-arrangement",
+ "title": "Engine room arrangement",
+ "kind": "drawing",
+ "origin": "C-JOB / NTNU",
+ "document_no": "25.1142-052-100",
+ "revision": "Rev0",
+ "description": "Engine room layout with a numbered equipment table.",
+ "group": "Propulsion and machinery",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "dwg",
+   "path": "extended/CJOB/Engine Room Arrangement Rev0.dwg",
+   "bytes": 3065350
+  },
+  {
+   "format": "pdf",
+   "path": "extended/CJOB/Engine Room Arrangement Rev0.pdf",
+   "bytes": 742787
+  }
+ ],
+ "lifecycle": "03 Detail design and production",
+ "doc_type": "Drawing",
+ "sfi": [
+  {
+   "code": "6",
+   "name": "Machinery main components"
+  },
+  {
+   "code": "7",
+   "name": "Systems for machinery main components"
+  },
+  {
+   "code": "8",
+   "name": "Ship common systems"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 1,
+  "page_size": "A0",
+  "creator": "AutoCAD 2027 - English 2027 (26.0s (LMS Tech))",
+  "created": "Wed Sep  2 16:55:35 2026 UTC"
+ },
+ "cad": {
+  "dxf_version": "AC1032",
+  "units": "unitless",
+  "layers": 54,
+  "entities": 2621,
+  "text_labels": 238,
+  "blocks_inserted": 240,
+  "top_layers": [
+   {
+    "layer": "KOMP",
+    "entities": 1322
+   },
+   {
+    "layer": "S0TX1",
+    "entities": 229
+   },
+   {
+    "layer": "S0CO3",
+    "entities": 115
+   },
+   {
+    "layer": "S0CO1",
+    "entities": 105
+   },
+   {
+    "layer": "M0CO2",
+    "entities": 101
+   },
+   {
+    "layer": "S0CO5",
+    "entities": 81
+   }
+  ],
+  "based_on": "ENGINE ROOM ARRANGEMENT Rev0",
+  "drawing_date": "2026-08-31"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/engine-room-arrangement.webp",
+  "view": "engine-room-arrangement"
+ },
+ "links": {
+  "equipment_items": 51,
+  "engine_room_items": 43
+ },
+ "lines_of_note": []
+}

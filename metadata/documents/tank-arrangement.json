@@ -1,0 +1,91 @@
+{
+ "id": "tank-arrangement",
+ "title": "Tank arrangement",
+ "kind": "drawing",
+ "origin": "C-JOB / NTNU",
+ "document_no": "25.1142-000-009",
+ "revision": "Rev0",
+ "description": "Tank arrangement with the table of tanks: frames, net volume and mass.",
+ "group": "Hull and structure",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "dwg",
+   "path": "extended/CJOB/Tank Arrangement Rev0.dwg",
+   "bytes": 437232
+  },
+  {
+   "format": "pdf",
+   "path": "extended/CJOB/Tank Arrangement Rev0.pdf",
+   "bytes": 362295
+  }
+ ],
+ "lifecycle": "01 Basic design",
+ "doc_type": "Drawing",
+ "sfi": [
+  {
+   "code": "2",
+   "name": "Hull"
+  },
+  {
+   "code": "8",
+   "name": "Ship common systems"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 1,
+  "page_size": "A0",
+  "creator": "AutoCAD 2027 - 한국어(Korean) 2027 (26.0s (LMS Tech))",
+  "created": "Fri Sep 11 15:15:04 2026 UTC"
+ },
+ "cad": {
+  "dxf_version": "AC1032",
+  "units": "mm",
+  "layers": 39,
+  "entities": 1027,
+  "text_labels": 259,
+  "blocks_inserted": 27,
+  "top_layers": [
+   {
+    "layer": "S0CO1",
+    "entities": 352
+   },
+   {
+    "layer": "Text",
+    "entities": 199
+   },
+   {
+    "layer": "S0TX2",
+    "entities": 119
+   },
+   {
+    "layer": "S0CO3",
+    "entities": 118
+   },
+   {
+    "layer": "S0PH1",
+    "entities": 72
+   },
+   {
+    "layer": "S0CE1",
+    "entities": 60
+   }
+  ],
+  "extent_m": [
+   74.9,
+   43.6
+  ],
+  "based_on": "TANK ARRANGEMENT Rev0",
+  "drawing_date": "2026-09-11"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/tank-arrangement.webp",
+  "view": "tank-arrangement"
+ },
+ "links": {
+  "tanks": 24,
+  "differences": 4
+ },
+ "lines_of_note": []
+}

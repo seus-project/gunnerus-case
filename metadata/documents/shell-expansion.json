@@ -1,0 +1,82 @@
+{
+ "id": "shell-expansion",
+ "title": "Shell expansion",
+ "kind": "drawing",
+ "origin": "polarkonsult",
+ "document_no": "",
+ "revision": "Rev0",
+ "description": "Expanded shell plating with frames and plate seams.",
+ "group": "Hull and structure",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "dwg",
+   "path": "polarkonsult/Shell Expansion Rev0.dwg",
+   "bytes": 417921
+  },
+  {
+   "format": "pdf",
+   "path": "polarkonsult/Shell Expansion Rev0.pdf",
+   "bytes": 767495
+  }
+ ],
+ "lifecycle": "03 Detail design and production",
+ "doc_type": "Drawing",
+ "sfi": [
+  {
+   "code": "2",
+   "name": "Hull"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 2,
+  "page_size": "A0",
+  "creator": "AutoCAD 2027 - 한국어(Korean) 2027 (26.0s (LMS Tech))",
+  "created": "Fri Sep 11 13:59:10 2026 UTC"
+ },
+ "cad": {
+  "dxf_version": "AC1032",
+  "units": "unitless",
+  "layers": 32,
+  "entities": 476,
+  "text_labels": 62,
+  "blocks_inserted": 49,
+  "top_layers": [
+   {
+    "layer": "S0CO1",
+    "entities": 181
+   },
+   {
+    "layer": "S0TX2",
+    "entities": 81
+   },
+   {
+    "layer": "S0DA1",
+    "entities": 73
+   },
+   {
+    "layer": "S0PH1",
+    "entities": 25
+   },
+   {
+    "layer": "LASTLUKE",
+    "entities": 24
+   },
+   {
+    "layer": "0",
+    "entities": 17
+   }
+  ],
+  "based_on": "166321A4",
+  "drawing_date": "2026-08-31"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/shell-expansion.webp",
+  "view": "shell-expansion"
+ },
+ "links": {
+  "equipment_items": 2
+ },
+ "lines_of_note": []
+}

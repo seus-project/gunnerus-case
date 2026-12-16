@@ -1,0 +1,84 @@
+{
+ "id": "profile-and-plan",
+ "title": "Profile and plan",
+ "kind": "drawing",
+ "origin": "polarkonsult",
+ "document_no": "",
+ "revision": "Rev0",
+ "description": "Profile view and deck plans of the vessel.",
+ "group": "Hull and structure",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "dwg",
+   "path": "polarkonsult/Profile and Plan Rev0.dwg",
+   "bytes": 1780623
+  },
+  {
+   "format": "pdf",
+   "path": "polarkonsult/Profile and Plan Rev0.pdf",
+   "bytes": 2008346
+  }
+ ],
+ "lifecycle": "01 Basic design",
+ "doc_type": "Drawing",
+ "sfi": [
+  {
+   "code": "1",
+   "name": "Ship general"
+  },
+  {
+   "code": "2",
+   "name": "Hull"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 2,
+  "page_size": "A0",
+  "creator": "AutoCAD 2027 - 한국어(Korean) 2027 (26.0s (LMS Tech))",
+  "created": "Fri Sep 11 13:56:55 2026 UTC"
+ },
+ "cad": {
+  "dxf_version": "AC1032",
+  "units": "unitless",
+  "layers": 34,
+  "entities": 1115,
+  "text_labels": 72,
+  "blocks_inserted": 264,
+  "top_layers": [
+   {
+    "layer": "S0CO1",
+    "entities": 495
+   },
+   {
+    "layer": "S0TX2",
+    "entities": 126
+   },
+   {
+    "layer": "S0CO5",
+    "entities": 97
+   },
+   {
+    "layer": "S0DA1",
+    "entities": 55
+   },
+   {
+    "layer": "S0CO3",
+    "entities": 50
+   },
+   {
+    "layer": "Rev A3",
+    "entities": 46
+   }
+  ],
+  "based_on": "165862A11",
+  "drawing_date": "2026-08-31"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/profile-and-plan.webp",
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}

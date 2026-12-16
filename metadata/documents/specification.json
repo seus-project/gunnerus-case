@@ -1,0 +1,64 @@
+{
+ "id": "specification",
+ "title": "Specification",
+ "kind": "document",
+ "origin": "C-JOB / NTNU",
+ "document_no": "25.1142-030-005",
+ "revision": "Rev0",
+ "description": "Technical specification of the vessel.",
+ "group": "",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "pdf",
+   "path": "extended/CJOB/docs/Specification Rev0.pdf",
+   "bytes": 527625
+  }
+ ],
+ "lifecycle": "04 Specification and procurement",
+ "doc_type": "Specification",
+ "sfi": [
+  {
+   "code": "1",
+   "name": "Ship general"
+  },
+  {
+   "code": "2",
+   "name": "Hull"
+  },
+  {
+   "code": "4",
+   "name": "Ship equipment"
+  },
+  {
+   "code": "5",
+   "name": "Equipment for crew and passengers"
+  },
+  {
+   "code": "6",
+   "name": "Machinery main components"
+  },
+  {
+   "code": "7",
+   "name": "Systems for machinery main components"
+  },
+  {
+   "code": "8",
+   "name": "Ship common systems"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 12,
+  "page_size": "A4",
+  "creator": "Microsoft® Word 2019",
+  "created": "Mon Feb  2 15:06:27 2026 UTC",
+  "author": "Yevheniia Myshurovska"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/specification.webp",
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}

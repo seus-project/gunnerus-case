@@ -1,0 +1,39 @@
+{
+ "id": "sarc-brochure",
+ "title": "PIAS brochure",
+ "kind": "document",
+ "origin": "SARC",
+ "document_no": "",
+ "revision": "",
+ "description": "SARC brochure on the PIAS software suite.",
+ "group": "SARC",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "pdf",
+   "path": "sarc/docs/PIAS_brochure.pdf",
+   "bytes": 2844492
+  }
+ ],
+ "lifecycle": "05 Reference material",
+ "doc_type": "Reference document",
+ "sfi": [
+  {
+   "code": "1",
+   "name": "Ship general"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 7,
+  "page_size": "A4",
+  "creator": "Adobe InDesign CS6 (Macintosh)",
+  "created": "Thu Feb  9 08:49:20 2017 UTC"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/sarc-brochure.webp",
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}

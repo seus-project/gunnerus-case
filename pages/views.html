@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>2D CAD · SEUS Gunnerus Case</title>
-<meta name="description" content="Layered views of the Gunnerus construction drawings, tank arrangement and engine room, drawn from the DXF files. Switch layers, search the labels, zoom.">
+<meta name="description" content="Layered views of the Gunnerus construction drawings, tank arrangement and engine room, drawn from the CAD drawings. Switch layers, search the labels, zoom.">
 <link rel="stylesheet" href="assets/page.css">
 <style>
 .page-head{padding-block:clamp(28px,4vw,48px) 18px}
@@ -57,7 +57,7 @@ input[type=search]{width:100%;font:400 .95rem var(--body);padding:9px 10px;borde
 <a class="gt-site ext" href="https://seus-project.eu/" target="_blank" rel="noopener">seus-project.eu</a>
 </div></header>
 <div class="cb"><div class="cb-in">
-<nav aria-label="Gunnerus case"><a href="index.html">Overview</a><a href="documents.html">Data explorer</a><a href="door-case.html">Cases</a><a href="sarc.html">Stability</a><a href="explorer.html">3D explorer</a><a href="views.html" aria-current="page">2D CAD</a></nav></div></div><section class="ph"><div class="ph-in"><p class="k">2D CAD · drawn from the DXF files</p><h1>2D CAD: construction drawings by layer</h1><p class="l">The construction plans, the tank arrangement, the engine room and the shell expansion, shown from the CAD layers. Switch layers on and off to separate plating, stiffeners, frames and text, search the labels, and zoom to any detail.</p></div></section><main id="main">
+<nav aria-label="Gunnerus case"><a href="index.html">Overview</a><a href="documents.html">Data explorer</a><a href="door-case.html">Cases</a><a href="sarc.html">Stability</a><a href="explorer.html">3D explorer</a><a href="views.html" aria-current="page">2D CAD</a></nav></div></div><section class="ph"><div class="ph-in"><p class="k">2D CAD · drawn from the CAD drawings</p><h1>2D CAD: construction drawings by layer</h1><p class="l">The construction plans, the tank arrangement, the engine room and the shell expansion, shown from the CAD layers. Switch layers on and off to separate plating, stiffeners, frames and text, search the labels, and zoom to any detail.</p></div></section><main id="main">
   <div class="wrap" style="padding-top:28px">
 
     <div class="app">
@@ -106,7 +106,7 @@ async function show(slug){
   document.querySelectorAll("#vlist button").forEach(b=>b.setAttribute("aria-current",b.dataset.s===v.slug?"true":"false"));
   $("title").textContent=v.title;$("loading").hidden=false;$("hits").innerHTML="";$("q").value="";
   const base=v.source.replace(/\.dxf$/,"");
-  $("info").innerHTML=`${v.note} Source: <a href="${REPO}/blob/main/${enc(v.source)}">${v.source.split("/").pop()}</a> · <a href="${REPO}/blob/main/${enc(base+".pdf")}">PDF</a> · <a href="${REPO}/blob/main/${enc(base+".dwg")}">DWG</a>. Layers keep the names used in the CAD file.`;
+  $("info").innerHTML=`${v.note} Source: ${base.split("/").pop()}, <a href="${REPO}/blob/main/${enc(base+".pdf")}">PDF</a> · <a href="${REPO}/blob/main/${enc(base+".dwg")}">DWG</a>. Layers keep the names used in the CAD file.`;
   try{
     const t=await (await fetch(`assets/views/${v.slug}.svg`)).text();
     if(cur!==v)return;

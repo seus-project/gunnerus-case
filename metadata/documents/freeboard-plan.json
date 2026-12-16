@@ -1,0 +1,87 @@
+{
+ "id": "freeboard-plan",
+ "title": "Freeboard plan",
+ "kind": "drawing",
+ "origin": "C-JOB / NTNU",
+ "document_no": "25.1142-000-019",
+ "revision": "Rev0",
+ "description": "Freeboard plan with the table of openings (doors, windows, air pipes, hatches, ventilators).",
+ "group": "Hull and structure, Deckhouse and superstructure, Accommodation and outfitting",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "dwg",
+   "path": "extended/CJOB/Freeboard Plan Rev0.dwg",
+   "bytes": 5860364
+  },
+  {
+   "format": "pdf",
+   "path": "extended/CJOB/Freeboard Plan Rev0.pdf",
+   "bytes": 1427340
+  }
+ ],
+ "lifecycle": "02 Statutory and class",
+ "doc_type": "Drawing",
+ "sfi": [
+  {
+   "code": "1",
+   "name": "Ship general"
+  },
+  {
+   "code": "2",
+   "name": "Hull"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 1,
+  "page_size": "A0",
+  "creator": "AutoCAD 2027 - 한국어(Korean) 2027 (26.0s (LMS Tech))",
+  "created": "Fri Sep 25 15:02:05 2026 UTC"
+ },
+ "cad": {
+  "dxf_version": "AC1032",
+  "units": "unitless",
+  "layers": 72,
+  "entities": 3768,
+  "text_labels": 746,
+  "blocks_inserted": 254,
+  "top_layers": [
+   {
+    "layer": "0",
+    "entities": 1653
+   },
+   {
+    "layer": "S0TX3",
+    "entities": 686
+   },
+   {
+    "layer": "S0CO1",
+    "entities": 613
+   },
+   {
+    "layer": "M1CO1",
+    "entities": 224
+   },
+   {
+    "layer": "S0CO3",
+    "entities": 96
+   },
+   {
+    "layer": "S0TX2",
+    "entities": 66
+   }
+  ],
+  "based_on": "FREEBOARD PLAN Rev0",
+  "drawing_date": "2026-09-25"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/freeboard-plan.webp",
+  "view": null
+ },
+ "links": {
+  "equipment_items": 10,
+  "openings": 56
+ },
+ "lines_of_note": []
+}

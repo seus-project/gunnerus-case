@@ -1,0 +1,52 @@
+{
+ "id": "sarc-hull",
+ "title": "Outer hull from PIAS for CADMATIC",
+ "kind": "model",
+ "origin": "SARC",
+ "document_no": "",
+ "revision": "",
+ "description": "Hull surface from PIAS/Fairway, exported to IGES for CADMATIC.",
+ "group": "",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "igs",
+   "path": "sarc/hull/gunnerus.2CADMATIC.igs",
+   "bytes": 1741106
+  }
+ ],
+ "lifecycle": "03 Detail design and production",
+ "doc_type": "3D model",
+ "sfi": [
+  {
+   "code": "2",
+   "name": "Hull"
+  }
+ ],
+ "classification_note": "proposed",
+ "iges": {
+  "entity_types": [
+   {
+    "type": "126",
+    "name": "B-spline curves",
+    "count": 209
+   },
+   {
+    "type": "128",
+    "name": "B-spline surfaces",
+    "count": 61
+   },
+   {
+    "type": "406",
+    "name": "properties",
+    "count": 2
+   }
+  ]
+ },
+ "preview": {
+  "thumb": "assets/thumbs/sarc-hull.webp",
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}

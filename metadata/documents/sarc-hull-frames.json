@@ -1,0 +1,34 @@
+{
+ "id": "sarc-hull-frames",
+ "title": "Hull frame list",
+ "kind": "data",
+ "origin": "SARC",
+ "document_no": "",
+ "revision": "",
+ "description": "Frame list of the hull export (frame positions).",
+ "group": "SARC",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "txt",
+   "path": "sarc/hull/gunnerus.2CADMATIC.framelist.txt",
+   "bytes": 683
+  }
+ ],
+ "lifecycle": "03 Detail design and production",
+ "doc_type": "Data file",
+ "sfi": [
+  {
+   "code": "2",
+   "name": "Hull"
+  }
+ ],
+ "classification_note": "proposed",
+ "frames_listed": 63,
+ "preview": {
+  "thumb": null,
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}

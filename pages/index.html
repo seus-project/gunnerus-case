@@ -356,7 +356,7 @@ footer .end{margin-left:auto;font:.78rem var(--mono);color:var(--ink-3)}
       </div>
       <div class="guide">
         <a class="gcard" href="documents.html"><img src="assets/thumbs/tank-arrangement.webp" alt="" loading="lazy"><div><p class="gk">Data explorer · polarkonsult, C-JOB, SARC</p><b>Documents and shipbuilding data</b><span>All 30 drawings, documents and models with thumbnail and metadata, by lifecycle folder, type, SFI group or origin. Tables read from the drawings: 24 tanks, 127 equipment items, 43 engine room items, 56 openings, and the differences between sources.</span></div></a>
-        <a class="gcard" href="views.html"><img src="assets/cad-2d.webp" alt="" loading="lazy"><div><p class="gk">2D CAD · C-JOB DXF</p><b>Construction drawings, layer by layer</b><span>Deck and double bottom, longitudinal and transverse sections, midship section, shell expansion, tank arrangement and engine room, drawn from the DXF layers. Switch plating, stiffeners, frames and text; search labels; zoom.</span></div></a>
+        <a class="gcard" href="views.html"><img src="assets/cad-2d.webp" alt="" loading="lazy"><div><p class="gk">2D CAD · C-JOB drawings</p><b>Construction drawings, layer by layer</b><span>Deck and double bottom, longitudinal and transverse sections, midship section, shell expansion, tank arrangement and engine room, drawn from the CAD layers. Switch plating, stiffeners, frames and text; search labels; zoom.</span></div></a>
         <a class="gcard" href="explorer.html"><img src="assets/model-3d.webp" alt="" loading="lazy"><div><p class="gk">3D explorer · C-JOB model</p><b>3D model by SFI group</b><span>The glTF of the C-JOB model, coloured by SFI group. Pick a part for its equipment, specification lines and the drawings that show it, with links to the documents and repository folders.</span></div></a>
         <a class="gcard" href="sarc.html"><img src="assets/sarc-hull.webp" alt="" loading="lazy"><div><p class="gk">Stability · SARC · PIAS</p><b>Hull model and ship data booklet</b><span>Outer hull rebuilt by SARC in PIAS Fairway and exported to CADMATIC as IGES. Preliminary ship data and stability booklet: hydrostatics, cross curves, tank volumes, seven loading conditions. For education only.</span></div></a>
         <a class="gcard" href="door-case.html"><img src="assets/cases/door-case.webp" alt="" loading="lazy"><div><p class="gk">Cases · change management</p><b>Door case: door 304 moves 30 cm aft</b><span>One synthetic change followed through issue, revised drawings, a new part and the stability check, as a step-by-step simulation, with a companion document in PDF.</span></div></a>
@@ -369,7 +369,7 @@ footer .end{margin-left:auto;font:.78rem var(--mono);color:var(--ink-3)}
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow">Production drawings · A0 sheets</p>
-        <h2>Fifteen drawings, each in DWG, DXF and PDF</h2>
+        <h2>Fifteen drawings, each in DWG and PDF</h2>
         <p class="lede">From the general arrangement and lines plan to shell expansion and the fire zone plan. Drawing units are millimetres. Frames run from 0 at the aft perpendicular at 500 mm spacing.</p>
       </div>
       <div class="filters" role="group" aria-label="Filter drawings by source">
@@ -379,7 +379,7 @@ footer .end{margin-left:auto;font:.78rem var(--mono);color:var(--ink-3)}
         <span class="count" id="dcount"></span>
       </div>
       <div class="grid" id="dgrid"></div>
-      <p class="src-note">PDF opens GitHub's viewer. DWG (AutoCAD 2018, AC1032) is the authoritative source; DXF is the ASCII exchange format.</p>
+      <p class="src-note">PDF opens GitHub's viewer. DWG (AutoCAD 2018, AC1032) is the authoritative source.</p>
     </div>
   </section>
 
@@ -598,7 +598,6 @@ const D=[
  ["safety-fire-zone-plan","Safety fire zone plan","extended/CJOB","Safety Fire Zone Plan Rev0","1:100","2026-09-11","25.1142-570-100","cj","Fire-fighting equipment and escape routes over the profile and deck plans, with a numbered legend.",[2.1,5.4,22.1]],
  ["tank-arrangement","Tank arrangement","extended/CJOB","Tank Arrangement Rev0","1:100","2026-09-11","25.1142-000-009","cj","Tank arrangement and schedule in profile and plans, separate from the polarkonsult tank plan.",[0.3,0.4,1.3]]
 ].map(a=>({slug:a[0],title:a[1],dir:a[2],file:a[3],scale:a[4],date:a[5],no:a[6],src:a[7],desc:a[8],size:a[9]}));
-const ZDXF={"ga-gunnerus":6.1,"lines-plan":7.2};  // DXF over 25 MB, published zipped
 const mb=v=>v<1?`${Math.round(v*1024)} kB`:`${v.toFixed(1)} MB`;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
@@ -616,7 +615,6 @@ grid.innerHTML=D.map((d,i)=>{const p=`${d.dir}/${d.file}`;return `
     <div class="files">
       <a href="${blob(p+".pdf")}"><b>PDF</b><span>${mb(d.size[0])}</span></a>
       <a href="${raw(p+".dwg")}"><b>DWG</b><span>${mb(d.size[1])}</span></a>
-      ${ZDXF[d.slug]?`<a href="${raw(p+".dxf.zip")}"><b>DXF (zip)</b><span>${mb(ZDXF[d.slug])}</span></a>`:`<a href="${raw(p+".dxf")}"><b>DXF</b><span>${mb(d.size[2])}</span></a>`}
     </div>
   </div>
 </article>`}).join("");

@@ -1,0 +1,301 @@
+{
+ "id": "sarc-booklet",
+ "title": "Ship data and stability calculations (preliminary)",
+ "kind": "document",
+ "origin": "SARC",
+ "document_no": "SARC 4353.5",
+ "revision": "",
+ "description": "SARC ship data and stability booklet: particulars, hydrostatics, cross curves, loading conditions, model definition. Preliminary.",
+ "group": "",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "pdf",
+   "path": "sarc/docs/Gunnerus_ship_data_booklet_SARC_4353.5.pdf",
+   "bytes": 1326296
+  }
+ ],
+ "lifecycle": "02 Statutory and class",
+ "doc_type": "Calculation or report",
+ "sfi": [
+  {
+   "code": "1",
+   "name": "Ship general"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 83,
+  "page_size": "A4",
+  "author": "SARC BV"
+ },
+ "sarc": {
+  "particulars": {
+   "Name vessel": "Gunnerus",
+   "Type vessel": "Multipurpose research vessel",
+   "Length over all": "36.25 m",
+   "Length P.P.": "33.90 m",
+   "Breadth moulded": "9.60 m",
+   "Breadth Overall": "9.90 m",
+   "Draft moulded": "2.787 m",
+   "Draft underside keel": "4.583 m",
+   "Depth moulded": "4.137 m",
+   "Class registration": "Sjøfartsdirektoratet (NMD)",
+   "Flag": "Norway",
+   "Port of registry": "Trondheim, Norway",
+   "Yard built": "Larsnes Mekaniske Verksted, Norway",
+   "Owner": "NTNU – Norwegian University of Science and Technology",
+   "IMO number": "9371361"
+  },
+  "model_main_dimensions": {
+   "Length between perpendiculars": "33.900 m",
+   "Waterline length": "33.900 m",
+   "Length overall": "36.250 m",
+   "Moulded breadth": "9.600 m",
+   "Design draft": "2.787 m",
+   "Moulded depth": "4.050 m",
+   "Appendage coefficient": "1.0000",
+   "Mean shell plate thickness": "0.0080 m",
+   "Keel plate thickness": "0.0080 m",
+   "Summer draft": "2.787 m"
+  },
+  "loading_conditions": [
+   {
+    "no": "4.1",
+    "condition": "Light ship (not sailing condition)",
+    "weight_t": 411.79,
+    "vcg_m": 3.483,
+    "lcg_m": 14.906,
+    "tcg_m": 0.06,
+    "draft_mean_m": 2.125,
+    "trim_m": -0.225,
+    "gm_solid_m": 2.172,
+    "gm_liquid_m": 2.172,
+    "vcg_corrected_m": 3.483
+   },
+   {
+    "no": "4.2",
+    "condition": "Departure port, 98% consumables, with cargo",
+    "weight_t": 554.674,
+    "vcg_m": 3.011,
+    "lcg_m": 15.114,
+    "tcg_m": 0.009,
+    "draft_mean_m": 2.651,
+    "trim_m": 0.112,
+    "gm_solid_m": 2.08,
+    "gm_liquid_m": 1.862,
+    "vcg_corrected_m": 3.23
+   },
+   {
+    "no": "4.3",
+    "condition": "Departure port, 98% consumables, no cargo",
+    "weight_t": 518.707,
+    "vcg_m": 3.058,
+    "lcg_m": 15.335,
+    "tcg_m": -0.001,
+    "draft_mean_m": 2.536,
+    "trim_m": 0.228,
+    "gm_solid_m": 2.121,
+    "gm_liquid_m": 1.874,
+    "vcg_corrected_m": 3.305
+   },
+   {
+    "no": "4.4",
+    "condition": "Halfway to port, 55% consumables, with cargo",
+    "weight_t": 533.67,
+    "vcg_m": 3.091,
+    "lcg_m": 15.027,
+    "tcg_m": 0.001,
+    "draft_mean_m": 2.57,
+    "trim_m": 0.011,
+    "gm_solid_m": 2.069,
+    "gm_liquid_m": 1.824,
+    "vcg_corrected_m": 3.336
+   },
+   {
+    "no": "4.5",
+    "condition": "Halfway to port, 55% consumables, no cargo",
+    "weight_t": 497.704,
+    "vcg_m": 3.121,
+    "lcg_m": 14.757,
+    "tcg_m": -0.006,
+    "draft_mean_m": 2.424,
+    "trim_m": -0.239,
+    "gm_solid_m": 2.188,
+    "gm_liquid_m": 1.915,
+    "vcg_corrected_m": 3.395
+   },
+   {
+    "no": "4.6",
+    "condition": "Halfway to port, 55% consumables, no cargo",
+    "weight_t": 510.894,
+    "vcg_m": 3.183,
+    "lcg_m": 14.466,
+    "tcg_m": 0.007,
+    "draft_mean_m": 2.452,
+    "trim_m": -0.446,
+    "gm_solid_m": 2.112,
+    "gm_liquid_m": 1.87,
+    "vcg_corrected_m": 3.425
+   },
+   {
+    "no": "4.7",
+    "condition": "Arrival port, 10% consumables, no cargo",
+    "weight_t": 474.927,
+    "vcg_m": 3.248,
+    "lcg_m": 14.658,
+    "tcg_m": -0.004,
+    "draft_mean_m": 2.338,
+    "trim_m": -0.331,
+    "gm_solid_m": 2.174,
+    "gm_liquid_m": 1.899,
+    "vcg_corrected_m": 3.523
+   }
+  ],
+  "sections": [
+   {
+    "section": "1",
+    "title": "Abbreviations and Units",
+    "booklet_page": 1
+   },
+   {
+    "section": "1.1",
+    "title": "Coordinate system",
+    "booklet_page": 1
+   },
+   {
+    "section": "1.2",
+    "title": "Stability / Hydrostatic particulars",
+    "booklet_page": 1
+   },
+   {
+    "section": "1.3",
+    "title": "Tank capacities",
+    "booklet_page": 1
+   },
+   {
+    "section": "1.4",
+    "title": "Floodabillity and damage stability",
+    "booklet_page": 2
+   },
+   {
+    "section": "2",
+    "title": "General",
+    "booklet_page": 3
+   },
+   {
+    "section": "2.1",
+    "title": "Ship data",
+    "booklet_page": 3
+   },
+   {
+    "section": "2.2",
+    "title": "On this model",
+    "booklet_page": 3
+   },
+   {
+    "section": "3",
+    "title": "Tabular data",
+    "booklet_page": 5
+   },
+   {
+    "section": "3.1",
+    "title": "Hydrostatics",
+    "booklet_page": 5
+   },
+   {
+    "section": "3.2",
+    "title": "Cross Curves",
+    "booklet_page": 12
+   },
+   {
+    "section": "3.3",
+    "title": "Summary of maximum tankvolumes",
+    "booklet_page": 24
+   },
+   {
+    "section": "4",
+    "title": "Loading conditions",
+    "booklet_page": 25
+   },
+   {
+    "section": "4.1",
+    "title": "Loading condition : Light ship (not sailing condition)",
+    "booklet_page": 25
+   },
+   {
+    "section": "4.2",
+    "title": "Loading condition : Departure port, 98% consumables, with cargo",
+    "booklet_page": 30
+   },
+   {
+    "section": "4.3",
+    "title": "Loading condition : Departure port, 98% consumables, no cargo",
+    "booklet_page": 35
+   },
+   {
+    "section": "4.4",
+    "title": "Loading condition : Halfway to port, 55% consumables, with cargo",
+    "booklet_page": 40
+   },
+   {
+    "section": "4.5",
+    "title": "Loading condition : Halfway to port, 55% consumables, no cargo",
+    "booklet_page": 45
+   },
+   {
+    "section": "4.6",
+    "title": "Loading condition : Halfway to port, 55% consumables, no cargo",
+    "booklet_page": 49
+   },
+   {
+    "section": "4.7",
+    "title": "Loading condition : Arrival port, 10% consumables, no cargo",
+    "booklet_page": 55
+   },
+   {
+    "section": "5",
+    "title": "Model definition",
+    "booklet_page": 60
+   },
+   {
+    "section": "5.1",
+    "title": "Main dimensions",
+    "booklet_page": 60
+   },
+   {
+    "section": "5.2",
+    "title": "Wind contour",
+    "booklet_page": 62
+   },
+   {
+    "section": "5.3",
+    "title": "List of special points",
+    "booklet_page": 62
+   },
+   {
+    "section": "5.4",
+    "title": "Defined points of the deckline",
+    "booklet_page": 65
+   },
+   {
+    "section": "5.5",
+    "title": "Hullforms",
+    "booklet_page": 66
+   },
+   {
+    "section": "5.6",
+    "title": "Compartment layout",
+    "booklet_page": 72
+   }
+  ]
+ },
+ "preview": {
+  "thumb": "assets/thumbs/sarc-booklet.webp",
+  "view": null
+ },
+ "links": {
+  "tanks_matched_to_cjob": 22
+ },
+ "lines_of_note": []
+}

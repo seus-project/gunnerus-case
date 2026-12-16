@@ -1,0 +1,88 @@
+{
+ "id": "tank-plan",
+ "title": "Tank plan",
+ "kind": "drawing",
+ "origin": "polarkonsult",
+ "document_no": "",
+ "revision": "Rev1",
+ "description": "Original tank plan from Polarkonsult: tank positions in the hull.",
+ "group": "Hull and structure",
+ "licence": "CC BY-NC 4.0",
+ "files": [
+  {
+   "format": "dwg",
+   "path": "polarkonsult/Tank Plan Rev1.dwg",
+   "bytes": 306836
+  },
+  {
+   "format": "pdf",
+   "path": "polarkonsult/Tank Plan Rev1.pdf",
+   "bytes": 639497
+  }
+ ],
+ "lifecycle": "01 Basic design",
+ "doc_type": "Drawing",
+ "sfi": [
+  {
+   "code": "2",
+   "name": "Hull"
+  },
+  {
+   "code": "8",
+   "name": "Ship common systems"
+  }
+ ],
+ "classification_note": "proposed",
+ "pdf": {
+  "pages": 1,
+  "page_size": "A0",
+  "creator": "AutoCAD 2027 - 한국어(Korean) 2027 (26.0s (LMS Tech))",
+  "created": "Fri Sep 11 13:42:41 2026 UTC"
+ },
+ "cad": {
+  "dxf_version": "AC1032",
+  "units": "mm",
+  "layers": 27,
+  "entities": 437,
+  "text_labels": 80,
+  "blocks_inserted": 16,
+  "top_layers": [
+   {
+    "layer": "S0CE1",
+    "entities": 158
+   },
+   {
+    "layer": "S0CO3",
+    "entities": 130
+   },
+   {
+    "layer": "S0TX2",
+    "entities": 73
+   },
+   {
+    "layer": "S0CO1",
+    "entities": 13
+   },
+   {
+    "layer": "S0PH1",
+    "entities": 12
+   },
+   {
+    "layer": "% rev.A1",
+    "entities": 12
+   }
+  ],
+  "extent_m": [
+   59.4,
+   42.0
+  ],
+  "based_on": "166151A3 Rev1",
+  "drawing_date": "2026-08-19"
+ },
+ "preview": {
+  "thumb": "assets/thumbs/tank-plan.webp",
+  "view": null
+ },
+ "links": {},
+ "lines_of_note": []
+}
