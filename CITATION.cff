@@ -1,8 +1,7 @@
-cff-version: 1.3.0
+cff-version: 1.2.0
 message: >-
   If you use this data set, please cite it as below, and cite the original
-  Gunnerus Open Data Set it builds on (listed under references). A DOI for
-  this edition is assigned at its first release.
+  Gunnerus Open Data Set it builds on (listed under references).
 type: dataset
 title: >-
   Gunnerus Case: drawings, 3D model, metadata and SEUS
@@ -10,8 +9,8 @@ title: >-
 abstract: >-
   R/V Gunnerus as an open case for SEUS (Smart European
   Shipbuilding, Horizon Europe grant agreement No 101096224): production
-  drawings (DWG and A0 PDF), a 3D CAD model, engineering documents and
-  structured metadata of the NTNU research vessel, plus SEUS cases built on
+  drawings (DWG and A0 PDF), a 3D model, engineering documents, stability
+  material, data tables and structured metadata of the NTNU research vessel, plus SEUS cases built on
   them. Drawings and design data courtesy of polarkonsult; derivative
   drawings, 3D model and engineering documents by C-JOB and NTNU; published
   by NTNU. Based on the Gunnerus Open Data Set (doi:10.5281/zenodo.22983657).
@@ -31,8 +30,13 @@ contact:
 repository-code: https://github.com/seus-project/gunnerus-case
 url: https://seus-project.github.io/gunnerus-case/
 license: CC-BY-NC-4.0
-version: 0.1.0
-date-released: 2026-12-07
+version: 1.0.3
+doi: 10.5281/zenodo.25335414
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25335414
+    description: Zenodo record of version 1.0.3
+date-released: 2026-12-17
 keywords:
   - SEUS
   - smart european shipbuilding
@@ -48,7 +52,7 @@ keywords:
   - NTNU
   - Gunnerus
 references:
-  - type: dataset
+  - type: data
     title: Gunnerus Open Data Set
     authors:
       - family-names: Ha

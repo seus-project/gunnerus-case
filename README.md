@@ -3,6 +3,7 @@
 **The design and construction material of the research vessel R/V Gunnerus, published openly for research and teaching: production drawings, a 3D model, engineering documents, a stability model, data tables, metadata, and teaching cases built on them.**
 
 [![Website](https://img.shields.io/badge/website-Gunnerus%20Case-a85c17.svg)](https://seus-project.github.io/gunnerus-case/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25335414.svg)](https://doi.org/10.5281/zenodo.25335414)
 [![Licence: CC BY-NC 4.0](https://img.shields.io/badge/licence-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
 **Website: <https://seus-project.github.io/gunnerus-case/>**, no software needed. Six tabs: Overview, Data explorer, Cases, Stability, 3D explorer and 2D CAD.
@@ -51,7 +52,7 @@ git clone https://github.com/seus-project/gunnerus-case.git
 
 **Full CAD model.** The Rhino and STEP models of hull and superstructure (about 1.1 GB, stored with Git LFS) are not part of this repository. They are in the [Gunnerus Open Data Set](https://github.com/shiplab/gunnerus), folder `extended/CJOB/3d models/`. The light glTF model in [`derived/`](derived/README.md) is made from them.
 
-**Download a release.** Each tagged [release](https://github.com/seus-project/gunnerus-case/releases) is a fixed version you can cite. A DOI is assigned at the first release.
+**Download a release.** Each tagged [release](https://github.com/seus-project/gunnerus-case/releases) is a fixed version you can cite. Releases are archived on Zenodo: version 1.0.3 is [doi:10.5281/zenodo.25335414](https://doi.org/10.5281/zenodo.25335414).
 
 ## Contents
 
@@ -216,14 +217,19 @@ If you modified the material, state that changes were made.
 
 ## Citation
 
-If you use this data set in a publication, please cite it, and the original Gunnerus Open Data Set it builds on. GitHub's **Cite this repository** button (in the sidebar) gives APA and BibTeX entries from [`CITATION.cff`](CITATION.cff). A DOI for this edition is assigned at its first release.
+If you use this data set in a publication, please cite it, and the original Gunnerus Open Data Set it builds on. GitHub's **Cite this repository** button (in the sidebar) gives APA and BibTeX entries from [`CITATION.cff`](CITATION.cff).
+
+Ha, J., & Gaspar, H. M. (2026). *Gunnerus Case: drawings, 3D model, metadata and SEUS cases* (Version 1.0.3) [Data set]. NTNU. [https://doi.org/10.5281/zenodo.25335414](https://doi.org/10.5281/zenodo.25335414)
 
 ```bibtex
 @misc{seus_gunnerus_case,
   author       = {Ha, Jisang and Gaspar, Henrique M.},
   title        = {Gunnerus Case: drawings, 3D model, metadata and {SEUS} cases},
   year         = {2026},
-  howpublished = {\url{https://github.com/seus-project/gunnerus-case}},
+  version      = {1.0.3},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25335414},
+  url          = {https://doi.org/10.5281/zenodo.25335414},
   note         = {Smart European Shipbuilding (SEUS), Horizon Europe grant No 101096224. Based on the Gunnerus Open Data Set, doi:10.5281/zenodo.22983657. Drawings and design data courtesy of polarkonsult; derivative drawings, 3D model and engineering documents by C-JOB and NTNU; published by NTNU. CC BY-NC 4.0}
 }
 ```
