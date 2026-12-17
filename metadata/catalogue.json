@@ -122,7 +122,7 @@
    },
    "preview": {
     "thumb": "assets/thumbs/ga-gunnerus.webp",
-    "view": null
+    "view": "ga-gunnerus"
    },
    "links": {
     "equipment_items": 6
@@ -1043,7 +1043,7 @@
    },
    "preview": {
     "thumb": "assets/thumbs/freeboard-plan.webp",
-    "view": null
+    "view": "freeboard-plan"
    },
    "links": {
     "equipment_items": 10,
@@ -1212,7 +1212,7 @@
    },
    "preview": {
     "thumb": "assets/thumbs/safety-fire-zone-plan.webp",
-    "view": null
+    "view": "safety-fire-zone-plan"
    },
    "links": {
     "equipment_items": 16

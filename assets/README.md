@@ -11,7 +11,7 @@ The website <https://seus-project.github.io/gunnerus-case/> is served by GitHub 
 | `door-case.html` | Cases: change management and the door case, with a step-by-step simulation of a synthetic change. | `cases/door-case/SEUS_Gunnerus_door_case_report.pdf` (link) |
 | `sarc.html` | Stability: hull model and preliminary ship data and stability booklet. | nothing; built from `metadata/catalogue.json` |
 | `explorer.html` | 3D explorer: pick a part of the 3D model to see its equipment, specification lines, drawings, GA metadata and weight group. Links such as `explorer.html#part=part03` or `#item=72` open a part or item directly. | `derived/3d/gunnerus.glb`, `assets/explorer/explorer.json` |
-| `views.html` | 2D CAD: layered views of the construction drawings, tank arrangement, engine room and shell expansion, with layer switches, label search and zoom. | `assets/views/` |
+| `views.html` | 2D CAD: layered views of ten drawings (general arrangement, construction plans, midship section, shell expansion, tank arrangement, engine room, freeboard plan, fire zone plan), with layer switches, label search and zoom. | `assets/views/` |
 
 ## Files in this folder
 

@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
 """Turn the DXF drawings into layered SVG views for views.html.
 
-Run from the repository root:  python3 tools/build_views.py      (needs: pip install ezdxf)
+Run from a folder that holds the DXF files in the paths listed in VIEWS:
+    python3 tools/build_views.py      (needs: pip install ezdxf)
+
+The DXF files are not in this repository. Take them from the Gunnerus Open Data Set
+(https://github.com/shiplab/gunnerus), or convert the DWG files here with the ODA File Converter.
 
 Writes assets/views/<slug>.svg (one <g> per DXF layer) and assets/views/views.json.
-Only drawings whose SVG stays under about 3 MB are converted (the freeboard, fire zone and general arrangement drawings are far heavier; use their PDFs). Nothing is redrawn by hand: every line, arc, text and solid comes from the DXF, and block inserts are
-exploded. HATCH fills and POINTs are left out.
+Nothing is redrawn by hand: every line, arc, text and solid comes from the DXF, and block
+inserts are exploded. HATCH fills and POINTs are left out. The general arrangement, freeboard
+and fire zone views are 5-7 MB as SVG, about 1-1.5 MB when compressed in transfer.
 """
 import json, math, os, re, sys
 import ezdxf
@@ -17,6 +22,9 @@ ROOT = os.getcwd()
 OUT = os.path.join(ROOT, "assets", "views")
 
 VIEWS = [  # slug, title, dxf path, what it shows
+    ("ga-gunnerus", "General arrangement", "polarkonsult/GA Gunnerus Rev1.dxf", "The polarkonsult general arrangement: profiles, sections and decks. The % rev layers hold the revision marks."),
+    ("freeboard-plan", "Freeboard plan", "extended/CJOB/Freeboard Plan Rev0.dxf", "Openings, vents, freeing ports and discharges that bear on the freeboard, with the main particulars."),
+    ("safety-fire-zone-plan", "Safety and fire zone plan", "extended/CJOB/Safety Fire Zone Plan Rev0.dxf", "Fire protection, fire-fighting and lifesaving equipment, detectors and emergency stops, labelled in English and Norwegian."),
     ("construction-plan-deck-and-double-bottom", "Construction plan, deck and double bottom", "extended/CJOB/Construction Plan Deck and Double Bottom Rev0.dxf", "Plating, longitudinals and floors of the decks and the double bottom."),
     ("construction-plan-longitudinal-section", "Construction plan, longitudinal section", "extended/CJOB/Construction Plan Longitudinal Section Rev0.dxf", "Girders, bulkheads and deck structure in profile."),
     ("construction-plan-transverse-section", "Construction plan, transverse section", "extended/CJOB/Construction Plan Transverse Section Rev0.dxf", "Frames, beams and stiffeners in the transverse sections."),
@@ -30,7 +38,7 @@ GEOM = {"LINE", "LWPOLYLINE", "POLYLINE", "ARC", "CIRCLE", "ELLIPSE", "SPLINE"}
 
 def clean(t):
     t = re.sub(r"\\[A-Za-z][^;]*;|[{}]", "", t)
-    t = t.replace("\\P", " ").replace("%%c", "Ø").replace("%%C", "Ø").replace("%%d", "°").replace("%%p", "±")
+    t = t.replace("\\P", " ").replace("^I", " ").replace("^J", " ").replace("%%c", "Ø").replace("%%C", "Ø").replace("%%d", "°").replace("%%p", "±")
     return re.sub(r"\s+", " ", t).strip()
 
 

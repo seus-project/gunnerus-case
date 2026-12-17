@@ -1,5 +1,572 @@
 [
  {
+  "slug": "ga-gunnerus",
+  "title": "General arrangement",
+  "note": "The polarkonsult general arrangement: profiles, sections and decks. The % rev layers hold the revision marks.",
+  "source": "polarkonsult/GA Gunnerus Rev1.dxf",
+  "width": 61776,
+  "height": 87360,
+  "layers": [
+   {
+    "name": "0",
+    "color": "currentColor",
+    "paths": 129257,
+    "texts": 32
+   },
+   {
+    "name": "S0CO1",
+    "color": "#ff0000",
+    "paths": 2285,
+    "texts": 4
+   },
+   {
+    "name": "S0TX2",
+    "color": "#8f8f00",
+    "paths": 488,
+    "texts": 383
+   },
+   {
+    "name": "S0DA1",
+    "color": "#ff0000",
+    "paths": 824,
+    "texts": 0
+   },
+   {
+    "name": "FURNITURE",
+    "color": "#808080",
+    "paths": 555,
+    "texts": 0
+   },
+   {
+    "name": "S0CO3",
+    "color": "#00d900",
+    "paths": 459,
+    "texts": 3
+   },
+   {
+    "name": "S0CO2",
+    "color": "#8f8f00",
+    "paths": 375,
+    "texts": 3
+   },
+   {
+    "name": "S0CE1",
+    "color": "#ff0000",
+    "paths": 262,
+    "texts": 0
+   },
+   {
+    "name": "S0PH1",
+    "color": "#ff0000",
+    "paths": 163,
+    "texts": 0
+   },
+   {
+    "name": "S0CO5",
+    "color": "#00b5b5",
+    "paths": 63,
+    "texts": 12
+   },
+   {
+    "name": "S0TX3",
+    "color": "#00d900",
+    "paths": 0,
+    "texts": 70
+   },
+   {
+    "name": "S0DIM",
+    "color": "#8f8f00",
+    "paths": 20,
+    "texts": 7
+   },
+   {
+    "name": "% rev.A",
+    "color": "#ff00ff",
+    "paths": 11,
+    "texts": 11
+   },
+   {
+    "name": "S0PH2",
+    "color": "#8f8f00",
+    "paths": 12,
+    "texts": 0
+   },
+   {
+    "name": "DEFPOINTS",
+    "color": "currentColor",
+    "paths": 5,
+    "texts": 0
+   },
+   {
+    "name": "% rev.B2",
+    "color": "#ff00ff",
+    "paths": 4,
+    "texts": 0
+   },
+   {
+    "name": "% rev.B",
+    "color": "#ff00ff",
+    "paths": 3,
+    "texts": 0
+   },
+   {
+    "name": "% kommentar",
+    "color": "#ff0000",
+    "paths": 0,
+    "texts": 2
+   },
+   {
+    "name": "% rev.B3",
+    "color": "#ff00ff",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "% rev.B5",
+    "color": "#ff00ff",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "% rev.B6",
+    "color": "#ff00ff",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "TAVLER",
+    "color": "#8f8f00",
+    "paths": 0,
+    "texts": 2
+   },
+   {
+    "name": "% rev.B1",
+    "color": "#ff00ff",
+    "paths": 1,
+    "texts": 0
+   }
+  ],
+  "bytes": 6887345
+ },
+ {
+  "slug": "freeboard-plan",
+  "title": "Freeboard plan",
+  "note": "Openings, vents, freeing ports and discharges that bear on the freeboard, with the main particulars.",
+  "source": "extended/CJOB/Freeboard Plan Rev0.dxf",
+  "width": 114203,
+  "height": 80615,
+  "layers": [
+   {
+    "name": "0",
+    "color": "currentColor",
+    "paths": 120719,
+    "texts": 89
+   },
+   {
+    "name": "U0CO2",
+    "color": "currentColor",
+    "paths": 4947,
+    "texts": 10
+   },
+   {
+    "name": "S0CO3",
+    "color": "currentColor",
+    "paths": 1403,
+    "texts": 1
+   },
+   {
+    "name": "S0TX3",
+    "color": "#00d900",
+    "paths": 105,
+    "texts": 631
+   },
+   {
+    "name": "S0CO1",
+    "color": "currentColor",
+    "paths": 589,
+    "texts": 0
+   },
+   {
+    "name": "S0CO2",
+    "color": "#8f8f00",
+    "paths": 201,
+    "texts": 0
+   },
+   {
+    "name": "U0CO1",
+    "color": "currentColor",
+    "paths": 200,
+    "texts": 0
+   },
+   {
+    "name": "M1CO1",
+    "color": "#ff0000",
+    "paths": 177,
+    "texts": 4
+   },
+   {
+    "name": "SAFECO1",
+    "color": "#ff0000",
+    "paths": 178,
+    "texts": 0
+   },
+   {
+    "name": "S0TX2",
+    "color": "currentColor",
+    "paths": 0,
+    "texts": 145
+   },
+   {
+    "name": "S0DA1",
+    "color": "currentColor",
+    "paths": 138,
+    "texts": 0
+   },
+   {
+    "name": "I0CO2",
+    "color": "currentColor",
+    "paths": 86,
+    "texts": 5
+   },
+   {
+    "name": "S0CE1",
+    "color": "currentColor",
+    "paths": 77,
+    "texts": 0
+   },
+   {
+    "name": "S0PH1",
+    "color": "currentColor",
+    "paths": 64,
+    "texts": 0
+   },
+   {
+    "name": "CO2",
+    "color": "#8f8f00",
+    "paths": 60,
+    "texts": 0
+   },
+   {
+    "name": "FURNITURE",
+    "color": "#808080",
+    "paths": 32,
+    "texts": 0
+   },
+   {
+    "name": "ARMATUR",
+    "color": "#8f8f00",
+    "paths": 31,
+    "texts": 0
+   },
+   {
+    "name": "S0CO5",
+    "color": "currentColor",
+    "paths": 17,
+    "texts": 8
+   },
+   {
+    "name": "M0CO5",
+    "color": "#00b5b5",
+    "paths": 21,
+    "texts": 0
+   },
+   {
+    "name": "Shuttering",
+    "color": "#ff0000",
+    "paths": 21,
+    "texts": 0
+   },
+   {
+    "name": "M0CO1",
+    "color": "#ff0000",
+    "paths": 13,
+    "texts": 0
+   },
+   {
+    "name": "A0CO3",
+    "color": "#00d900",
+    "paths": 12,
+    "texts": 0
+   },
+   {
+    "name": "M0TX2",
+    "color": "#8f8f00",
+    "paths": 0,
+    "texts": 11
+   },
+   {
+    "name": "A0CO1",
+    "color": "currentColor",
+    "paths": 10,
+    "texts": 0
+   },
+   {
+    "name": "LINJE",
+    "color": "#00d900",
+    "paths": 10,
+    "texts": 0
+   },
+   {
+    "name": "LINJER",
+    "color": "currentColor",
+    "paths": 10,
+    "texts": 0
+   },
+   {
+    "name": "005-FURNITURE",
+    "color": "#808080",
+    "paths": 8,
+    "texts": 0
+   },
+   {
+    "name": "SOC02",
+    "color": "#8f8f00",
+    "paths": 8,
+    "texts": 0
+   },
+   {
+    "name": "TAVLER",
+    "color": "currentColor",
+    "paths": 0,
+    "texts": 8
+   },
+   {
+    "name": "U0CE1",
+    "color": "currentColor",
+    "paths": 6,
+    "texts": 0
+   },
+   {
+    "name": "INSPKT",
+    "color": "currentColor",
+    "paths": 5,
+    "texts": 0
+   },
+   {
+    "name": "M0CO2",
+    "color": "#8f8f00",
+    "paths": 5,
+    "texts": 0
+   },
+   {
+    "name": "S0DIM",
+    "color": "currentColor",
+    "paths": 0,
+    "texts": 5
+   },
+   {
+    "name": "A0CE1",
+    "color": "currentColor",
+    "paths": 3,
+    "texts": 0
+   },
+   {
+    "name": "CENTER",
+    "color": "currentColor",
+    "paths": 3,
+    "texts": 0
+   },
+   {
+    "name": "S0TX1",
+    "color": "#ff0000",
+    "paths": 0,
+    "texts": 3
+   },
+   {
+    "name": "00_Paper_Layout_ Text",
+    "color": "currentColor",
+    "paths": 0,
+    "texts": 2
+   },
+   {
+    "name": "00_Paper_Layout_Thick",
+    "color": "currentColor",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "013-SHUTTERING",
+    "color": "currentColor",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "4000$0$511-CO2",
+    "color": "#8f8f00",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "KOMP",
+    "color": "#8f8f00",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "M1TX3",
+    "color": "#00d900",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "4",
+    "color": "#00b5b5",
+    "paths": 1,
+    "texts": 0
+   },
+   {
+    "name": "APCO3",
+    "color": "#00d900",
+    "paths": 1,
+    "texts": 0
+   }
+  ],
+  "bytes": 6650337
+ },
+ {
+  "slug": "safety-fire-zone-plan",
+  "title": "Safety and fire zone plan",
+  "note": "Fire protection, fire-fighting and lifesaving equipment, detectors and emergency stops, labelled in English and Norwegian.",
+  "source": "extended/CJOB/Safety Fire Zone Plan Rev0.dxf",
+  "width": 65779,
+  "height": 88605,
+  "layers": [
+   {
+    "name": "0",
+    "color": "currentColor",
+    "paths": 116593,
+    "texts": 306
+   },
+   {
+    "name": "SAFECO7",
+    "color": "currentColor",
+    "paths": 3025,
+    "texts": 96
+   },
+   {
+    "name": "%posline",
+    "color": "#ff003f",
+    "paths": 149,
+    "texts": 0
+   },
+   {
+    "name": "SAFECO3",
+    "color": "#2fc000",
+    "paths": 102,
+    "texts": 0
+   },
+   {
+    "name": "SAFETX2",
+    "color": "#8f8f00",
+    "paths": 0,
+    "texts": 49
+   },
+   {
+    "name": "%legend",
+    "color": "#ff0000",
+    "paths": 45,
+    "texts": 0
+   },
+   {
+    "name": "SAFECO4",
+    "color": "#00b5b5",
+    "paths": 30,
+    "texts": 0
+   },
+   {
+    "name": "VCCNULL",
+    "color": "currentColor",
+    "paths": 30,
+    "texts": 0
+   },
+   {
+    "name": "CENN",
+    "color": "currentColor",
+    "paths": 20,
+    "texts": 0
+   },
+   {
+    "name": "S0TX2",
+    "color": "#8f8f00",
+    "paths": 10,
+    "texts": 10
+   },
+   {
+    "name": "SAFECO1",
+    "color": "#ff0000",
+    "paths": 16,
+    "texts": 0
+   },
+   {
+    "name": "BHII",
+    "color": "currentColor",
+    "paths": 15,
+    "texts": 0
+   },
+   {
+    "name": "-BHII",
+    "color": "currentColor",
+    "paths": 10,
+    "texts": 0
+   },
+   {
+    "name": "-BHIU",
+    "color": "currentColor",
+    "paths": 10,
+    "texts": 0
+   },
+   {
+    "name": "S0CO2",
+    "color": "#8f8f00",
+    "paths": 6,
+    "texts": 0
+   },
+   {
+    "name": "CON1",
+    "color": "currentColor",
+    "paths": 5,
+    "texts": 0
+   },
+   {
+    "name": "SAFETX1",
+    "color": "#ff0000",
+    "paths": 0,
+    "texts": 4
+   },
+   {
+    "name": "S0CO1",
+    "color": "#ff0000",
+    "paths": 3,
+    "texts": 0
+   },
+   {
+    "name": "%symbol",
+    "color": "#ff0000",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "00_Paper_Layout_Thick",
+    "color": "currentColor",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "S0CO3",
+    "color": "#00d900",
+    "paths": 2,
+    "texts": 0
+   },
+   {
+    "name": "00_Paper_Layout_ Text",
+    "color": "currentColor",
+    "paths": 0,
+    "texts": 1
+   }
+  ],
+  "bytes": 7397638
+ },
+ {
   "slug": "construction-plan-deck-and-double-bottom",
   "title": "Construction plan, deck and double bottom",
   "note": "Plating, longitudinals and floors of the decks and the double bottom.",
@@ -563,7 +1130,7 @@
     "texts": 0
    }
   ],
-  "bytes": 510292
+  "bytes": 510283
  },
  {
   "slug": "shell-expansion",
@@ -730,7 +1297,7 @@
     "texts": 0
    }
   ],
-  "bytes": 286324
+  "bytes": 286322
  },
  {
   "slug": "tank-arrangement",
@@ -861,7 +1428,7 @@
     "texts": 0
    }
   ],
-  "bytes": 149292
+  "bytes": 149088
  },
  {
   "slug": "engine-room-arrangement",

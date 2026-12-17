@@ -216,7 +216,7 @@ const REPO="https://github.com/seus-project/gunnerus-case";
 const $=id=>document.getElementById(id);
 const enc=p=>p.split("/").map(encodeURIComponent).join("/");
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const VIEWS=["construction-plan-deck-and-double-bottom","construction-plan-longitudinal-section","construction-plan-transverse-section","midship-section","shell-expansion","tank-arrangement","engine-room-arrangement"];
+const VIEWS=["ga-gunnerus","freeboard-plan","safety-fire-zone-plan","construction-plan-deck-and-double-bottom","construction-plan-longitudinal-section","construction-plan-transverse-section","midship-section","shell-expansion","tank-arrangement","engine-room-arrangement"];
 let D=null,tab="documents",sel=null,qv="",fv="";
 
 (async()=>{
