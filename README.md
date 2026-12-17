@@ -21,7 +21,7 @@
 
 ## Purpose
 
-This repository is part of SEUS (Smart European Shipbuilding), a Horizon Europe project, grant agreement No 101096224, coordinated by NTNU, that develops an integrated digital platform for European shipyards. Developing and testing such tools needs complete, real ship data, and the design and construction material of a vessel is normally proprietary. NTNU owns and operates R/V Gunnerus and holds her drawings, so one real ship can be shown in full.
+This repository is part of [SEUS (Smart European Shipbuilding)](https://seus-project.eu/), a Horizon Europe project, grant agreement No 101096224, coordinated by NTNU, that develops an integrated digital platform for European shipyards. Developing and testing such tools needs complete, real ship data, and the design and construction material of a vessel is normally proprietary. NTNU owns and operates R/V Gunnerus and holds her drawings, so one real ship can be shown in full.
 
 It is the SEUS edition of the [Gunnerus Open Data Set](https://github.com/shiplab/gunnerus) by NTNU Shiplab. It keeps the drawings, the 3D model, the engineering documents and the metadata, leaves out the operational data measured at sea, and adds the stability material, the data tables, the website and the cases. It is published as an open case for:
 
@@ -91,7 +91,7 @@ The folder READMEs describe what each sheet shows. [`polarkonsult/README.md`](po
 | [`cases/`](cases/README.md) | SEUS cases built on Gunnerus: user cases, student work, training material. See [SEUS cases](#seus-cases). |
 | `index.html`, `documents.html`, `door-case.html`, `sarc.html`, `explorer.html`, `views.html`, [`assets/`](assets/README.md) | The [website](https://seus-project.github.io/gunnerus-case/), served by GitHub Pages from the repository root. |
 | [`tools/`](tools/) | Scripts that make the 2D CAD views and the 3D explorer index. |
-| [`docs/`](docs/SEUS_Gunnerus_repository_guide.pdf) | **Repository guide** (PDF): what an open data repository is, what this one contains, the website tabs and the terms of use, for readers away from the computer or as an appendix to a report. |
+| [`docs/`](docs/SEUS_Gunnerus_repository_guide.pdf) | **Repository guide** (PDF): open data repositories in general, the contents of this one, the website tabs and the terms of use, for readers away from the computer or as an appendix to a report. |
 | [`images/`](images/README.md) | Images used in this README. |
 
 ### Formats and conventions
@@ -240,4 +240,6 @@ The drawings and design data are courtesy of [polarkonsult](https://www.polarkon
 
 The SEUS cases in `cases/` are made by the SEUS project team at NTNU and its partners. See each case README for its authors.
 
-*This Gunnerus repository is co-funded by the European Union through the SEUS project, Horizon Europe Framework Programme (HORIZON), grant agreement No 101096224.*
+The Gunnerus Case is listed with the other SEUS outputs on the project website: [seus-project.eu](https://seus-project.eu/resources.html#gunnerus-case).
+
+*This Gunnerus repository is co-funded by the European Union through the [SEUS project](https://seus-project.eu/), Horizon Europe Framework Programme (HORIZON), grant agreement No 101096224.*
